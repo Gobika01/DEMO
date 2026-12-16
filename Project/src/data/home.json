@@ -1,0 +1,233 @@
+{
+  "hero": {
+    "eyebrow": { "en": "E-GUIDE", "ta": "மின்-வழிகாட்டி" },
+    "titleTa": "அருள்மிகு அர்த்தநாரீஸ்வரர் திருக்கோயில்",
+    "titleEn": "Arulmigu Ardhanareeswarar Temple",
+    "location": {
+      "en": "Tiruchengode, Tamil Nadu",
+      "ta": "திருச்செங்கோடு, தமிழ்நாடு"
+    },
+    "tagline": {
+      "en": "Where Heritage Lives, History Speaks.",
+      "ta": "மரபு வாழும் இடம், வரலாறு பேசும் தளம்."
+    },
+    "ctaPrimary": {
+      "en": "Explore the History",
+      "ta": "வரலாற்றை ஆராய்க"
+    },
+    "ctaSecondary": {
+      "en": "Discover the Temple",
+      "ta": "திருக்கோயிலை அறிந்துகொள்க"
+    },
+    "imageKey": "heroTemple"
+  },
+  "intro": {
+    "eyebrow": {
+      "en": "Digital Heritage Initiative",
+      "ta": "எண்ம மரபு முன்முயற்சி"
+    },
+    "title": {
+      "en": "Preserving Sacred Memory & Living Civic Heritage",
+      "ta": "புனித நினைவுகளையும் வாழும் நகர மரபையும் பாதுகாத்தல்"
+    },
+    "lead": {
+      "en": "DEMO CONTENT: Welcome to the E-Guide prototype for Arulmigu Ardhanareeswarar Temple in Tiruchengode. This digital museum experience is designed to organize architectural heritage, epigraphic evidence, literary narratives, and the civic identity of the surrounding hill town in Tamil and English.",
+      "ta": "மாதிரி உள்ளடக்கம்: திருச்செங்கோடு அருள்மிகு அர்த்தநாரீஸ்வரர் திருக்கோயிலுக்கான எண்ம வழிகாட்டி முன்மாதிரிக்கு நல்வரவு. கோயில் கட்டிடக்கலை, கல்வெட்டுச் சான்றுகள், இலக்கிய மரபுகள் மற்றும் சுற்றியுள்ள நகர அடையாளத்தைத் தமிழ் மற்றும் ஆங்கிலத்தில் ஒழுங்குபடுத்தி வழங்குவதே இதன் நோக்கமாகும்."
+    },
+    "body": {
+      "en": "DEMO CONTENT: Every historical narrative in this prototype is structured for transparent source traceability. Placeholder entries shown across these pages demonstrate how verified historical books, inscriptions, journals, and oral traditions will be presented once primary archival research is integrated.",
+      "ta": "மாதிரி உள்ளடக்கம்: இம்முன்மாதிரியில் உள்ள ஒவ்வொரு வரலாற்றுப் பதிவும் ஆதாரக் குறியீடுகளுடன் இணைக்கப்படும் வகையில் அமைக்கப்பட்டுள்ளது. அசல் ஆய்வு ஆவணங்கள் இணைக்கப்படும் வரை இவை கட்டமைப்பு மாதிரிகளாகக் காட்டப்படுகின்றன."
+    },
+    "imageKey": "stoneCorridor",
+    "sourceIds": ["SRC-DEMO-001", "SRC-DEMO-009"]
+  },
+  "exploreCards": {
+    "eyebrow": {
+      "en": "Curated Chapters",
+      "ta": "தொகுக்கப்பட்ட பிரிவுகள்"
+    },
+    "title": {
+      "en": "Explore the Heritage",
+      "ta": "மரபை ஆராயுங்கள்"
+    },
+    "subtitle": {
+      "en": "Navigate five foundational pillars of the Tiruchengode digital heritage archive (all text below is demo placeholder content).",
+      "ta": "திருச்செங்கோடு எண்ம மரபுக் காப்பகத்தின் ஐந்து முதன்மைப் பிரிவுகளைக் காண்க (கீழே உள்ளவை மாதிரி உள்ளடக்கங்களாகும்)."
+    },
+    "items": [
+      {
+        "id": "explore-history",
+        "path": "/history",
+        "imageKey": "inscriptionStone",
+        "title": { "en": "Temple History", "ta": "திருக்கோயில் வரலாறு" },
+        "description": {
+          "en": "DEMO CONTENT: Chronological timelines, stone inscriptions, and documentary milestones structured for verified archival integration.",
+          "ta": "மாதிரி உள்ளடக்கம்: காலவரிசைப் பதிவுகள், கல்வெட்டுச் சான்றுகள் மற்றும் ஆவண மைல்கற்களின் கட்டமைக்கப்பட்ட தொகுப்பு."
+        }
+      },
+      {
+        "id": "explore-stories",
+        "path": "/stories",
+        "imageKey": "palmManuscript",
+        "title": { "en": "Stories and Legends", "ta": "கதைகள் மற்றும் மரபுகள்" },
+        "description": {
+          "en": "DEMO CONTENT: Traditional legends, literary allusions, and cultural narratives clearly distinguished from documented history.",
+          "ta": "மாதிரி உள்ளடக்கம்: ஆவணப்படுத்தப்பட்ட வரலாற்றிலிருந்து தெளிவாகப் பிரித்துக்காட்டப்படும் மரபுக் கதைகள் மற்றும் இலக்கியக் குறிப்புகள்."
+        }
+      },
+      {
+        "id": "explore-architecture",
+        "path": "/architecture",
+        "imageKey": "mandapamPillars",
+        "title": { "en": "Architecture and Sculptures", "ta": "கட்டிடக்கலை மற்றும் சிற்பங்கள்" },
+        "description": {
+          "en": "DEMO CONTENT: Granitic mandapams, sacred structures, sculptural reliefs, and gopuram craftsmanship presented in detail.",
+          "ta": "மாதிரி உள்ளடக்கம்: கருங்கல் மண்டபங்கள், கோபுர அமைப்பு, புனிதப் பகுதிகள் மற்றும் சிற்ப வேலைப்பாடுகளின் காட்சித் தொகுப்பு."
+        }
+      },
+      {
+        "id": "explore-highlights",
+        "path": "/highlights",
+        "imageKey": "hillSteps",
+        "title": { "en": "Temple Highlights", "ta": "திருக்கோயில் சிறப்பம்சங்கள்" },
+        "description": {
+          "en": "DEMO CONTENT: Signature sanctums, hill-path landmarks, ritual spaces, and seasonal observances in an expandable card layout.",
+          "ta": "மாதிரி உள்ளடக்கம்: மலைப்பாதை அடையாளங்கள், சந்நிதிகள் மற்றும் பண்பாட்டுச் சிறப்பம்சங்களைக் காட்டும் விரிவாக்கப் பகுதி."
+        }
+      },
+      {
+        "id": "explore-city",
+        "path": "/temple-city",
+        "imageKey": "templeCity",
+        "title": { "en": "The Temple City", "ta": "கோயில் நகரம்" },
+        "description": {
+          "en": "DEMO CONTENT: Explore how Tiruchengode town and its surrounding landscape evolved alongside the sacred hill sanctuary.",
+          "ta": "மாதிரி உள்ளடக்கம்: புனித மலையுடன் இணைந்து வளர்ந்த திருச்செங்கோடு நகரத்தின் பண்பாட்டு மற்றும் வரலாற்று அடையாளம்."
+        }
+      }
+    ]
+  },
+  "timelinePreview": {
+    "eyebrow": {
+      "en": "Chronological Framework",
+      "ta": "காலவரிசைக் கட்டமைப்பு"
+    },
+    "title": {
+      "en": "Historical Highlights",
+      "ta": "வரலாற்று மைல்கற்கள்"
+    },
+    "subtitle": {
+      "en": "Sample chronological entries demonstrating the timeline layout without inventing unverified historical dates.",
+      "ta": "சரிபார்க்கப்படாத தேதிகளை உருவாக்காமல் காலவரிசை அமைப்பைக் காட்டும் மாதிரிப் பதிவுகள்."
+    }
+  },
+  "featuredStories": {
+    "eyebrow": {
+      "en": "Editorial Narratives",
+      "ta": "சிறப்புக் கட்டுரைகள்"
+    },
+    "title": {
+      "en": "Featured Stories",
+      "ta": "சிறப்புக் கதைகள்"
+    },
+    "subtitle": {
+      "en": "Three sample editorial cards showcasing the bilingual reading experience and category distinction.",
+      "ta": "இருமொழி வாசிப்பு அனுபவத்தையும் வகை வேறுபாட்டையும் காட்டும் மூன்று மாதிரிச் சிறப்புக் கதைகள்."
+    },
+    "storyIds": ["STORY-DEMO-001", "STORY-DEMO-002", "STORY-DEMO-003"]
+  },
+  "gallery": {
+    "eyebrow": {
+      "en": "Visual Archive (Prototype)",
+      "ta": "காட்சி ஆவணக் காப்பகம் (முன்மாதிரி)"
+    },
+    "title": {
+      "en": "Heritage Photo Gallery",
+      "ta": "மரபுப் புகைப்படத் தொகுப்பு"
+    },
+    "subtitle": {
+      "en": "All visuals below are illustrative prototype placeholders demonstrating the lightbox gallery and caption structure. They are not authentic historical photographs.",
+      "ta": "கீழே உள்ளவை அனைத்தும் ஒளிப்பெட்டிப் பார்வை மற்றும் விளக்க அமைப்பைக் காட்டும் தற்காலிக மாதிரிப் படங்களாகும்; இவை அசல் பழமையான புகைப்படங்கள் அல்ல."
+    },
+    "items": [
+      {
+        "id": "GAL-01",
+        "imageKey": "heroTemple",
+        "title": { "en": "Hilltop Sanctuary Vista (Placeholder)", "ta": "மலைக்கோயில் தோற்றம் (மாதிரி)" },
+        "caption": {
+          "en": "PROTOTYPE PLACEHOLDER: Represents wide panoramic views of the hill temple complex and ascending stone pathway.",
+          "ta": "மாதிரிப் படம்: மலைக்கோயில் வளாகம் மற்றும் கல் படிக்கட்டுகளின் பரந்த தோற்றத்திற்கான தற்காலிகப் படம்."
+        },
+        "sourceId": "SRC-DEMO-008"
+      },
+      {
+        "id": "GAL-02",
+        "imageKey": "mandapamPillars",
+        "title": { "en": "Carved Granite Mandapam (Placeholder)", "ta": "கருங்கல் மண்டபத் தூண்கள் (மாதிரி)" },
+        "caption": {
+          "en": "PROTOTYPE PLACEHOLDER: Illustrates the rhythmic stone colonnades and sculptural pillars inside temple halls.",
+          "ta": "மாதிரிப் படம்: கோயில் மண்டபங்களின் கருங்கல் தூண்கள் மற்றும் சிற்ப வரிசைகளுக்கான தற்காலிகப் படம்."
+        },
+        "sourceId": "SRC-DEMO-004"
+      },
+      {
+        "id": "GAL-03",
+        "imageKey": "sculptureHeritage",
+        "title": { "en": "Stone Relief Craftsmanship (Placeholder)", "ta": "கல் சிற்பக் கலை (மாதிரி)" },
+        "caption": {
+          "en": "PROTOTYPE PLACEHOLDER: Placeholder slot for verified sculptural documentation from temple walls and niches.",
+          "ta": "மாதிரிப் படம்: கோயில் சுவர்கள் மற்றும் தேவகோட்டச் சிற்பங்களை ஆவணப்படுத்தும் தற்காலிகப் படம்."
+        },
+        "sourceId": "SRC-DEMO-004"
+      },
+      {
+        "id": "GAL-04",
+        "imageKey": "inscriptionStone",
+        "title": { "en": "Epigraphic Plinth Record (Placeholder)", "ta": "கல்வெட்டுப் பதிவு (மாதிரி)" },
+        "caption": {
+          "en": "PROTOTYPE PLACEHOLDER: Demonstrates archival photography of Tamil stone inscriptions on temple foundations.",
+          "ta": "மாதிரிப் படம்: கோயில் அடித்தளத்தில் உள்ள தமிழ் கல்வெட்டுகளை ஆவணப்படுத்தும் தற்காலிகப் படம்."
+        },
+        "sourceId": "SRC-DEMO-002"
+      },
+      {
+        "id": "GAL-05",
+        "imageKey": "palmManuscript",
+        "title": { "en": "Manuscript Tradition (Placeholder)", "ta": "ஓலைச்சுவடி மரபு (மாதிரி)" },
+        "caption": {
+          "en": "PROTOTYPE PLACEHOLDER: Represents palm-leaf literary and archival manuscripts preserved in regional collections.",
+          "ta": "மாதிரிப் படம்: மண்டலக் காப்பகங்களில் பாதுகாக்கப்படும் ஓலைச்சுவடி மரபைக் குறிக்கும் தற்காலிகப் படம்."
+        },
+        "sourceId": "SRC-DEMO-003"
+      },
+      {
+        "id": "GAL-06",
+        "imageKey": "templeCity",
+        "title": { "en": "Sacred Town Landscape (Placeholder)", "ta": "கோயில் நகரக் காட்சி (மாதிரி)" },
+        "caption": {
+          "en": "PROTOTYPE PLACEHOLDER: Illustrates the historic relationship between the sacred hill and Tiruchengode town.",
+          "ta": "மாதிரிப் படம்: புனித மலைக்கும் திருச்செங்கோடு நகரத்திற்கும் இடையிலான வரலாற்றுப் பிணைப்பைக் காட்டும் தற்காலிகப் படம்."
+        },
+        "sourceId": "SRC-DEMO-005"
+      }
+    ]
+  },
+  "sourcesIntro": {
+    "eyebrow": {
+      "en": "Archival Integrity",
+      "ta": "ஆவண நம்பகத்தன்மை"
+    },
+    "title": {
+      "en": "Grounded in Documented References",
+      "ta": "ஆதார ஆவணங்களின் அடிப்படையில் அமைந்த வரலாறு"
+    },
+    "description": {
+      "en": "DEMO CONTENT: Every historical claim, architectural description, and literary reference in the final E-Guide will map directly to catalogued primary and secondary sources. Explore our Sources Registry to see how books, inscriptions, journals, and oral traditions are separated and indexed.",
+      "ta": "மாதிரி உள்ளடக்கம்: இறுதி எண்ம வழிகாட்டித் தளத்தில் உள்ள ஒவ்வொரு வரலாற்றுக் குறிப்பும் கட்டிடக்கலை விளக்கமும் முதன்மை மற்றும் இரண்டாம் நிலை ஆதாரங்களுடன் நேரடியாக இணைக்கப்படும். நூல்கள், கல்வெட்டுகள், ஆய்விதழ்கள் மற்றும் வாய்மொழி மரபுகள் எவ்வாறு வகைப்படுத்தப்படுகின்றன என்பதை ஆதாரங்கள் பகுதியில் காண்க."
+    },
+    "cta": {
+      "en": "Explore Sources & References",
+      "ta": "ஆதாரங்கள் மற்றும் மேற்கோள்களைக் காண்க"
+    }
+  }
+}

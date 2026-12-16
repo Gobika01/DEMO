@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-ivory: #F5F0E5;
+    --color-sandstone: #E9DDC8;
+    --color-cream: #FFFDF7;
+    --color-maroon: #702B27;
+    --color-gold: #B9954B;
+    --color-brown: #30241D;
+    --color-charcoal: #51473D;
+    --color-border-gold: #D4C19A;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F0E5;
+    color: #51473D;
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans Tamil', sans-serif;
+    line-height: 1.75;
+    overflow-x: hidden;
+    background-color: #F5F0E5;
+    color: #51473D;
+  }
+
+  h1, h2, h3, h4, .font-serif-display {
+    font-family: 'Playfair Display', 'Noto Serif Tamil', serif;
+  }
+
+  /* Ensure Tamil rendering never breaks ligatures with wide letter-spacing */
+  .lang-ta body {
+    font-family: 'Noto Sans Tamil', 'Inter', sans-serif;
+    line-height: 1.9;
+  }
+
+  .lang-ta h1,
+  .lang-ta h2,
+  .lang-ta h3,
+  .lang-ta h4,
+  .lang-ta .font-serif-display,
+  .font-tamil-serif {
+    font-family: 'Noto Serif Tamil', 'Playfair Display', serif;
+    line-height: 1.48;
+  }
+
+  .lang-ta *:not(.font-mono) {
+    letter-spacing: 0.01em !important;
+  }
+}
+
+/* Warm heritage scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E9DDC8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B9954B;
+  border: 1px solid #F5F0E5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #702B27;
+}
+
+/* Hide scrollbar for horizontal cinematic strips while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

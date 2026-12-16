@@ -1,0 +1,127 @@
+{
+  "pageMeta": {
+    "eyebrow": { "en": "Page V — Curated Features", "ta": "பகுதி 5 — திருக்கோயில் சிறப்பம்சங்கள்" },
+    "title": { "en": "Temple Highlights", "ta": "திருக்கோயில் சிறப்பம்சங்கள்" },
+    "subtitle": {
+      "en": "DEMO CONTENT: A modular, categorized gallery of notable features across the sanctuary. New highlights can be added directly to the JSON dataset without changing page structure.",
+      "ta": "மாதிரி உள்ளடக்கம்: திருக்கோயிலின் முக்கியச் சிறப்பம்சங்களை வகைப்படுத்திக் காட்டும் பகுதி. பக்க அமைப்பை மாற்றாமல் தரவுக் கோப்பின் வழியே புதிய பதிவுகளை எளிதில் சேர்க்கலாம்."
+    }
+  },
+  "categories": [
+    { "id": "all", "label": { "en": "All Highlights", "ta": "அனைத்துச் சிறப்பம்சங்களும்" } },
+    { "id": "sanctums", "label": { "en": "Sacred Spaces", "ta": "புனித இடங்கள்" } },
+    { "id": "hill-features", "label": { "en": "Hilltop & Pathways", "ta": "மலை மற்றும் பாதைகள்" } },
+    { "id": "cultural-life", "label": { "en": "Festivals & Living Heritage", "ta": "திருவிழாக்கள் & வாழும் மரபு" } },
+    { "id": "artistry", "label": { "en": "Stone Craft & Art", "ta": "சிற்பம் மற்றும் கலை" } }
+  ],
+  "items": [
+    {
+      "contentId": "HL-DEMO-001",
+      "categoryId": "sanctums",
+      "imageKey": "sanctumLamps",
+      "title": {
+        "en": "Principal Hilltop Sanctum (Demo Feature)",
+        "ta": "மலை உச்சி முதன்மைச் சந்நிதி (மாதிரி)"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder highlight card dedicated to the central sanctuary of Arulmigu Ardhanareeswarar.",
+        "ta": "மாதிரி உள்ளடக்கம்: அருள்மிகு அர்த்தநாரீஸ்வரர் முதன்மைச் சந்நிதியைக் குறிக்கும் தற்காலிகச் சிறப்பம்ச அட்டை."
+      },
+      "fullDescription": {
+        "en": "DEMO CONTENT: This expandable card demonstrates how verified descriptions of sanctum traditions, spatial orientation, and archival citations will be presented cleanly for visitors and researchers.",
+        "ta": "மாதிரி உள்ளடக்கம்: சந்நிதி மரபுகள், திசை அமைப்பு மற்றும் ஆவண மேற்கோள்கள் எவ்வாறு தெளிவாக வழங்கப்படும் என்பதை இவ்விரிவாக்கப் பகுதி காட்டுகிறது."
+      },
+      "sourceIds": ["SRC-DEMO-001", "SRC-DEMO-003"]
+    },
+    {
+      "contentId": "HL-DEMO-002",
+      "categoryId": "hill-features",
+      "imageKey": "hillSteps",
+      "title": {
+        "en": "The Ceremonial Stone Stairway (Demo Feature)",
+        "ta": "மலையேறும் கல் படிக்கட்டுப் பாதை (மாதிரி)"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder profile of the scenic stepped ascent winding from the foothills to the temple summit.",
+        "ta": "மாதிரி உள்ளடக்கம்: அடிவாரத்திலிருந்து மலை உச்சி வரை செல்லும் கல் படிக்கட்டுப் பாதைக்கான தற்காலிகப் பதிவு."
+      },
+      "fullDescription": {
+        "en": "DEMO CONTENT: Along the stone climb, resting pavilions, carved rock steps, and panoramic viewpoints offer both pilgrims and heritage visitors a gradual ascent through centuries of built fabric.",
+        "ta": "மாதிரி உள்ளடக்கம்: கல் படிக்கட்டுப் பாதையில் அமைந்துள்ள இளைப்பாறும் மண்டபங்களும் காட்சி முனைகளும் பக்தர்களுக்கும் மரபுப் பயணிகளுக்கும் தனித்துவமான அனுபவத்தை வழங்குகின்றன."
+      },
+      "sourceIds": ["SRC-DEMO-008", "SRC-DEMO-009"]
+    },
+    {
+      "contentId": "HL-DEMO-003",
+      "categoryId": "artistry",
+      "imageKey": "pillarDetail",
+      "title": {
+        "en": "Sculpted Mandapam Halls (Demo Feature)",
+        "ta": "சிற்ப வேலைப்பாடுகள் கொண்ட மண்டபங்கள் (மாதிரி)"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder highlight exploring the carved granite columns and stone-roofed assembly halls.",
+        "ta": "மாதிரி உள்ளடக்கம்: செதுக்கப்பட்ட கருங்கல் தூண்கள் மற்றும் கல் கூரை மண்டபங்களைக் காட்டும் மாதிரிப் பதிவு."
+      },
+      "fullDescription": {
+        "en": "DEMO CONTENT: Intricate pillar brackets, floral medallions, and narrative carvings demonstrate regional Tamil stonecraft traditions.",
+        "ta": "மாதிரி உள்ளடக்கம்: நுணுக்கமான தூண் போதிகைகள், தாமரைப் பதக்கங்கள் மற்றும் சிற்பத் தொகுப்புகள் தமிழ்நாட்டுக் கல் தச்சர்களின் திறமையைப் பறைசாற்றுகின்றன."
+      },
+      "sourceIds": ["SRC-DEMO-004"]
+    },
+    {
+      "contentId": "HL-DEMO-004",
+      "categoryId": "artistry",
+      "imageKey": "inscriptionStone",
+      "title": {
+        "en": "Inscribed Granite Surfaces (Demo Feature)",
+        "ta": "கல்வெட்டுப் பொறிப்புகள் கொண்ட சுவர்கள் (மாதிரி)"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder highlight illustrating how epigraphic heritage forms an integral part of the temple experience.",
+        "ta": "மாதிரி உள்ளடக்கம்: கோயில் சுவர்களில் உள்ள கல்வெட்டுகள் எவ்வாறு கோயில் அனுபவத்தின் முக்கியப் பகுதியாக உள்ளன என்பதைக் காட்டும் மாதிரி."
+      },
+      "fullDescription": {
+        "en": "DEMO CONTENT: Verified epigraphic readings and translations will be linked directly to each featured inscription site within the complex.",
+        "ta": "மாதிரி உள்ளடக்கம்: சரிபார்க்கப்பட்ட கல்வெட்டு வாசகங்களும் விளக்கங்களும் கோயில் வளாகத்தில் உள்ள அந்தந்த இடங்களுடன் இணைக்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-002"]
+    },
+    {
+      "contentId": "HL-DEMO-005",
+      "categoryId": "cultural-life",
+      "imageKey": "palmManuscript",
+      "title": {
+        "en": "Devotional & Literary Lineage (Demo Feature)",
+        "ta": "பக்தி மற்றும் இலக்கிய மரபு (மாதிரி)"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder highlight dedicated to Tamil literary works and manuscript traditions linked with the shrine.",
+        "ta": "மாதிரி உள்ளடக்கம்: இத்திருத்தலத்துடன் தொடர்புடைய தமிழ் இலக்கியங்கள் மற்றும் சுவடி மரபைக் குறிக்கும் மாதிரிப் பதிவு."
+      },
+      "fullDescription": {
+        "en": "DEMO CONTENT: Manuscript preservation, hymn singing traditions, and classical poetic references will be documented here with proper citations.",
+        "ta": "மாதிரி உள்ளடக்கம்: ஓலைச்சுவடிப் பாதுகாப்பு, திருமுறைப் பாராயண மரபு மற்றும் செவ்வியல் பாடல் குறிப்புகள் உரிய ஆதாரங்களுடன் இங்கு தொகுக்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-003", "SRC-DEMO-007"]
+    },
+    {
+      "contentId": "HL-DEMO-006",
+      "categoryId": "cultural-life",
+      "imageKey": "templeCity",
+      "title": {
+        "en": "Annual Civic & Temple Festivals (Demo Feature)",
+        "ta": "ஆண்டுத் திருவிழாக்களும் நகர ஒற்றுமையும் (மாதிரி)"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder card demonstrating seasonal festival schedules and town-wide cultural participation.",
+        "ta": "மாதிரி உள்ளடக்கம்: பருவகாலத் திருவிழாக்களையும் நகர மக்களின் பண்பாட்டுப் பங்கேற்பையும் காட்டும் மாதிரிப் பதிவு."
+      },
+      "fullDescription": {
+        "en": "DEMO CONTENT: Detailed historical notes on processional routes around Tiruchengode streets and community traditions will replace this placeholder.",
+        "ta": "மாதிரி உள்ளடக்கம்: திருச்செங்கோடு வீதிகளில் நடைபெறும் திருவிழா ஊர்வலப் பாதைகள் மற்றும் சமூக மரபுகள் குறித்த ஆய்வுக் குறிப்புகள் இங்கு சேர்க்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-006", "SRC-DEMO-007"]
+    }
+  ]
+}

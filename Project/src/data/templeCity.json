@@ -1,0 +1,161 @@
+{
+  "pageMeta": {
+    "eyebrow": { "en": "Page VI — Civic & Cultural Identity", "ta": "பகுதி 6 — கோயில் நகரம்" },
+    "title": { "en": "The Temple City: Tiruchengode", "ta": "கோயில் நகரம்: திருச்செங்கோடு" },
+    "subtitle": {
+      "en": "DEMO CONTENT: Exploring how the sacred red hill and the historic town of Tiruchengode shaped each other across cultural memory, literature, and civic life.",
+      "ta": "மாதிரி உள்ளடக்கம்: புனிதச் செங்கோட்டு மலையும் திருச்செங்கோடு நகரமும் பண்பாடு, இலக்கியம் மற்றும் நகர வாழ்வில் எவ்வாறு இணைந்து வளர்ந்தன என்பதைக் காண்க."
+    },
+    "imageKey": "templeCity"
+  },
+  "sections": [
+    {
+      "contentId": "CITY-INTRO-001",
+      "type": "introduction",
+      "heading": {
+        "en": "Introduction to Tiruchengode",
+        "ta": "திருச்செங்கோடு நகர அறிமுகம்"
+      },
+      "body": {
+        "en": "DEMO CONTENT: Tiruchengode (historically associated with its striking red-granite hill) is a classic Tamil temple town where topography, sacred geography, and everyday urban life are deeply intertwined. This prototype section outlines the civic profile of the town.",
+        "ta": "மாதிரி உள்ளடக்கம்: செந்நிறக் கருங்கல் மலையை மையமாகக் கொண்ட திருச்செங்கோடு, நிலவியல், புனித அமைப்பு மற்றும் அன்றாட நகர வாழ்வு ஆகியவை பின்னிப் பிணைந்த ஒரு தனித்துவமான தமிழ் கோயில் நகரமாகும்."
+      },
+      "imageKey": "templeCity",
+      "sourceIds": ["SRC-DEMO-005", "SRC-DEMO-009"]
+    },
+    {
+      "contentId": "CITY-HIST-001",
+      "type": "historical-background",
+      "heading": {
+        "en": "Historical Background & Regional Context",
+        "ta": "வரலாற்றுப் பின்னணியும் மண்டலத் தொடர்பும்"
+      },
+      "body": {
+        "en": "DEMO CONTENT: Placeholder slot reserved for verified historical synthesis on Tiruchengode's role within the Kongu region's trade routes, settlements, and agricultural commons. No unverified dates or political claims are presented here.",
+        "ta": "மாதிரி உள்ளடக்கம்: கொங்கு மண்டல வணிகப் பாதைகள், குடியேற்றங்கள் மற்றும் வேளாண் சமூக அமைப்பில் திருச்செங்கோட்டின் பங்கு குறித்த சரிபார்க்கப்பட்ட வரலாற்றுத் தொகுப்பிற்கான மாதிரி இடம்."
+      },
+      "imageKey": "inscriptionStone",
+      "sourceIds": ["SRC-DEMO-001", "SRC-DEMO-005"]
+    },
+    {
+      "contentId": "CITY-CULT-001",
+      "type": "cultural-identity",
+      "heading": {
+        "en": "Cultural Identity & Living Traditions",
+        "ta": "பண்பாட்டு அடையாளமும் வாழும் மரபுகளும்"
+      },
+      "body": {
+        "en": "DEMO CONTENT: From weaving and artisan communities to devotional music and seasonal temple gatherings, Tiruchengode's civic identity has long been nourished by cultural exchange between hill and town.",
+        "ta": "மாதிரி உள்ளடக்கம்: நெசவு மற்றும் கைவினைக் கலைஞர்கள் முதல் பக்தி இசை மற்றும் பருவகாலத் திருவிழாக்கள் வரை, மலைக்கும் நகரத்திற்கும் இடையிலான பண்பாட்டுப் பரிமாற்றமே திருச்செங்கோட்டின் அடையாளமாகத் திகழ்கிறது."
+      },
+      "imageKey": "templeTank",
+      "sourceIds": ["SRC-DEMO-006", "SRC-DEMO-007"]
+    },
+    {
+      "contentId": "CITY-LIT-001",
+      "type": "literary-references",
+      "heading": {
+        "en": "Literary References to the Town & Hill",
+        "ta": "நகரமும் மலையும் குறித்த இலக்கியக் குறிப்புகள்"
+      },
+      "body": {
+        "en": "DEMO CONTENT: Classical Tamil poetry, devotional hymns, and regional chronicles preserve rich place-names and imagery of the sacred hill. Verified textual excerpts and literary citations will populate this slot in Phase 2.",
+        "ta": "மாதிரி உள்ளடக்கம்: செவ்வியல் தமிழ் இலக்கியங்களும் பக்திப் பாடல்களும் திருச்செங்கோடு மலை மற்றும் நகரம் குறித்த பல இடப்பெயர்களையும் வர்ணனைகளையும் பதிவு செய்துள்ளன. அடுத்த கட்டத்தில் சரிபார்க்கப்பட்ட பாடல் வரிகள் சேர்க்கப்படும்."
+      },
+      "imageKey": "palmManuscript",
+      "sourceIds": ["SRC-DEMO-003"]
+    }
+  ],
+  "cityExploration": {
+    "heading": {
+      "en": "Illustrated City Exploration (Demo Spatial Guide)",
+      "ta": "நகர வரைபட ஆய்வு (மாதிரி இட அமைப்பு வழிகாட்டி)"
+    },
+    "subtitle": {
+      "en": "Select a placeholder landmark zone below to inspect how hill-to-town heritage routes, historic streets, and documented connections will be explored interactively.",
+      "ta": "மலையிலிருந்து நகரம் வரையிலான மரபுப் பாதைகள், பழைய வீதிகள் மற்றும் ஆவணத் தொடர்புகள் எவ்வாறு ஆராயப்படும் என்பதைக் காணக் கீழே உள்ள மாதிரி இடங்களைத் தேர்ந்தெடுக்கவும்."
+    },
+    "zones": [
+      {
+        "contentId": "ZONE-DEMO-01",
+        "code": "01",
+        "zoneType": { "en": "Summit Landmark (Placeholder)", "ta": "மலை உச்சி அடையாளம் (மாதிரி)" },
+        "title": {
+          "en": "Hilltop Sanctuary & Sacred Precinct",
+          "ta": "மலை உச்சித் திருக்கோயில் வளாகம்"
+        },
+        "distanceNote": { "en": "Elevation Node — Placeholder", "ta": "உயரப் பகுதி — மாதிரி" },
+        "description": {
+          "en": "DEMO CONTENT: Anchors the town visually and culturally from the summit of the granite hillock.",
+          "ta": "மாதிரி உள்ளடக்கம்: கருங்கல் மலையின் உச்சியிலிருந்து நகரத்திற்குப் பண்பாட்டு மையமாகத் திகழ்கிறது."
+        },
+        "documentedConnection": {
+          "en": "DEMO CONNECTION: Epigraphic and survey records linking hilltop shrine maintenance with surrounding town commons will be cited here.",
+          "ta": "மாதிரித் தொடர்பு: மலைக்கோயில் பராமரிப்பைச் சுற்றியுள்ள நகரப் பகுதிகளுடன் இணைக்கும் கல்வெட்டு மற்றும் ஆய்வு ஆவணங்கள் இங்கு குறிப்பிடப்படும்."
+        },
+        "imageKey": "heroTemple",
+        "sourceIds": ["SRC-DEMO-001", "SRC-DEMO-002"]
+      },
+      {
+        "contentId": "ZONE-DEMO-02",
+        "code": "02",
+        "zoneType": { "en": "Ascent Corridor (Placeholder)", "ta": "மலையேறும் பாதை (மாதிரி)" },
+        "title": {
+          "en": "Stepped Hill Pathway & Rest Mandapams",
+          "ta": "கல் படிக்கட்டுப் பாதை மற்றும் வழிநடை மண்டபங்கள்"
+        },
+        "distanceNote": { "en": "Hill Slope — Placeholder", "ta": "மலைச் சரிவு — மாதிரி" },
+        "description": {
+          "en": "DEMO CONTENT: Connects the historic foothill approach directly to the upper sanctuary through stone steps and pavilions.",
+          "ta": "மாதிரி உள்ளடக்கம்: அடிவார நுழைவாயிலை மலை உச்சி வளாகத்துடன் கல் படிக்கட்டுகள் மற்றும் மண்டபங்கள் வழியாக இணைக்கிறது."
+        },
+        "documentedConnection": {
+          "en": "DEMO CONNECTION: Placeholder for documented charitable endowments establishing resting pavilions along the ascent.",
+          "ta": "மாதிரித் தொடர்பு: மலைப்பாதை மண்டபங்களை நிறுவிய தர்மக் கொடைகள் குறித்த ஆவணங்களுக்கான மாதிரி இடம்."
+        },
+        "imageKey": "hillSteps",
+        "sourceIds": ["SRC-DEMO-004", "SRC-DEMO-008"]
+      },
+      {
+        "contentId": "ZONE-DEMO-03",
+        "code": "03",
+        "zoneType": { "en": "Foothill Precinct (Placeholder)", "ta": "அடிவாரப் பகுதி (மாதிரி)" },
+        "title": {
+          "en": "Foothill Shrine & Car Streets (Ratha Veethi)",
+          "ta": "அடிவாரச் சந்நிதி மற்றும் தேரோடும் வீதிகள்"
+        },
+        "distanceNote": { "en": "Town Core — Placeholder", "ta": "நகர மையம் — மாதிரி" },
+        "description": {
+          "en": "DEMO CONTENT: Represents the traditional processional streets and foothill civic spaces surrounding the base of the hill.",
+          "ta": "மாதிரி உள்ளடக்கம்: மலை அடிவாரத்தைச் சுற்றியுள்ள பாரம்பரியத் தேரோடும் வீதிகள் மற்றும் நகரப் பொது வெளிகளைக் குறிக்கிறது."
+        },
+        "documentedConnection": {
+          "en": "DEMO CONNECTION: Placeholder for historic street plans, festival procession chronicles, and municipal heritage surveys.",
+          "ta": "மாதிரித் தொடர்பு: பழைய வீதி வரைபடங்கள், திருவிழா ஊர்வலப் பதிவுகள் மற்றும் நகர மரபு ஆய்வுகளுக்கான மாதிரி இடம்."
+        },
+        "imageKey": "templeCity",
+        "sourceIds": ["SRC-DEMO-005", "SRC-DEMO-006"]
+      },
+      {
+        "contentId": "ZONE-DEMO-04",
+        "code": "04",
+        "zoneType": { "en": "Civic Heritage Zone (Placeholder)", "ta": "நகர மரபுப் பகுதி (மாதிரி)" },
+        "title": {
+          "en": "Historic Water Bodies, Tanks & Town Quarters",
+          "ta": "பழமையான தீர்த்தக் குளங்கள் மற்றும் நகரக் குடியிருப்புகள்"
+        },
+        "distanceNote": { "en": "Surrounding Town — Placeholder", "ta": "சுற்றியுள்ள நகரம் — மாதிரி" },
+        "description": {
+          "en": "DEMO CONTENT: Highlights traditional water-conservation structures, heritage neighbourhoods, and artisan quarters of Tiruchengode.",
+          "ta": "மாதிரி உள்ளடக்கம்: திருச்செங்கோட்டின் பாரம்பரிய நீர்நிலைகள், பழைய குடியிருப்புகள் மற்றும் கைவினைப் பகுதிகளைக் காட்டுகிறது."
+        },
+        "documentedConnection": {
+          "en": "DEMO CONNECTION: Gazetteer entries and archival maps documenting urban growth around the sacred hill will be attached here.",
+          "ta": "மாதிரித் தொடர்பு: புனித மலையைச் சுற்றிய நகர வளர்ச்சியை ஆவணப்படுத்தும் அரசிதழ் பதிவுகளும் வரைபடங்களும் இங்கு இணைக்கப்படும்."
+        },
+        "imageKey": "templeTank",
+        "sourceIds": ["SRC-DEMO-009"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "pageMeta": {
+    "title": {
+      "en": "Sources & Documentary References",
+      "ta": "ஆதாரங்கள் மற்றும் ஆவணக் குறிப்புகள்"
+    },
+    "subtitle": {
+      "en": "Transparent archival registry linking every historical narrative to its supporting records. All entries below are SAMPLE REFERENCES for prototype demonstration.",
+      "ta": "ஒவ்வொரு வரலாற்றுப் பதிவையும் அதற்கான ஆதார ஆவணங்களுடன் இணைக்கும் வெளிப்படையான காப்பகப் பட்டியல். கீழே உள்ளவை அனைத்தும் முன்மாதிரிக்கான மாதிரி ஆதாரங்களாகும்."
+    },
+    "searchPlaceholder": {
+      "en": "Search by Source ID, title, author, or topic...",
+      "ta": "ஆதார எண், தலைப்பு, ஆசிரியர் அல்லது பொருள் மூலம் தேடுக..."
+    },
+    "allCategories": {
+      "en": "All Categories",
+      "ta": "அனைத்து வகைகளும்"
+    },
+    "previewTitle": {
+      "en": "Document Preview Placeholder",
+      "ta": "ஆவண முன்னோட்ட இடநிரப்பி"
+    },
+    "previewNotice": {
+      "en": "This is a prototype interface placeholder. Scanned archival pages, epigraphic transcriptions, or verified bibliographic links will be attached here when original research materials are integrated.",
+      "ta": "இது முன்மாதிரி இடைமுக இடநிரப்பியாகும். அசல் ஆய்வு ஆவணங்கள் இணைக்கப்படும்போது ஸ்கேன் செய்யப்பட்ட ஆவணப் பக்கங்களும் கல்வெட்டுப் படிகளும் இங்கு காண்பிக்கப்படும்."
+    }
+  },
+  "categories": [
+    {
+      "id": "historical-books",
+      "label": { "en": "Historical Books", "ta": "வரலாற்று நூல்கள்" }
+    },
+    {
+      "id": "research-articles",
+      "label": { "en": "Research Articles", "ta": "ஆய்வுக் கட்டுரைகள்" }
+    },
+    {
+      "id": "academic-journals",
+      "label": { "en": "Academic Journals", "ta": "கல்வி ஆய்விதழ்கள்" }
+    },
+    {
+      "id": "tamil-literature",
+      "label": { "en": "Tamil Literature", "ta": "தமிழ் இலக்கியம்" }
+    },
+    {
+      "id": "newspapers",
+      "label": { "en": "Newspapers", "ta": "செய்தித்தாள்கள்" }
+    },
+    {
+      "id": "inscriptions",
+      "label": { "en": "Inscriptions", "ta": "கல்வெட்டுகள்" }
+    },
+    {
+      "id": "oral-history",
+      "label": { "en": "Oral History", "ta": "வாய்மொழி வரலாறு" }
+    },
+    {
+      "id": "historical-photographs",
+      "label": { "en": "Historical Photographs", "ta": "பழமையான புகைப்படங்கள்" }
+    },
+    {
+      "id": "other-documentary",
+      "label": { "en": "Other Documentary Sources", "ta": "பிற ஆவண ஆதாரங்கள்" }
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-DEMO-001",
+      "categoryId": "historical-books",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Regional Heritage Monograph Placeholder (Vol. I)",
+        "ta": "[மாதிரி ஆதாரம்] மண்டல மரபு வரலாற்று நூல் இடநிரப்பி (தொகுதி 1)"
+      },
+      "author": {
+        "en": "Sample Author / Editorial Placeholder A",
+        "ta": "மாதிரி ஆசிரியர் / தொகுப்பாசிரியர் 1"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Heritage Press Placeholder",
+        "ta": "மாதிரி மரபு பதிப்பகம் (இடநிரப்பி)"
+      },
+      "language": {
+        "en": "English & Tamil",
+        "ta": "ஆங்கிலம் மற்றும் தமிழ்"
+      },
+      "pageReferences": {
+        "en": "Sample pp. 12–28 (Placeholder)",
+        "ta": "மாதிரி பக்கங்கள் 12–28 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Hill Temple Origins & Spatial Layout",
+        "ta": "மலைக்கோயில் தோற்றம் மற்றும் இட அமைப்பு"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Demonstrates how published regional heritage monographs will be catalogued with volume, page span, and verified repository links in Phase 2.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: வெளியிடப்பட்ட மண்டல வரலாற்று நூல்கள் தொகுதி, பக்க எண்கள் மற்றும் ஆவண இணைப்புகளுடன் எவ்வாறு வகைப்படுத்தப்படும் என்பதைக் காட்டும் மாதிரிப் பதிவு."
+      },
+      "documentUrl": "#placeholder-document-src-001"
+    },
+    {
+      "sourceId": "SRC-DEMO-002",
+      "categoryId": "inscriptions",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Epigraphic Pillar Survey Record Placeholder #A-04",
+        "ta": "[மாதிரி ஆதாரம்] தூண் கல்வெட்டு ஆய்வுப் பதிவு இடநிரப்பி #A-04"
+      },
+      "author": {
+        "en": "Sample Epigraphy Documentation Unit",
+        "ta": "மாதிரி கல்வெட்டியல் ஆவணக் குழு"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Epigraphic Corpus Archive",
+        "ta": "மாதிரி கல்வெட்டுத் தொகுப்பு காப்பகம்"
+      },
+      "language": {
+        "en": "Tamil (Epigraphic Script Placeholder)",
+        "ta": "தமிழ் (கல்வெட்டு எழுத்து மாதிரி)"
+      },
+      "pageReferences": {
+        "en": "Sample Inscription Index No. 04 (Placeholder)",
+        "ta": "மாதிரி கல்வெட்டு எண் 04 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Stone Inscriptions & Temple Endowments",
+        "ta": "கல்வெட்டுகள் மற்றும் கோயில் கொடைகள்"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Represents stone inscription records located across temple mandapams and plinth walls, awaiting verified transcription numbers.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: கோயில் மண்டபங்கள் மற்றும் அடித்தளச் சுவர்களில் காணப்படும் கல்வெட்டுப் பதிவுகளுக்கான மாதிரி ஆவண வடிவமைப்பு."
+      },
+      "documentUrl": "#placeholder-document-src-002"
+    },
+    {
+      "sourceId": "SRC-DEMO-003",
+      "categoryId": "tamil-literature",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Classical Devotional Corpus Reference Placeholder",
+        "ta": "[மாதிரி ஆதாரம்] செவ்வியல் பக்தி இலக்கியத் தொகுப்பு இடநிரப்பி"
+      },
+      "author": {
+        "en": "Sample Literary Compiler Placeholder",
+        "ta": "மாதிரி இலக்கியத் தொகுப்பாசிரியர்"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Classical Text Edition",
+        "ta": "மாதிரி செவ்வியல் பதிப்பு"
+      },
+      "language": {
+        "en": "Tamil",
+        "ta": "தமிழ்"
+      },
+      "pageReferences": {
+        "en": "Sample Verse Section 1–4 (Placeholder)",
+        "ta": "மாதிரி பாடல் பகுதி 1–4 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Literary References to Tiruchengode Hill",
+        "ta": "திருச்செங்கோடு மலை குறித்த இலக்கியக் குறிப்புகள்"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Placeholder entry illustrating citations from classical Tamil poetic traditions and devotional hymns referencing the sacred hill.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: புனித மலையைக் குறிப்பிடும் பழந்தமிழ் இலக்கியம் மற்றும் பக்திப் பாடல்களுக்கான மேற்கோள் அமைப்பைக் காட்டும் மாதிரி."
+      },
+      "documentUrl": "#placeholder-document-src-003"
+    },
+    {
+      "sourceId": "SRC-DEMO-004",
+      "categoryId": "research-articles",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Architectural Typology of Hill Sanctuaries (Draft Study)",
+        "ta": "[மாதிரி ஆதாரம்] மலைக்கோயில் கட்டிடக்கலை ஆய்வுக் கட்டுரை (மாதிரி)"
+      },
+      "author": {
+        "en": "Sample Researcher Placeholder B",
+        "ta": "மாதிரி ஆய்வாளர் 2"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Heritage Working Papers",
+        "ta": "மாதிரி மரபு ஆய்வுக் கட்டுரைத் தொடர்"
+      },
+      "language": {
+        "en": "English",
+        "ta": "ஆங்கிலம்"
+      },
+      "pageReferences": {
+        "en": "Sample pp. 45–61 (Placeholder)",
+        "ta": "மாதிரி பக்கங்கள் 45–61 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Mandapam Colonnades & Gopuram Structure",
+        "ta": "மண்டபத் தூண்கள் மற்றும் கோபுர அமைப்பு"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Demonstrates peer-reviewed or working-paper research citations supporting architectural and sculptural descriptions.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: கட்டிடக்கலை மற்றும் சிற்ப விளக்கங்களுக்கு ஆதாரமாக அமையும் ஆய்வுக் கட்டுரைப் பதிவின் மாதிரி."
+      },
+      "documentUrl": "#placeholder-document-src-004"
+    },
+    {
+      "sourceId": "SRC-DEMO-005",
+      "categoryId": "academic-journals",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Journal of South Indian Temple Studies — Issue Placeholder",
+        "ta": "[மாதிரி ஆதாரம்] தென்னிந்தியக் கோயில் ஆய்விதழ் — மாதிரி இதழ்"
+      },
+      "author": {
+        "en": "Sample Academic Contributor C",
+        "ta": "மாதிரி கல்வி ஆய்வாளர் 3"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample University Heritage Journal",
+        "ta": "மாதிரி பல்கலைக்கழக மரபு ஆய்விதழ்"
+      },
+      "language": {
+        "en": "English",
+        "ta": "ஆங்கிலம்"
+      },
+      "pageReferences": {
+        "en": "Sample Vol. II, pp. 102–118 (Placeholder)",
+        "ta": "மாதிரி தொகுதி 2, பக்கங்கள் 102–118"
+      },
+      "relatedTopic": {
+        "en": "Sacred Urbanism & Temple-Town Economy",
+        "ta": "கோயில் நகர அமைப்பும் பண்பாட்டுத் தொடர்பும்"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Structured academic journal slot reserved for verified scholarly articles on Kongu region temple towns.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: கொங்கு மண்டலக் கோயில் நகரங்கள் குறித்த அங்கீகரிக்கப்பட்ட கல்வி ஆய்விதழ் கட்டுரைகளுக்கான மாதிரி இடம்."
+      },
+      "documentUrl": "#placeholder-document-src-005"
+    },
+    {
+      "sourceId": "SRC-DEMO-006",
+      "categoryId": "newspapers",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Regional Newspaper Cultural Supplement Placeholder",
+        "ta": "[மாதிரி ஆதாரம்] மண்டல செய்தித்தாள் பண்பாட்டு இணைப்பு (மாதிரி)"
+      },
+      "author": {
+        "en": "Sample Heritage Correspondent",
+        "ta": "மாதிரி மரபு செய்தியாளர்"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Daily Press Archive",
+        "ta": "மாதிரி நாளிதழ் ஆவணக் காப்பகம்"
+      },
+      "language": {
+        "en": "Tamil",
+        "ta": "தமிழ்"
+      },
+      "pageReferences": {
+        "en": "Sample Feature Page 03 (Placeholder)",
+        "ta": "மாதிரி சிறப்புப் பக்கம் 03 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Annual Festivals & Civic Heritage",
+        "ta": "ஆண்டுத் திருவிழாக்கள் மற்றும் நகர மரபு"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Illustrates how archival newspaper features on civic festivals and restoration efforts will be documented.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: திருவிழாக்கள் மற்றும் திருப்பணிகள் குறித்த செய்தித்தாள் கட்டுரைகள் எவ்வாறு ஆவணப்படுத்தப்படும் என்பதற்கான மாதிரி."
+      },
+      "documentUrl": "#placeholder-document-src-006"
+    },
+    {
+      "sourceId": "SRC-DEMO-007",
+      "categoryId": "oral-history",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Community Oral Tradition Recording Placeholder",
+        "ta": "[மாதிரி ஆதாரம்] வாய்மொழி மரபு ஆவணப் பதிவு (மாதிரி)"
+      },
+      "author": {
+        "en": "Sample Field Interview Archive",
+        "ta": "மாதிரி கள ஆய்வு நேர்காணல் காப்பகம்"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "E-Guide Field Documentation Unit (Demo)",
+        "ta": "மின்-வழிகாட்டி கள ஆவணப் பிரிவு (மாதிரி)"
+      },
+      "language": {
+        "en": "Tamil",
+        "ta": "தமிழ்"
+      },
+      "pageReferences": {
+        "en": "Sample Transcript Log #07 (Placeholder)",
+        "ta": "மாதிரி எழுத்துப்பதிவு #07 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Traditional Beliefs & Local Storytelling",
+        "ta": "மரபு நம்பிக்கைகள் மற்றும் உள்ளூர்க் கதைகள்"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Captures oral traditions separately from verified epigraphic or archival records so visitors understand source provenance.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: வாய்மொழி மரபுகளைக் கல்வெட்டு மற்றும் ஆவண ஆதாரங்களிலிருந்து தனித்துப் பிரித்துக் காட்டும் மாதிரிப் பதிவு."
+      },
+      "documentUrl": "#placeholder-document-src-007"
+    },
+    {
+      "sourceId": "SRC-DEMO-008",
+      "categoryId": "historical-photographs",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Archival Photographic Folio Placeholder",
+        "ta": "[மாதிரி ஆதாரம்] பழமையான புகைப்படத் தொகுப்பு (மாதிரி)"
+      },
+      "author": {
+        "en": "Sample Photographic Collection",
+        "ta": "மாதிரி புகைப்படக் காப்பகம்"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Visual Heritage Repository",
+        "ta": "மாதிரி காட்சி மரபு காப்பகம்"
+      },
+      "language": {
+        "en": "Visual Archive",
+        "ta": "காட்சி ஆவணம்"
+      },
+      "pageReferences": {
+        "en": "Sample Plate 01–06 (Placeholder)",
+        "ta": "மாதிரி படம் 01–06 (இடநிரப்பி)"
+      },
+      "relatedTopic": {
+        "en": "Historic Views of Hill Stairway & Gopuram",
+        "ta": "மலைப்பாதை மற்றும் கோபுரத்தின் பழைய தோற்றம்"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Reserved for verified historical photographs and survey plates. Prototype images currently displayed are illustrative placeholders.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: சரிபார்க்கப்பட்ட பழமையான புகைப்படங்களுக்கான மாதிரி இடம். தற்போது காட்டப்படும் படங்கள் மாதிரி காட்சிப் படங்களாகும்."
+      },
+      "documentUrl": "#placeholder-document-src-008"
+    },
+    {
+      "sourceId": "SRC-DEMO-009",
+      "categoryId": "other-documentary",
+      "isSampleReference": true,
+      "title": {
+        "en": "[SAMPLE REF] Temple Gazetteer & Survey Record Placeholder",
+        "ta": "[மாதிரி ஆதாரம்] கோயில் விவரச்சுவடி மற்றும் நில அளவைப் பதிவு (மாதிரி)"
+      },
+      "author": {
+        "en": "Sample Archival Compiler D",
+        "ta": "மாதிரி ஆவணத் தொகுப்பாளர் 4"
+      },
+      "year": { "en": "Placeholder Year", "ta": "மாதிரி ஆண்டு (இடநிரப்பி)" },
+      "publisher": {
+        "en": "Sample Public Archive Placeholder",
+        "ta": "மாதிரி பொது ஆவணக் காப்பகம்"
+      },
+      "language": {
+        "en": "English",
+        "ta": "ஆங்கிலம்"
+      },
+      "pageReferences": {
+        "en": "Sample Gazetteer Entry 14 (Placeholder)",
+        "ta": "மாதிரி விவரச்சுவடிப் பதிவு 14"
+      },
+      "relatedTopic": {
+        "en": "Tiruchengode Civic & Hill Landmarks",
+        "ta": "திருச்செங்கோடு நகர மற்றும் மலை அடையாளங்கள்"
+      },
+      "summary": {
+        "en": "SAMPLE REFERENCE RECORD: Placeholder for gazetteers, architectural drawings, and administrative survey documents.",
+        "ta": "மாதிரி ஆதாரப் பதிவு: அரசிதழ் விவரச்சுவடிகள், கட்டிட வரைபடங்கள் மற்றும் நில அளவை ஆவணங்களுக்கான மாதிரிப் பதிவு."
+      },
+      "documentUrl": "#placeholder-document-src-009"
+    }
+  ]
+}

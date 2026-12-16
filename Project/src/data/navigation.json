@@ -1,0 +1,132 @@
+{
+  "brand": {
+    "code": { "en": "E-GUIDE", "ta": "மின்-வழிகாட்டி" },
+    "templeTa": "அருள்மிகு அர்த்தநாரீஸ்வரர் திருக்கோயில்",
+    "templeEn": "Arulmigu Ardhanareeswarar Temple",
+    "location": {
+      "en": "Tiruchengode, Tamil Nadu",
+      "ta": "திருச்செங்கோடு, தமிழ்நாடு"
+    }
+  },
+  "navLinks": [
+    {
+      "id": "home",
+      "path": "/",
+      "label": { "en": "Home", "ta": "முகப்பு" }
+    },
+    {
+      "id": "history",
+      "path": "/history",
+      "label": { "en": "History", "ta": "வரலாறு" }
+    },
+    {
+      "id": "stories",
+      "path": "/stories",
+      "label": { "en": "Stories & Legends", "ta": "கதைகள் & மரபுகள்" }
+    },
+    {
+      "id": "architecture",
+      "path": "/architecture",
+      "label": { "en": "Architecture", "ta": "கட்டிடக்கலை" }
+    },
+    {
+      "id": "highlights",
+      "path": "/highlights",
+      "label": { "en": "Temple Highlights", "ta": "சிறப்பம்சங்கள்" }
+    },
+    {
+      "id": "temple-city",
+      "path": "/temple-city",
+      "label": { "en": "The Temple City", "ta": "கோயில் நகரம்" }
+    },
+    {
+      "id": "sources",
+      "path": "/sources",
+      "label": { "en": "Sources", "ta": "ஆதாரங்கள்" }
+    }
+  ],
+  "ui": {
+    "demoBadge": {
+      "en": "DEMO CONTENT — PROVISIONAL PROTOTYPE TEXT",
+      "ta": "மாதிரி உள்ளடக்கம் — தற்காலிக முன்மாதிரிப் பதிவு"
+    },
+    "sampleRefBadge": {
+      "en": "SAMPLE REFERENCE — UI PLACEHOLDER RECORD",
+      "ta": "மாதிரி ஆதாரம் — தற்காலிகப் பதிவு"
+    },
+    "prototypeImageNote": {
+      "en": "Prototype Illustrative Visual (Placeholder)",
+      "ta": "மாதிரி காட்சிப் படம் (தற்காலிகப் படம்)"
+    },
+    "viewSources": {
+      "en": "View Sources",
+      "ta": "ஆதாரங்களைக் காண்க"
+    },
+    "readMore": {
+      "en": "Read More",
+      "ta": "மேலும் படிக்க"
+    },
+    "readLess": {
+      "en": "Show Less",
+      "ta": "சுருக்கமாகக் காண்க"
+    },
+    "explore": {
+      "en": "Explore",
+      "ta": "ஆராய்க"
+    },
+    "backToTop": {
+      "en": "Back to Top",
+      "ta": "மேலே செல்க"
+    },
+    "close": {
+      "en": "Close",
+      "ta": "மூடுக"
+    },
+    "sourceReferencesTitle": {
+      "en": "Supporting Source References",
+      "ta": "இணைக்கப்பட்ட ஆதாரக் குறிப்புகள்"
+    },
+    "openFullSources": {
+      "en": "Browse All Sources",
+      "ta": "அனைத்து ஆதாரங்களையும் காண்க"
+    },
+    "prototypeBanner": {
+      "en": "PROTOTYPE NOTICE: All historical narratives, timelines, and citations currently displayed are provisional DEMO CONTENT for structural review. Verified research records will replace these entries in the next phase.",
+      "ta": "முன்மாதிரி அறிவிப்பு: இங்கு காட்டப்படும் அனைத்து வரலாற்றுப் பதிவுகள், காலவரிசைகள் மற்றும் மேற்கோள்கள் கட்டமைப்புச் சரிபார்ப்புக்கான தற்காலிக மாதிரி உள்ளடக்கமே. அடுத்த கட்டத்தில் சரிபார்க்கப்பட்ட ஆய்வுத் தரவுகள் இணைக்கப்படும்."
+    }
+  },
+  "footer": {
+    "tagline": {
+      "en": "A bilingual digital heritage archive dedicated to Arulmigu Ardhanareeswarar Temple and the historical identity of Tiruchengode.",
+      "ta": "அருள்மிகு அர்த்தநாரீஸ்வரர் திருக்கோயில் மற்றும் திருச்செங்கோடு நகரத்தின் வரலாற்று அடையாளத்திற்கான இருமொழி எண்ம மரபு ஆவணக் காப்பகம்."
+    },
+    "navigationHeading": {
+      "en": "Explore Sections",
+      "ta": "பகுதிகள்"
+    },
+    "locationHeading": {
+      "en": "Heritage Site",
+      "ta": "திருக்கோயில் அமைவிடம்"
+    },
+    "locationDetails": {
+      "en": "Arulmigu Ardhanareeswarar Hill Temple, Tiruchengode, Namakkal District, Tamil Nadu, India",
+      "ta": "அருள்மிகு அர்த்தநாரீஸ்வரர் மலைக்கோயில், திருச்செங்கோடு, நாமக்கல் மாவட்டம், தமிழ்நாடு, இந்தியா"
+    },
+    "sourcesHeading": {
+      "en": "Research & Transparency",
+      "ta": "ஆய்வு மற்றும் ஆதார வெளிப்படைத்தன்மை"
+    },
+    "sourcesNote": {
+      "en": "Every historical entry is structured for source-ID traceability. Current entries are labeled demo placeholders.",
+      "ta": "ஒவ்வொரு வரலாற்றுப் பதிவும் ஆதாரக் குறியீட்டுடன் இணைக்கப்பட்டுள்ளது. தற்போதைய பதிவுகள் மாதிரி இடநிரப்பிகளாகும்."
+    },
+    "languageHeading": {
+      "en": "Language Preference",
+      "ta": "மொழித் தேர்வு"
+    },
+    "copyright": {
+      "en": "© 2026 E-GUIDE – Arulmigu Ardhanareeswarar Temple Digital Heritage Prototype. All demonstration content is provisional.",
+      "ta": "© 2026 மின்-வழிகாட்டி – அருள்மிகு அர்த்தநாரீஸ்வரர் திருக்கோயில் எண்ம மரபு முன்மாதிரி. அனைத்து மாதிரி உள்ளடக்கங்களும் தற்காலிகமானவை."
+    }
+  }
+}

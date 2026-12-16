@@ -1,0 +1,154 @@
+{
+  "pageMeta": {
+    "eyebrow": { "en": "Page IV — Visual & Spatial Study", "ta": "பகுதி 4 — கட்டிடக்கலை மற்றும் சிற்பம்" },
+    "title": { "en": "Architecture & Art", "ta": "கட்டிடக்கலை மற்றும் கலை" },
+    "subtitle": {
+      "en": "DEMO CONTENT: Explore granite mandapams, gopuram elevations, stone sculptures, and epigraphic surfaces. Click any card or photograph to inspect detailed notes and source placeholders.",
+      "ta": "மாதிரி உள்ளடக்கம்: கருங்கல் மண்டபங்கள், கோபுர அமைப்புகள், சிற்பங்கள் மற்றும் கல்வெட்டுத் தளங்களை ஆராய்க. விரிவான குறிப்புகள் மற்றும் ஆதாரங்களைப் பார்க்க எந்தவொரு படத்தையும் சொடுக்கவும்."
+    }
+  },
+  "categories": [
+    { "id": "all", "label": { "en": "All Elements", "ta": "அனைத்தும்" } },
+    { "id": "architecture", "label": { "en": "Temple Architecture", "ta": "கோயில் கட்டிடக்கலை" } },
+    { "id": "sculptures", "label": { "en": "Sculptures", "ta": "சிற்பங்கள்" } },
+    { "id": "mandapams", "label": { "en": "Mandapams", "ta": "மண்டபங்கள்" } },
+    { "id": "inscriptions", "label": { "en": "Inscriptions", "ta": "கல்வெட்டுகள்" } },
+    { "id": "gopuram", "label": { "en": "Gopuram", "ta": "கோபுரம்" } },
+    { "id": "sacred-structures", "label": { "en": "Sacred Structures", "ta": "புனிதக் கட்டுமானங்கள்" } },
+    { "id": "details", "label": { "en": "Architectural Details", "ta": "கட்டிட நுணுக்கங்கள்" } }
+  ],
+  "items": [
+    {
+      "contentId": "ARCH-DEMO-001",
+      "categoryId": "gopuram",
+      "imageKey": "gopuramTwilight",
+      "title": {
+        "en": "Hilltop Gopuram & Entrance Threshold",
+        "ta": "மலைக்கோயில் கோபுரமும் நுழைவு வாயிலும்"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder architectural overview of the tiered temple tower crowning the granite hill approach.",
+        "ta": "மாதிரி உள்ளடக்கம்: கருங்கல் மலைப்பாதையின் உச்சியில் அமைந்துள்ள கோபுர நுழைவாயிலின் மாதிரி அறிமுகம்."
+      },
+      "description": {
+        "en": "DEMO CONTENT: Monumental Dravidian gateway towers (gopurams) serve as visual beacons visible across the surrounding plain. In the verified edition, exact tier counts, sculptural niches, and restoration documentation will be presented here.",
+        "ta": "மாதிரி உள்ளடக்கம்: திராவிடக் கட்டிடக்கலையின் அடையாளமான கோபுரங்கள் சுற்றியுள்ள சமவெளியிலிருந்தே காணக்கூடிய அடையாளமாக விளங்குகின்றன. இறுதிப் பதிப்பில் கோபுர நிலைகளின் விவரங்களும் திருப்பணி ஆவணங்களும் இணைக்கப்படும்."
+      },
+      "historicalInfo": {
+        "en": "DEMO HISTORICAL NOTE: Structural chronology and patronage details will be populated solely from verified architectural and epigraphic surveys.",
+        "ta": "மாதிரி வரலாற்றுக் குறிப்பு: கோபுரக் கட்டுமானக் காலம் மற்றும் கொடை விவரங்கள் சரிபார்க்கப்பட்ட ஆய்வு ஆவணங்களிலிருந்து மட்டுமே சேர்க்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-004", "SRC-DEMO-008"]
+    },
+    {
+      "contentId": "ARCH-DEMO-002",
+      "categoryId": "mandapams",
+      "imageKey": "mandapamPillars",
+      "title": {
+        "en": "Pillared Granite Mandapam Colonnade",
+        "ta": "கருங்கல் தூண் மண்டப வரிசை"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Monolithic stone columns, bracket capitals, and rhythmic shaded bays supporting flat granite roofs.",
+        "ta": "மாதிரி உள்ளடக்கம்: ஒற்றைக் கருங்கல் தூண்கள், போதிகைகள் மற்றும் சமதளக் கல் கூரைகளைக் கொண்ட மண்டப அமைப்பு."
+      },
+      "description": {
+        "en": "DEMO CONTENT: South Indian mandapam halls use post-and-lintel granite engineering to create cool, contemplative gathering spaces. This placeholder demonstrates how pillar typologies and spatial proportions will be documented.",
+        "ta": "மாதிரி உள்ளடக்கம்: தென்னிந்தியக் கோயில் மண்டபங்கள் கருங்கல் தூண்கள் மற்றும் விட்டங்களின் மூலம் அமைதியான வழிபாட்டு வெளிகளை உருவாக்குகின்றன. தூண் வகைகளும் அளவீடுகளும் இங்கு ஆவணப்படுத்தப்படும்."
+      },
+      "historicalInfo": {
+        "en": "DEMO HISTORICAL NOTE: Specific mandapam names and construction phases are intentionally omitted until verified architectural plans are integrated.",
+        "ta": "மாதிரி வரலாற்றுக் குறிப்பு: மண்டபங்களின் பெயர்களும் கட்டுமானக் கட்டங்களும் சரிபார்க்கப்பட்ட வரைபடங்கள் இணைக்கப்படும் வரை தற்காலிகமாக நிறுத்தி வைக்கப்பட்டுள்ளன."
+      },
+      "sourceIds": ["SRC-DEMO-004", "SRC-DEMO-001"]
+    },
+    {
+      "contentId": "ARCH-DEMO-003",
+      "categoryId": "sculptures",
+      "imageKey": "sculptureHeritage",
+      "title": {
+        "en": "Carved Stone Reliefs & Iconographic Niches",
+        "ta": "கருங்கல் புடைப்புச் சிற்பங்களும் தேவகோட்டங்களும்"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder profile of sculptural motifs, pillar carvings, and wall niche compositions.",
+        "ta": "மாதிரி உள்ளடக்கம்: சுவர் தேவகோட்டங்கள் மற்றும் தூண் சிற்ப வேலைப்பாடுகளைக் காட்டும் மாதிரிப் பதிவு."
+      },
+      "description": {
+        "en": "DEMO CONTENT: Granite reliefs showcase traditional proportion systems (silpa sastra) and dynamic figurative poise. Detailed iconographic identifications will be added once curatorial photography is complete.",
+        "ta": "மாதிரி உள்ளடக்கம்: கருங்கல் சிற்பங்கள் பாரம்பரிய சிற்ப சாத்திர அளவீடுகளையும் கலை நுணுக்கத்தையும் வெளிப்படுத்துகின்றன. அசல் புகைப்பட ஆய்வுகளுக்குப் பிறகு விரிவான சிற்ப அடையாளங்கள் சேர்க்கப்படும்."
+      },
+      "historicalInfo": {
+        "en": "DEMO HISTORICAL NOTE: Stylistic attributions are kept provisional and linked to placeholder research article entries.",
+        "ta": "மாதிரி வரலாற்றுக் குறிப்பு: சிற்பக் கலைப்பாணி குறித்த தகவல்கள் தற்காலிகமானவை; மாதிரி ஆய்வுக் கட்டுரைப் பதிவுடன் இணைக்கப்பட்டுள்ளன."
+      },
+      "sourceIds": ["SRC-DEMO-004"]
+    },
+    {
+      "contentId": "ARCH-DEMO-004",
+      "categoryId": "inscriptions",
+      "imageKey": "inscriptionStone",
+      "title": {
+        "en": "Chiseled Granite Epigraphy & Plinth Lines",
+        "ta": "கருங்கல் அடித்தளக் கல்வெட்டுப் பொறிப்புகள்"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Archival slot for stone inscriptions engraved directly onto structural stone courses.",
+        "ta": "மாதிரி உள்ளடக்கம்: கோயில் அடித்தளக் கற்களில் நேரடியாகப் பொறிக்கப்பட்ட கல்வெட்டுகளுக்கான ஆவண இடம்."
+      },
+      "description": {
+        "en": "DEMO CONTENT: Temple architecture also serves as a permanent stone archive. Inscriptions engraved along moulded plinths (adhishthana) preserve administrative, agricultural, and ritual records.",
+        "ta": "மாதிரி உள்ளடக்கம்: கோயில் சுவர்கள் நிலையான கல் ஆவணக் காப்பகங்களாகவும் திகழ்கின்றன. அதிட்டானப் பகுதிகளில் உள்ள கல்வெட்டுகள் பல வரலாற்றுத் தரவுகளைப் பாதுகாக்கின்றன."
+      },
+      "historicalInfo": {
+        "en": "DEMO HISTORICAL NOTE: Verified estampage transcriptions and epigraphic serial numbers will replace this placeholder.",
+        "ta": "மாதிரி வரலாற்றுக் குறிப்பு: சரிபார்க்கப்பட்ட கல்வெட்டுப் படிகளும் வரிசை எண்களும் இத்தற்காலிகப் பகுதிக்கு மாற்றாக இணைக்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-002"]
+    },
+    {
+      "contentId": "ARCH-DEMO-005",
+      "categoryId": "sacred-structures",
+      "imageKey": "hillSteps",
+      "title": {
+        "en": "Stepped Granite Ascent & Waystation Pavilions",
+        "ta": "கல் படிக்கட்டுப் பாதையும் வழிநடை மண்டபங்களும்"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Placeholder showcase of the rock-cut and stone-laid stairway linking the town to the hilltop sanctuary.",
+        "ta": "மாதிரி உள்ளடக்கம்: நகரத்தையும் மலைக்கோயிலையும் இணைக்கும் கல் படிக்கட்டுப் பாதை மற்றும் இளைப்பாறும் மண்டபங்களின் மாதிரி."
+      },
+      "description": {
+        "en": "DEMO CONTENT: The ceremonial ascent up the hillock structures the pilgrim's spatial transition from the civic streetscape to the elevated sanctum through resting pavilions and threshold gates.",
+        "ta": "மாதிரி உள்ளடக்கம்: மலையேறும் படிக்கட்டுப் பாதை, நகரத்தின் இயல்பு வாழ்க்கையிலிருந்து மலை உச்சி வழிபாட்டுச் சூழலுக்குப் பக்தர்களை அழைத்துச் செல்லும் இடவியல் அமைப்பைக் கொண்டுள்ளது."
+      },
+      "historicalInfo": {
+        "en": "DEMO HISTORICAL NOTE: Exact step counts, pavilion inscriptions, and gateway measurements will be added from verified field documentation.",
+        "ta": "மாதிரி வரலாற்றுக் குறிப்பு: துல்லியமான படிக்கட்டு எண்ணிக்கைகளும் மண்டபக் கல்வெட்டுகளும் கள ஆய்விற்குப் பின் சேர்க்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-001", "SRC-DEMO-008"]
+    },
+    {
+      "contentId": "ARCH-DEMO-006",
+      "categoryId": "details",
+      "imageKey": "pillarDetail",
+      "title": {
+        "en": "Corridor Thresholds, Oil-Lamp Niches & Stone Craft",
+        "ta": "திருச்சுற்று மாடங்களும் விளக்கு அமைப்புகளும்"
+      },
+      "shortDescription": {
+        "en": "DEMO CONTENT: Fine architectural details including wall lamp niches, moulded cornices, and granite joinery.",
+        "ta": "மாதிரி உள்ளடக்கம்: சுவர் விளக்கு மாடங்கள், கபோதக அமைப்புகள் மற்றும் கருங்கல் இணைப்பு நுணுக்கங்களின் மாதிரி."
+      },
+      "description": {
+        "en": "DEMO CONTENT: Smaller architectural elements—such as carved lamp recesses, stone drainage spouts, and cornice mouldings—reveal the everyday craftsmanship of temple builders.",
+        "ta": "மாதிரி உள்ளடக்கம்: விளக்கு மாடங்கள், நீர் வடி குழாய்கள் மற்றும் கபோதக வளைவுகள் போன்ற சிறிய உறுப்புகள் பண்டைய சிற்பிகளின் நுண்ணிய கைத்திறனைக் காட்டுகின்றன."
+      },
+      "historicalInfo": {
+        "en": "DEMO HISTORICAL NOTE: Detail plates and architectural glossary terms will expand here in later releases.",
+        "ta": "மாதிரி வரலாற்றுக் குறிப்பு: விரிவான கலைச்சொல் விளக்கங்களும் வரைபடங்களும் அடுத்த பதிப்புகளில் சேர்க்கப்படும்."
+      },
+      "sourceIds": ["SRC-DEMO-004", "SRC-DEMO-009"]
+    }
+  ]
+}
