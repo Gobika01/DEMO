@@ -31,7 +31,7 @@ export default function Highlights() {
   const splitBackdropImg = getImage('stoneCorridor');
 
   return (
-    <div className="bg-[#382820] text-[#382820]">
+    <div className="text-[#382820]">
       {/* STYLE A: Highlights Hero */}
       <Hero
         eyebrow={t(highlightsData.pageMeta.eyebrow)}
@@ -44,17 +44,9 @@ export default function Highlights() {
       {/* STYLE C: Horizontal Visual Reel over Grand Temple Background */}
       <section
         id="highlights-reel"
-        className="relative overflow-hidden border-b border-[#B9954B]/50 py-16"
+        className="relative overflow-hidden border-b border-[#D9A21B]/50 py-16"
       >
-        <div className="absolute inset-0">
-          <img
-            src={reelBgImg.src}
-            alt={t(reelBgImg.alt)}
-            className="h-full w-full object-cover brightness-105"
-            loading="lazy"
-          />
-          <div className="absolute inset-0 bg-[#382820]/32" />
-        </div>
+        <div className="absolute inset-0 bg-[#382820]/32" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
@@ -84,8 +76,8 @@ export default function Highlights() {
                   onClick={() => setSelectedCat(cat.id)}
                   className={`border px-4 py-2 text-xs font-semibold tracking-wider transition-colors cursor-pointer backdrop-blur-md ${
                     active
-                      ? 'border-[#B9954B] bg-[#702B27] text-[#F5F0E5]'
-                      : 'border-[#B9954B]/55 bg-[#F5F0E5]/85 text-[#382820] hover:bg-[#F5F0E5]'
+                      ? 'border-[#D9A21B] bg-[#8E1B1B] text-[#FBF3DF]'
+                      : 'border-[#D9A21B]/55 bg-[#FBF3DF]/85 text-[#382820] hover:bg-[#FBF3DF]'
                   }`}
                 >
                   {t(cat.label)}
@@ -101,7 +93,7 @@ export default function Highlights() {
                 <a
                   key={item.contentId}
                   href={`#${item.contentId}`}
-                  className="group relative min-w-[260px] flex-1 overflow-hidden border border-[#B9954B]/70 bg-[#382820] shadow-lg"
+                  className="group relative min-w-[260px] flex-1 overflow-hidden border border-[#D9A21B]/70 bg-[#382820] shadow-lg"
                 >
                   <div className="aspect-[16/10] overflow-hidden">
                     <img
@@ -113,13 +105,13 @@ export default function Highlights() {
                   </div>
                   <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/80 via-[#382820]/20 to-transparent" />
                   <div className="absolute right-0 bottom-0 left-0 p-4">
-                    <span className="font-mono text-[10px] font-bold text-[#D9C5A3]">
+                    <span className="font-mono text-[10px] font-bold text-[#EBCB8B]">
                       0{idx + 1}
                     </span>
-                    <h3 className="mt-0.5 font-serif-display text-sm font-semibold text-[#F5F0E5] line-clamp-1">
+                    <h3 className="mt-0.5 font-serif-display text-sm font-semibold text-[#FBF3DF] line-clamp-1">
                       {t(item.title)}
                     </h3>
-                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[#D9C5A3]">
+                    <span className="mt-1 inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[#EBCB8B]">
                       <span>{lang === 'ta' ? 'கீழே காண்க' : 'Jump to'}</span>
                       <ArrowDown className="h-3 w-3" />
                     </span>
@@ -132,7 +124,7 @@ export default function Highlights() {
       </section>
 
       {/* Alternating STYLE A (Immersive Full-Bleed) & STYLE B (Editorial Photo Split) */}
-      <section className="divide-y divide-[#B9954B]/50">
+      <section className="divide-y divide-[#D9A21B]/50">
         {filteredItems.map((item, idx) => {
           const img = getImage(item.imageKey);
           const catObj = highlightsData.categories.find(
@@ -161,26 +153,26 @@ export default function Highlights() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#382820]/72 via-[#382820]/30 to-transparent" />
                 <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-                  <div className="max-w-2xl border-l-2 border-[#B9954B] pl-6 sm:pl-8">
+                  <div className="max-w-2xl border-l-2 border-[#D9A21B] pl-6 sm:pl-8">
                     <div className="flex flex-wrap items-center gap-2.5">
-                      <span className="font-mono text-xs font-bold text-[#D9C5A3]">
+                      <span className="font-mono text-xs font-bold text-[#EBCB8B]">
                         0{idx + 1}
                       </span>
                       <DemoBadge />
                       {catObj && (
-                        <span className="border border-[#D9C5A3]/60 bg-[#702B27]/85 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#F5F0E5]">
+                        <span className="border border-[#EBCB8B]/60 bg-[#8E1B1B]/85 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#FBF3DF]">
                           {t(catObj.label)}
                         </span>
                       )}
                     </div>
-                    <h2 className="mt-4 font-serif-display text-3xl font-bold text-[#F5F0E5] drop-shadow-sm sm:text-5xl">
+                    <h2 className="mt-4 font-serif-display text-3xl font-bold text-[#FBF3DF] drop-shadow-sm sm:text-5xl">
                       {t(item.title)}
                     </h2>
-                    <p className="mt-4 text-base leading-relaxed text-[#F5F0E5]/95 drop-shadow-xs sm:text-lg">
+                    <p className="mt-4 text-base leading-relaxed text-[#FBF3DF]/95 drop-shadow-xs sm:text-lg">
                       {t(item.shortDescription)}
                     </p>
                     {isExpanded && (
-                      <div className="mt-4 border-l-2 border-[#B9954B] bg-[#F5F0E5]/88 p-4 text-sm leading-relaxed text-[#382820] backdrop-blur-md">
+                      <div className="mt-4 border-l-2 border-[#D9A21B] bg-[#FBF3DF]/88 p-4 text-sm leading-relaxed text-[#382820] backdrop-blur-md">
                         {t(item.fullDescription)}
                       </div>
                     )}
@@ -188,7 +180,7 @@ export default function Highlights() {
                       <button
                         type="button"
                         onClick={() => toggleExpand(item.contentId)}
-                        className="inline-flex items-center gap-1.5 border border-[#D9C5A3] bg-[#F5F0E5]/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#382820] hover:bg-[#F5F0E5] cursor-pointer"
+                        className="inline-flex items-center gap-1.5 border border-[#EBCB8B] bg-[#FBF3DF]/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#382820] hover:bg-[#FBF3DF] cursor-pointer"
                       >
                         <span>
                           {isExpanded
@@ -206,9 +198,9 @@ export default function Highlights() {
                         onClick={() =>
                           openSources(item.sourceIds || [], t(item.title))
                         }
-                        className="inline-flex items-center gap-2 border border-[#B9954B] bg-[#702B27] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F5F0E5] hover:bg-[#382820] cursor-pointer"
+                        className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
                       >
-                        <BookOpen className="h-3.5 w-3.5 text-[#D9C5A3]" />
+                        <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
                         <span>{t(navData.ui.viewSources)}</span>
                       </button>
                     </div>
@@ -230,17 +222,9 @@ export default function Highlights() {
               transition={{ duration: 0.45 }}
               className="relative overflow-hidden py-14 sm:py-16"
             >
-              <div className="absolute inset-0">
-                <img
-                  src={splitBackdropImg.src}
-                  alt={t(splitBackdropImg.alt)}
-                  className="h-full w-full object-cover brightness-105"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-[#382820]/30" />
-              </div>
+              <div className="absolute inset-0 bg-[#382820]/30" />
 
-              <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 overflow-hidden border border-[#B9954B]/70 bg-[#F5F0E5]/86 shadow-xl backdrop-blur-md lg:grid-cols-12">
+              <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 overflow-hidden border border-[#D9A21B]/70 bg-[#FBF3DF]/86 shadow-xl backdrop-blur-md lg:grid-cols-12">
                 <div
                   className={`relative min-h-[340px] overflow-hidden lg:col-span-7 ${
                     reverse ? 'lg:order-2' : ''
@@ -253,19 +237,19 @@ export default function Highlights() {
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/50 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-4 border border-[#D9C5A3]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] text-[#F5F0E5]">
+                  <span className="absolute bottom-3 left-4 border border-[#EBCB8B]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] text-[#FBF3DF]">
                     {t(navData.ui.prototypeImageNote)}
                   </span>
                 </div>
 
                 <div className="flex flex-col justify-center p-6 sm:p-10 lg:col-span-5">
                   <div className="flex flex-wrap items-center gap-2.5">
-                    <span className="font-mono text-xs font-bold text-[#702B27]">
+                    <span className="font-mono text-xs font-bold text-[#8E1B1B]">
                       0{idx + 1}
                     </span>
                     <DemoBadge />
                     {catObj && (
-                      <span className="border border-[#B9954B]/55 bg-[#D9C5A3]/45 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#702B27]">
+                      <span className="border border-[#D9A21B]/55 bg-[#EBCB8B]/45 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#8E1B1B]">
                         {t(catObj.label)}
                       </span>
                     )}
@@ -280,16 +264,16 @@ export default function Highlights() {
                   </p>
 
                   {isExpanded && (
-                    <div className="mt-4 border-l-2 border-[#B9954B] bg-[#D9C5A3]/35 p-4 text-sm leading-relaxed text-[#382820]">
+                    <div className="mt-4 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/35 p-4 text-sm leading-relaxed text-[#382820]">
                       {t(item.fullDescription)}
                     </div>
                   )}
 
-                  <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#B9954B]/40 pt-4">
+                  <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#D9A21B]/40 pt-4">
                     <button
                       type="button"
                       onClick={() => toggleExpand(item.contentId)}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#702B27] hover:text-[#382820] cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#8E1B1B] hover:text-[#382820] cursor-pointer"
                     >
                       <span>
                         {isExpanded
@@ -308,9 +292,9 @@ export default function Highlights() {
                       onClick={() =>
                         openSources(item.sourceIds || [], t(item.title))
                       }
-                      className="inline-flex items-center gap-2 border border-[#B9954B] bg-[#702B27] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F5F0E5] hover:bg-[#382820] cursor-pointer"
+                      className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
                     >
-                      <BookOpen className="h-3.5 w-3.5 text-[#D9C5A3]" />
+                      <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
                       <span>{t(navData.ui.viewSources)}</span>
                     </button>
                   </div>

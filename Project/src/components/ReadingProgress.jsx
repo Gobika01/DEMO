@@ -30,7 +30,7 @@ export default function ReadingProgress() {
       aria-hidden="true"
     >
       <div
-        className="h-full bg-gradient-to-r from-[#702B27] via-[#B9954B] to-[#702B27] transition-[width] duration-75"
+        className="h-full bg-gradient-to-r from-[#8E1B1B] via-[#D9A21B] to-[#8E1B1B] transition-[width] duration-75"
         style={{ width: `${progress}%` }}
       />
     </div>

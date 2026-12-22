@@ -38,7 +38,7 @@ export default function ScrollToTop() {
           transition={{ duration: 0.2 }}
           aria-label={t(navData.ui.backToTop)}
           title={t(navData.ui.backToTop)}
-          className="fixed right-5 bottom-6 z-40 flex items-center gap-2 border border-[#B9954B] bg-[#702B27] px-3.5 py-2.5 text-xs font-semibold tracking-wider uppercase text-[#FFFDF7] shadow-lg transition-colors hover:bg-[#30241D] cursor-pointer"
+          className="fixed right-5 bottom-6 z-40 flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-3.5 py-2.5 text-xs font-semibold tracking-wider uppercase text-[#FFFDF7] shadow-lg transition-colors hover:bg-[#30241D] cursor-pointer"
         >
           <ArrowUp className="h-4 w-4 text-[#E9DDC8]" />
           <span className="hidden sm:inline">{t(navData.ui.backToTop)}</span>

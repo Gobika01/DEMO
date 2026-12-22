@@ -27,7 +27,7 @@ export default function ContentCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.4 }}
-      className="group relative flex flex-col overflow-hidden border border-[#D4C19A] bg-[#FFFDF7] text-[#30241D] transition-all hover:border-[#B9954B] hover:shadow-md"
+      className="group relative flex flex-col overflow-hidden border border-[#E2BE73] bg-[#FFFDF7] text-[#30241D] transition-all hover:border-[#D9A21B] hover:shadow-md"
     >
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
@@ -47,7 +47,7 @@ export default function ContentCard({
           <div className="flex flex-wrap items-center gap-2">
             <DemoBadge />
             {badgeText && (
-              <span className="border border-[#D4C19A] bg-[#E9DDC8] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#702B27]">
+              <span className="border border-[#E2BE73] bg-[#E9DDC8] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#8E1B1B]">
                 {badgeText}
               </span>
             )}
@@ -65,19 +65,19 @@ export default function ContentCard({
             <motion.div
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
-              className="mt-3 border-l-2 border-[#B9954B] bg-[#F5F0E5] p-3.5 text-sm leading-relaxed text-[#30241D]"
+              className="mt-3 border-l-2 border-[#D9A21B] bg-[#FBF3DF] p-3.5 text-sm leading-relaxed text-[#30241D]"
             >
               {fullDescription}
             </motion.div>
           )}
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#D4C19A]/60 pt-4">
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#E2BE73]/60 pt-4">
           {fullDescription && (
             <button
               type="button"
               onClick={() => setExpanded((v) => !v)}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#702B27] hover:text-[#30241D] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#8E1B1B] hover:text-[#30241D] cursor-pointer"
             >
               <span>
                 {expanded ? t(navData.ui.readLess) : t(navData.ui.readMore)}
@@ -94,7 +94,7 @@ export default function ContentCard({
             <button
               type="button"
               onClick={onCardAction}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#702B27] hover:text-[#30241D] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#8E1B1B] hover:text-[#30241D] cursor-pointer"
             >
               <span>{actionLabel || t(navData.ui.readMore)}</span>
             </button>
@@ -104,7 +104,7 @@ export default function ContentCard({
             <button
               type="button"
               onClick={() => onViewSources(sourceIds, title)}
-              className="inline-flex items-center gap-1.5 border border-[#B9954B] bg-[#702B27] px-3 py-1.5 text-[11px] font-semibold text-[#FFFDF7] transition-colors hover:bg-[#30241D] cursor-pointer"
+              className="inline-flex items-center gap-1.5 border border-[#D9A21B] bg-[#8E1B1B] px-3 py-1.5 text-[11px] font-semibold text-[#FFFDF7] transition-colors hover:bg-[#30241D] cursor-pointer"
             >
               <BookOpen className="h-3 w-3 text-[#E9DDC8]" />
               <span>{t(navData.ui.viewSources)}</span>
