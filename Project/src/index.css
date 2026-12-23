@@ -220,3 +220,35 @@ body::before {
 header a[class*="text-[#0F6B73]"] {
   text-shadow: 0 0 10px rgba(229, 182, 58, 0.55);
 }
+
+/* ---------- No yellow divider lines across the page ---------- */
+main section,
+.inline-sources-host + * {
+  border-top-width: 0 !important;
+  border-bottom-width: 0 !important;
+}
+header {
+  border-bottom-width: 0 !important;
+}
+footer {
+  border-top-width: 0 !important;
+}
+
+/* ---------- No colour shade on whole sections: only the real video ---------- */
+main section[class*="bg-[#062C30]"],
+main section[class*="bg-[#04282B]"],
+main section[class*="bg-[#0F6B73]/"],
+main section[class*="bg-gradient-to"] {
+  background: transparent !important;
+}
+
+/* ---------- Tamil: letters stay together (no wide spacing, no heavy shadow) ---------- */
+.lang-ta *,
+.lang-ta *::before,
+.lang-ta *::after {
+  letter-spacing: normal !important;
+}
+.lang-ta :is(h1, h2, h3, h4) {
+  line-height: 1.35 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65) !important;
+}

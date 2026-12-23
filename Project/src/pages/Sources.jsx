@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import {
   Search,
@@ -26,6 +26,8 @@ export default function Sources() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [expandedRowIds, setExpandedRowIds] = useState({});
   const [inspectedSource, setInspectedSource] = useState(null);
+  const [inspectOrigin, setInspectOrigin] = useState('row');
+  const detailRef = useRef(null);
 
   const highlightedId = searchParams.get('id') || '';
 
@@ -36,9 +38,22 @@ export default function Sources() {
       );
       if (match) {
         setInspectedSource(match);
+        setInspectOrigin(
+          match.sourceId === filteredSources[0]?.sourceId ? 'featured' : 'row'
+        );
       }
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [highlightedId]);
+
+  // scroll to the information that opened below the button
+  useEffect(() => {
+    if (!inspectedSource) return undefined;
+    const id = setTimeout(() => {
+      detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 120);
+    return () => clearTimeout(id);
+  }, [inspectedSource, inspectOrigin]);
 
   const filteredSources = sourcesData.sources.filter((src) => {
     const matchesCategory =
@@ -65,6 +80,15 @@ export default function Sources() {
     return searchable.includes(q);
   });
 
+  const toggleInspect = (src, origin) => {
+    if (inspectedSource?.sourceId === src.sourceId && inspectOrigin === origin) {
+      handleCloseModal();
+      return;
+    }
+    setInspectedSource(src);
+    setInspectOrigin(origin);
+  };
+
   const handleCloseModal = () => {
     setInspectedSource(null);
     if (highlightedId) {
@@ -80,6 +104,79 @@ export default function Sources() {
   const ledgerSources = filteredSources.slice(1);
   const catalogBgImg = getImage('palmManuscript');
   const modalBgImg = getImage('archivalLibrary');
+
+  // Information that opens right BELOW the button (not a pop-up)
+  const renderDetail = (source) => (
+    <div
+      ref={detailRef}
+      className="inline-sources mt-5 w-full scroll-mt-28 border border-[#E5B63A]/80 p-4 text-left sm:p-5"
+    >
+      <div className="flex items-start justify-between gap-4 border-b border-[#E5B63A]/60 pb-3">
+        <div>
+          <span className="inline-flex items-center gap-1.5 border border-[#F2D98A]/50 bg-[#062C30]/45 px-2.5 py-0.5 font-mono text-xs font-bold text-[#F8F3E4]">
+            <FileText className="h-3.5 w-3.5 text-[#F2D98A]" />
+            {source.sourceId}
+          </span>
+          <h3 className="mt-2 font-serif-display text-xl font-semibold text-[#062C30]">
+            {t(source.title)}
+          </h3>
+        </div>
+        <button
+          type="button"
+          onClick={handleCloseModal}
+          aria-label={t(navData.ui.close)}
+          className="border border-[#F2D98A]/60 p-1.5 text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
+        >
+          <X className="h-5 w-5" />
+        </button>
+      </div>
+
+      <div className="space-y-5 pt-4">
+        <DemoBadge variant="source" />
+        <p className="text-sm leading-relaxed text-[#062C30]">{t(source.summary)}</p>
+
+        <dl className="grid grid-cols-1 gap-3 border border-[#E5B63A]/55 bg-[#F8F3E4]/85 p-4 text-xs sm:grid-cols-2">
+          {[
+            [lang === 'ta' ? 'ஆசிரியர்' : 'Author', source.author],
+            [lang === 'ta' ? 'வெளியீட்டு ஆண்டு' : 'Publication Year', source.year],
+            [lang === 'ta' ? 'வெளியீட்டாளர் / இதழ்' : 'Publisher / Journal', source.publisher],
+            [lang === 'ta' ? 'பக்கக் குறிப்பு' : 'Page References', source.pageReferences],
+            [lang === 'ta' ? 'மொழி' : 'Language', source.language],
+            [lang === 'ta' ? 'தொடர்புடைய தலைப்பு' : 'Related Topic', source.relatedTopic],
+          ].map(([label, value]) => (
+            <div key={label}>
+              <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">{label}</dt>
+              <dd className="mt-1 text-[#062C30]">{t(value)}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <div className="border-2 border-dashed border-[#E5B63A] bg-[#F2D98A]/45 p-6 text-center">
+          <BookOpen className="mx-auto h-8 w-8 text-[#0F6B73]" />
+          <h4 className="mt-3 font-serif-display text-base font-semibold text-[#062C30]">
+            {t(sourcesData.pageMeta.previewTitle)}
+          </h4>
+          <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-[#062C30]/85">
+            {t(sourcesData.pageMeta.previewNotice)}
+          </p>
+          <p className="mt-3 inline-flex items-center gap-1.5 border border-[#E5B63A]/60 bg-[#F8F3E4]/90 px-3 py-1.5 font-mono text-[11px] text-[#0F6B73]">
+            <ExternalLink className="h-3 w-3" />
+            <span>{source.documentUrl}</span>
+          </p>
+        </div>
+
+        <div className="flex justify-end">
+          <button
+            type="button"
+            onClick={handleCloseModal}
+            className="border border-[#E5B63A] bg-[#0F6B73] px-5 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
+          >
+            {t(navData.ui.close)}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
 
   return (
     <div className="text-[#062C30]">
@@ -205,7 +302,7 @@ export default function Sources() {
                     <div className="mt-6">
                       <button
                         type="button"
-                        onClick={() => setInspectedSource(featuredSource)}
+                        onClick={() => toggleInspect(featuredSource, 'featured')}
                         className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                       >
                         <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
@@ -279,6 +376,12 @@ export default function Sources() {
                       </div>
                     </dl>
                   </div>
+                  {inspectedSource?.sourceId === featuredSource.sourceId &&
+                    inspectOrigin === 'featured' && (
+                      <div className="px-6 pb-6 sm:px-8 sm:pb-8 lg:col-span-12">
+                        {renderDetail(featuredSource)}
+                      </div>
+                    )}
                 </article>
               )}
 
@@ -345,7 +448,7 @@ export default function Sources() {
 
                             <button
                               type="button"
-                              onClick={() => setInspectedSource(src)}
+                              onClick={() => toggleInspect(src, 'row')}
                               className="inline-flex items-center gap-1.5 border border-[#E5B63A] bg-[#0F6B73] px-4 py-2 text-xs font-semibold text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                             >
                               <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
@@ -368,6 +471,10 @@ export default function Sources() {
                             </p>
                           </div>
                         )}
+
+                        {inspectedSource?.sourceId === src.sourceId &&
+                          inspectOrigin === 'row' &&
+                          renderDetail(src)}
                       </article>
                     );
                   })}
@@ -386,146 +493,6 @@ export default function Sources() {
         </div>
       </section>
 
-      {/* Source Detail & Document Preview Placeholder Modal */}
-      <AnimatePresence>
-        {inspectedSource && (
-          <div
-            className="fixed inset-0 z-50 flex items-center justify-center p-4"
-            role="dialog"
-            aria-modal="true"
-            aria-label={t(inspectedSource.title)}
-          >
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={handleCloseModal}
-              className="fixed inset-0 bg-[#062C30]/75 backdrop-blur-sm"
-            />
-
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 12 }}
-              className="relative z-10 max-h-[90vh] w-full max-w-2xl overflow-y-auto border border-[#E5B63A] bg-[#062C30] text-[#062C30] shadow-2xl"
-            >
-              {/* Subtle archival texture behind translucent modal body */}
-              <div className="pointer-events-none absolute inset-0">
-                <img
-                  src={modalBgImg.src}
-                  alt={t(modalBgImg.alt)}
-                  className="h-full w-full object-cover opacity-35"
-                />
-                <div className="absolute inset-0 bg-[#F8F3E4]/80" />
-              </div>
-
-              <div className="relative z-10 flex items-start justify-between gap-4 border-b border-[#E5B63A]/60 bg-[#0F6B73]/95 px-6 py-5 text-[#F8F3E4] backdrop-blur-sm">
-                <div>
-                  <span className="inline-flex items-center gap-1.5 border border-[#F2D98A]/50 bg-[#062C30]/45 px-2.5 py-0.5 font-mono text-xs font-bold text-[#F8F3E4]">
-                    <FileText className="h-3.5 w-3.5 text-[#F2D98A]" />
-                    {inspectedSource.sourceId}
-                  </span>
-                  <h3 className="mt-2 font-serif-display text-xl font-semibold text-[#F8F3E4]">
-                    {t(inspectedSource.title)}
-                  </h3>
-                </div>
-                <button
-                  type="button"
-                  onClick={handleCloseModal}
-                  aria-label={t(navData.ui.close)}
-                  className="border border-[#F2D98A]/60 p-1.5 text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
-                >
-                  <X className="h-5 w-5" />
-                </button>
-              </div>
-
-              <div className="relative z-10 space-y-5 p-6">
-                <DemoBadge variant="source" />
-
-                <p className="text-sm leading-relaxed text-[#062C30]">
-                  {t(inspectedSource.summary)}
-                </p>
-
-                <dl className="grid grid-cols-1 gap-3 border border-[#E5B63A]/55 bg-[#F8F3E4]/85 p-4 text-xs backdrop-blur-xs sm:grid-cols-2">
-                  <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
-                      {lang === 'ta' ? 'ஆசிரியர்' : 'Author'}
-                    </dt>
-                    <dd className="mt-1 text-[#062C30]">
-                      {t(inspectedSource.author)}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
-                      {lang === 'ta' ? 'வெளியீட்டு ஆண்டு' : 'Publication Year'}
-                    </dt>
-                    <dd className="mt-1 text-[#062C30]">
-                      {t(inspectedSource.year)}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
-                      {lang === 'ta' ? 'வெளியீட்டாளர் / இதழ்' : 'Publisher / Journal'}
-                    </dt>
-                    <dd className="mt-1 text-[#062C30]">
-                      {t(inspectedSource.publisher)}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
-                      {lang === 'ta' ? 'பக்கக் குறிப்பு' : 'Page References'}
-                    </dt>
-                    <dd className="mt-1 text-[#062C30]">
-                      {t(inspectedSource.pageReferences)}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
-                      {lang === 'ta' ? 'மொழி' : 'Language'}
-                    </dt>
-                    <dd className="mt-1 text-[#062C30]">
-                      {t(inspectedSource.language)}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
-                      {lang === 'ta' ? 'தொடர்புடைய தலைப்பு' : 'Related Topic'}
-                    </dt>
-                    <dd className="mt-1 text-[#062C30]">
-                      {t(inspectedSource.relatedTopic)}
-                    </dd>
-                  </div>
-                </dl>
-
-                {/* Document Preview Placeholder */}
-                <div className="border-2 border-dashed border-[#E5B63A] bg-[#F2D98A]/45 p-6 text-center backdrop-blur-xs">
-                  <BookOpen className="mx-auto h-8 w-8 text-[#0F6B73]" />
-                  <h4 className="mt-3 font-serif-display text-base font-semibold text-[#062C30]">
-                    {t(sourcesData.pageMeta.previewTitle)}
-                  </h4>
-                  <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-[#062C30]/85">
-                    {t(sourcesData.pageMeta.previewNotice)}
-                  </p>
-                  <p className="mt-3 inline-flex items-center gap-1.5 border border-[#E5B63A]/60 bg-[#F8F3E4]/90 px-3 py-1.5 font-mono text-[11px] text-[#0F6B73]">
-                    <ExternalLink className="h-3 w-3" />
-                    <span>{inspectedSource.documentUrl}</span>
-                  </p>
-                </div>
-              </div>
-
-              <div className="relative z-10 flex justify-end border-t border-[#E5B63A]/55 bg-[#F2D98A]/75 px-6 py-4 backdrop-blur-sm">
-                <button
-                  type="button"
-                  onClick={handleCloseModal}
-                  className="border border-[#E5B63A] bg-[#0F6B73] px-5 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
-                >
-                  {t(navData.ui.close)}
-                </button>
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
     </div>
   );
 }

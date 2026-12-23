@@ -35,26 +35,26 @@ export default function Navbar() {
           : 'border-b border-[#E9C766]/60 bg-[#FFFDF7]/80 backdrop-blur-md'
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8 xl:max-w-[96rem] xl:gap-3 xl:px-6">
         {/* Brand */}
         <Link
           to="/"
-          className="group flex items-center gap-3"
+          className="group flex min-w-0 items-center gap-3 xl:shrink-0"
         >
           <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#E5B63A] bg-[#0F6B73] text-[#FFFDF7] transition-colors group-hover:bg-[#04282B]">
             <Landmark className="h-5 w-5 text-[#E9DDC8]" aria-hidden="true" />
           </div>
           <div className="leading-tight">
             <div className="flex items-center gap-2">
-              <span className="font-serif-display text-base font-bold tracking-[0.18em] text-[#0F6B73]">
+              <span className="font-serif-display whitespace-nowrap text-base font-bold tracking-[0.18em] text-[#0F6B73]">
                 {t(navData.brand.code)}
               </span>
               <span className="hidden sm:inline-block h-3 w-[1px] bg-[#E5B63A]" />
-              <span className="hidden sm:inline-block text-[10px] font-semibold tracking-[0.14em] uppercase text-[#8A6A10]">
+              <span className="hidden sm:inline-block text-[10px] font-semibold leading-tight tracking-[0.14em] uppercase text-[#8A6A10] xl:max-w-[8.5rem]">
                 {t(navData.brand.location)}
               </span>
             </div>
-            <p className="text-[11px] font-medium text-[#04282B] line-clamp-1">
+            <p className="text-[11px] font-medium text-[#04282B]">
               {lang === 'ta' ? navData.brand.templeTa : navData.brand.templeEn}
             </p>
           </div>
@@ -62,7 +62,7 @@ export default function Navbar() {
 
         {/* Desktop Minimal Floating Navigation */}
         <nav
-          className="hidden xl:flex items-center gap-1"
+          className="hidden xl:flex items-center justify-center gap-1 justify-self-center"
           aria-label={
             lang === 'ta' ? 'முதன்மை வழிசெலுத்தல்' : 'Main navigation'
           }
@@ -73,7 +73,7 @@ export default function Navbar() {
               to={item.path}
               end={item.path === '/'}
               className={({ isActive }) =>
-                `relative px-3.5 py-2 text-sm font-semibold tracking-wide transition-colors whitespace-nowrap ${
+                `relative ${lang === 'ta' ? 'px-2.5 text-[13px] xl:px-2 xl:text-xs 2xl:px-3 2xl:text-[13px]' : 'px-3 text-sm xl:px-1.5 xl:text-[13px] 2xl:px-3 2xl:text-sm'} py-2 font-semibold tracking-wide transition-colors whitespace-nowrap ${
                   isActive
                     ? 'text-[#0F6B73]'
                     : 'text-[#04282B]/85 hover:text-[#0F6B73]'
@@ -96,7 +96,7 @@ export default function Navbar() {
         </nav>
 
         {/* Language Toggle & Mobile Drawer Button */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 xl:justify-self-end">
           <div className="hidden sm:block">
             <LanguageSwitcher />
           </div>
