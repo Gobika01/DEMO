@@ -311,7 +311,7 @@ export default function TempleModel() {
   const title = lang === 'ta' ? 'விளக்க 3D கோயில் மாதிரி' : 'Illustrative 3D temple model';
 
   return (
-    <div className="overflow-hidden border border-[#D9A21B]/65 bg-[#EBCB8B]/40 shadow-lg">
+    <div className="overflow-hidden border border-[#E5B63A]/65 bg-[#F2D98A]/40 shadow-lg">
       <div
         ref={stageRef}
         className="relative min-h-[340px] overflow-hidden sm:min-h-[480px]"
@@ -333,14 +333,14 @@ export default function TempleModel() {
             status === 'unavailable' ? 'opacity-0' : 'opacity-100'
           }`}
         />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#382820]/25 to-transparent" />
-        <div className="absolute left-4 top-4 border border-[#D9A21B]/80 bg-[#FBF3DF]/90 px-3 py-1.5 text-xs font-semibold text-[#382820] backdrop-blur-sm">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#062C30]/25 to-transparent" />
+        <div className="absolute left-4 top-4 border border-[#E5B63A]/80 bg-[#F8F3E4]/90 px-3 py-1.5 text-xs font-semibold text-[#062C30] backdrop-blur-sm">
           {lang === 'ta' ? 'கருத்தியல் காட்சி · அளவீட்டு வரைபடம் அல்ல' : 'Conceptual study · not a measured survey'}
         </div>
         {status === 'unavailable' && (
           <div
             role="status"
-            className="absolute inset-x-4 bottom-4 border border-[#D9A21B]/70 bg-[#FBF3DF]/95 p-3 text-sm text-[#382820]"
+            className="absolute inset-x-4 bottom-4 border border-[#E5B63A]/70 bg-[#F8F3E4]/95 p-3 text-sm text-[#062C30]"
           >
             {lang === 'ta'
               ? 'இந்தச் சாதனத்தில் 3D காட்சி கிடைக்கவில்லை. கீழுள்ள கட்டிடக்கலைப் படங்களையும் விளக்கங்களையும் தொடர்ந்து ஆராயலாம்.'
@@ -348,8 +348,8 @@ export default function TempleModel() {
           </div>
         )}
       </div>
-      <div className="flex flex-col gap-4 border-t border-[#D9A21B]/55 bg-[#FBF3DF] px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <p id="temple-model-instructions" className="max-w-2xl text-sm leading-relaxed text-[#382820]/85">
+      <div className="flex flex-col gap-4 border-t border-[#E5B63A]/55 bg-[#F8F3E4] px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <p id="temple-model-instructions" className="max-w-2xl text-sm leading-relaxed text-[#062C30]/85">
           {lang === 'ta'
             ? 'சுட்டி அல்லது தொடுதிரையால் இழுத்து மாதிரியைச் சுழற்றவும். விசைப்பலகையில் இடது / வலது அம்புகளைப் பயன்படுத்தலாம்; Home விசை தொடக்கக் காட்சிக்குத் திருப்பும்.'
             : 'Drag to rotate, use the scroll wheel to zoom, or focus the model and press the left/right arrows. Home resets the view.'}
@@ -360,7 +360,7 @@ export default function TempleModel() {
             onClick={() => controlsRef.current?.rotate(-0.35)}
             disabled={status !== 'ready'}
             aria-label={lang === 'ta' ? 'இடப்புறம் சுழற்று' : 'Rotate left'}
-            className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#FBF3DF] px-3 py-2 text-sm font-medium text-[#382820] hover:bg-[#EBCB8B]/45 disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#F8F3E4] px-3 py-2 text-sm font-medium text-[#062C30] hover:bg-[#F2D98A]/45 disabled:cursor-not-allowed disabled:opacity-50"
           >
             <RotateCcw className="h-4 w-4" aria-hidden="true" />
             <span className="sr-only sm:not-sr-only">{lang === 'ta' ? 'இடப்புறம்' : 'Left'}</span>
@@ -370,7 +370,7 @@ export default function TempleModel() {
             onClick={() => controlsRef.current?.rotate(0.35)}
             disabled={status !== 'ready'}
             aria-label={lang === 'ta' ? 'வலப்புறம் சுழற்று' : 'Rotate right'}
-            className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#FBF3DF] px-3 py-2 text-sm font-medium text-[#382820] hover:bg-[#EBCB8B]/45 disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#F8F3E4] px-3 py-2 text-sm font-medium text-[#062C30] hover:bg-[#F2D98A]/45 disabled:cursor-not-allowed disabled:opacity-50"
           >
             <RotateCw className="h-4 w-4" aria-hidden="true" />
             <span className="sr-only sm:not-sr-only">{lang === 'ta' ? 'வலப்புறம்' : 'Right'}</span>
@@ -379,7 +379,7 @@ export default function TempleModel() {
             type="button"
             onClick={() => controlsRef.current?.reset()}
             disabled={status !== 'ready'}
-            className="border border-[#8E1B1B] bg-[#8E1B1B] px-4 py-2 text-sm font-semibold text-[#FBF3DF] hover:bg-[#382820] disabled:cursor-not-allowed disabled:opacity-50"
+            className="border border-[#0F6B73] bg-[#0F6B73] px-4 py-2 text-sm font-semibold text-[#F8F3E4] hover:bg-[#062C30] disabled:cursor-not-allowed disabled:opacity-50"
           >
             {lang === 'ta' ? 'மீட்டமை' : 'Reset'}
           </button>

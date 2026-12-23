@@ -72,7 +72,7 @@ export default function Stories() {
   const readerBgImg = getImage('palmManuscript');
 
   return (
-    <div className="text-[#382820]">
+    <div className="text-[#062C30]">
       {/* STYLE A: Story Hero */}
       <Hero
         eyebrow={t(storiesData.pageMeta.eyebrow)}
@@ -83,26 +83,26 @@ export default function Stories() {
       />
 
       {/* Epistemic Clarity Strip */}
-      <section className="border-y border-[#D9A21B]/60 bg-[#8E1B1B] py-6 text-[#FBF3DF]">
+      <section className="border-y border-[#E5B63A]/60 bg-[#0F6B73] py-6 text-[#F8F3E4]">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <div className="flex items-start gap-3">
-            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#EBCB8B]" />
+            <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#F2D98A]" />
             <div>
-              <h2 className="font-serif-display text-base font-semibold text-[#FBF3DF]">
+              <h2 className="font-serif-display text-base font-semibold text-[#F8F3E4]">
                 {t(storiesData.pageMeta.evidenceDistinctionTitle)}
               </h2>
-              <p className="mt-0.5 text-sm text-[#EBCB8B]">
+              <p className="mt-0.5 text-sm text-[#F2D98A]">
                 {t(storiesData.pageMeta.evidenceDistinctionBody)}
               </p>
             </div>
           </div>
           <div className="flex shrink-0 flex-wrap gap-2 text-[10px] font-bold uppercase tracking-wider">
-            <span className="border border-[#EBCB8B]/60 bg-[#382820]/60 px-3 py-1 text-[#FBF3DF]">
+            <span className="border border-[#F2D98A]/60 bg-[#062C30]/60 px-3 py-1 text-[#F8F3E4]">
               {lang === 'ta'
                 ? 'மரபு / இலக்கியக் கதை'
                 : 'Traditional / Literary'}
             </span>
-            <span className="border border-[#EBCB8B] bg-[#FBF3DF] px-3 py-1 text-[#382820]">
+            <span className="border border-[#F2D98A] bg-[#F8F3E4] px-3 py-1 text-[#062C30]">
               {lang === 'ta' ? 'ஆவண வரலாற்றுப் பதிவு' : 'Documented History'}
             </span>
           </div>
@@ -112,9 +112,9 @@ export default function Stories() {
       {/* STYLE C: Magazine Story Index over Full-Width Sanctuary Lamps Photography */}
       <section
         id="story-index"
-        className="relative overflow-hidden border-b border-[#D9A21B]/50 py-16 sm:py-20"
+        className="relative overflow-hidden border-b border-[#E5B63A]/50 py-16 sm:py-20"
       >
-        <div className="absolute inset-0 bg-[#382820]/30" />
+        <div className="absolute inset-0 bg-[#062C30]/30" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Category Filter Ribbon */}
@@ -130,8 +130,8 @@ export default function Stories() {
                   onClick={() => setSelectedCategory(cat.id)}
                   className={`border px-4 py-2 text-xs font-semibold tracking-wider transition-colors cursor-pointer backdrop-blur-md ${
                     active
-                      ? 'border-[#D9A21B] bg-[#8E1B1B] text-[#FBF3DF] shadow-md'
-                      : 'border-[#D9A21B]/60 bg-[#FBF3DF]/85 text-[#382820] hover:bg-[#FBF3DF]'
+                      ? 'border-[#E5B63A] bg-[#0F6B73] text-[#F8F3E4] shadow-md'
+                      : 'border-[#E5B63A]/60 bg-[#F8F3E4]/85 text-[#062C30] hover:bg-[#F8F3E4]'
                   }`}
                 >
                   {t(cat.label)}
@@ -148,8 +148,8 @@ export default function Stories() {
               transition={{ duration: 0.45 }}
               className={`group relative mb-10 flex min-h-[430px] flex-col justify-end overflow-hidden border shadow-xl transition-all ${
                 leadFiltered.contentId === activeStory.contentId
-                  ? 'border-[#D9A21B] ring-2 ring-[#D9A21B]'
-                  : 'border-[#D9A21B]/60 hover:border-[#D9A21B]'
+                  ? 'border-[#E5B63A] ring-2 ring-[#E5B63A]'
+                  : 'border-[#E5B63A]/60 hover:border-[#E5B63A]'
               }`}
             >
               <img
@@ -157,31 +157,31 @@ export default function Stories() {
                 alt={t(getImage(leadFiltered.imageKey).alt)}
                 className="absolute inset-0 h-full w-full object-cover brightness-105 transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/82 via-[#382820]/30 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/82 via-[#062C30]/30 to-transparent" />
               <div className="relative z-10 max-w-3xl p-6 sm:p-10">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <DemoBadge />
                   <span
                     className={`px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider ${
                       leadFiltered.classification === 'documented'
-                        ? 'bg-[#382820] text-[#FBF3DF]'
-                        : 'bg-[#8E1B1B] text-[#FBF3DF]'
+                        ? 'bg-[#062C30] text-[#F8F3E4]'
+                        : 'bg-[#0F6B73] text-[#F8F3E4]'
                     }`}
                   >
                     {t(leadFiltered.classificationLabel)}
                   </span>
                 </div>
-                <h3 className="mt-4 font-serif-display text-3xl font-bold text-[#FBF3DF] sm:text-4xl">
+                <h3 className="mt-4 font-serif-display text-3xl font-bold text-[#F8F3E4] sm:text-4xl">
                   {t(leadFiltered.title)}
                 </h3>
-                <p className="mt-3 text-base leading-relaxed text-[#FBF3DF]/95">
+                <p className="mt-3 text-base leading-relaxed text-[#F8F3E4]/95">
                   {t(leadFiltered.excerpt)}
                 </p>
                 <div className="mt-6 flex flex-wrap items-center gap-4">
                   <button
                     type="button"
                     onClick={() => selectStory(leadFiltered.contentId)}
-                    className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                    className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                   >
                     <span>
                       {leadFiltered.contentId === activeStory.contentId
@@ -192,9 +192,9 @@ export default function Stories() {
                         ? 'கதையைப் படிக்க'
                         : 'Open Editorial Chapter'}
                     </span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[#F2D98A]" />
                   </button>
-                  <span className="text-xs text-[#EBCB8B]">
+                  <span className="text-xs text-[#F2D98A]">
                     {t(leadFiltered.readingTime)}
                   </span>
                 </div>
@@ -213,12 +213,12 @@ export default function Stories() {
                 return (
                   <article
                     key={story.contentId}
-                    className={`grid grid-cols-1 gap-6 border border-[#D9A21B]/65 p-5 shadow-lg backdrop-blur-md sm:p-6 lg:grid-cols-12 lg:items-center ${
-                      isSelected ? 'bg-[#FBF3DF]/95 ring-1 ring-[#D9A21B]' : 'bg-[#FBF3DF]/85'
+                    className={`grid grid-cols-1 gap-6 border border-[#E5B63A]/65 p-5 shadow-lg backdrop-blur-md sm:p-6 lg:grid-cols-12 lg:items-center ${
+                      isSelected ? 'bg-[#F8F3E4]/95 ring-1 ring-[#E5B63A]' : 'bg-[#F8F3E4]/85'
                     }`}
                   >
                     <div
-                      className={`relative aspect-[16/9] overflow-hidden border border-[#D9A21B]/50 lg:col-span-5 ${
+                      className={`relative aspect-[16/9] overflow-hidden border border-[#E5B63A]/50 lg:col-span-5 ${
                         isEven ? 'lg:order-2' : ''
                       }`}
                     >
@@ -232,36 +232,36 @@ export default function Stories() {
 
                     <div className="lg:col-span-7 lg:px-4">
                       <div className="flex flex-wrap items-center gap-2.5">
-                        <span className="font-mono text-xs font-bold text-[#8E1B1B]">
+                        <span className="font-mono text-xs font-bold text-[#0F6B73]">
                           0{idx + 2}
                         </span>
                         <DemoBadge />
                         <span
                           className={`px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider ${
                             story.classification === 'documented'
-                              ? 'bg-[#382820] text-[#FBF3DF]'
-                              : 'bg-[#8E1B1B] text-[#FBF3DF]'
+                              ? 'bg-[#062C30] text-[#F8F3E4]'
+                              : 'bg-[#0F6B73] text-[#F8F3E4]'
                           }`}
                         >
                           {t(story.classificationLabel)}
                         </span>
                       </div>
 
-                      <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[#382820]">
+                      <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[#062C30]">
                         {t(story.title)}
                       </h3>
-                      <p className="mt-2.5 text-sm leading-relaxed text-[#382820]/90">
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#062C30]/90">
                         {t(story.excerpt)}
                       </p>
 
                       <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-                        <span className="text-xs text-[#382820]/75">
+                        <span className="text-xs text-[#062C30]/75">
                           {t(story.readingTime)}
                         </span>
                         <button
                           type="button"
                           onClick={() => selectStory(story.contentId)}
-                          className="inline-flex items-center gap-2 border border-[#8E1B1B] bg-[#EBCB8B]/45 px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#8E1B1B] transition-colors hover:bg-[#8E1B1B] hover:text-[#FBF3DF] cursor-pointer"
+                          className="inline-flex items-center gap-2 border border-[#0F6B73] bg-[#F2D98A]/45 px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#0F6B73] transition-colors hover:bg-[#0F6B73] hover:text-[#F8F3E4] cursor-pointer"
                         >
                           <span>
                             {isSelected
@@ -287,20 +287,20 @@ export default function Stories() {
       {/* STYLE C: Immersive Editorial Chapter Reader over Visible Palm-Leaf Manuscript */}
       <section
         id="story-reader"
-        className="relative overflow-hidden border-b border-[#D9A21B]/50 py-20 sm:py-24"
+        className="relative overflow-hidden border-b border-[#E5B63A]/50 py-20 sm:py-24"
       >
-        <div className="absolute inset-0 bg-[#382820]/28" />
+        <div className="absolute inset-0 bg-[#062C30]/28" />
 
         <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <article className="overflow-hidden border border-[#D9A21B] bg-[#FBF3DF]/90 shadow-2xl backdrop-blur-md">
+          <article className="overflow-hidden border border-[#E5B63A] bg-[#F8F3E4]/90 shadow-2xl backdrop-blur-md">
             <div className="relative aspect-[16/9] overflow-hidden">
               <img
                 src={activeImg.src}
                 alt={t(activeImg.alt)}
                 className="h-full w-full object-cover brightness-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/55 via-transparent to-transparent" />
-              <span className="absolute bottom-3 left-4 border border-[#EBCB8B]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] tracking-wider uppercase text-[#FBF3DF] backdrop-blur-xs">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/55 via-transparent to-transparent" />
+              <span className="absolute bottom-3 left-4 border border-[#F2D98A]/60 bg-[#062C30]/65 px-2.5 py-1 text-[10px] tracking-wider uppercase text-[#F8F3E4] backdrop-blur-xs">
                 {t(navData.ui.prototypeImageNote)}
               </span>
             </div>
@@ -311,29 +311,29 @@ export default function Stories() {
                 <span
                   className={`px-2.5 py-1 text-[10px] font-bold tracking-wider uppercase ${
                     activeStory.classification === 'documented'
-                      ? 'bg-[#382820] text-[#FBF3DF]'
-                      : 'bg-[#8E1B1B] text-[#FBF3DF]'
+                      ? 'bg-[#062C30] text-[#F8F3E4]'
+                      : 'bg-[#0F6B73] text-[#F8F3E4]'
                   }`}
                 >
                   {t(activeStory.classificationLabel)}
                 </span>
-                <span className="text-xs text-[#382820]/80">
+                <span className="text-xs text-[#062C30]/80">
                   • {t(activeStory.readingTime)}
                 </span>
               </div>
 
-              <h2 className="mt-6 font-serif-display text-3xl font-bold text-[#382820] sm:text-4xl">
+              <h2 className="mt-6 font-serif-display text-3xl font-bold text-[#062C30] sm:text-4xl">
                 {t(activeStory.title)}
               </h2>
 
-              <blockquote className="my-8 border-l-4 border-[#D9A21B] bg-[#EBCB8B]/40 p-6">
-                <Quote className="mb-2 h-5 w-5 text-[#8A5A00]" />
-                <p className="font-serif-display text-lg italic leading-relaxed text-[#8E1B1B] sm:text-xl">
+              <blockquote className="my-8 border-l-4 border-[#E5B63A] bg-[#F2D98A]/40 p-6">
+                <Quote className="mb-2 h-5 w-5 text-[#8A6A10]" />
+                <p className="font-serif-display text-lg italic leading-relaxed text-[#0F6B73] sm:text-xl">
                   {t(activeStory.pullQuote)}
                 </p>
               </blockquote>
 
-              <div className="reading-copy space-y-6 text-base leading-relaxed text-[#382820]/90 sm:text-lg">
+              <div className="reading-copy space-y-6 text-base leading-relaxed text-[#062C30]/90 sm:text-lg">
                 {(activeStory.paragraphs[lang] || activeStory.paragraphs.en).map(
                   (para, i) => (
                     <p key={i}>{para}</p>
@@ -341,8 +341,8 @@ export default function Stories() {
                 )}
               </div>
 
-              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#D9A21B]/45 pt-6">
-                <span className="font-mono text-xs text-[#382820]/75">
+              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[#E5B63A]/45 pt-6">
+                <span className="font-mono text-xs text-[#062C30]/75">
                   {lang === 'ta' ? 'பதிவு எண்:' : 'Content ID:'}{' '}
                   {activeStory.contentId}
                 </span>
@@ -354,25 +354,25 @@ export default function Stories() {
                       t(activeStory.title)
                     )
                   }
-                  className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                  className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                 >
-                  <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                  <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                   <span>{t(navData.ui.viewSources)}</span>
                 </button>
               </div>
 
-              <div className="mt-8 grid grid-cols-1 gap-4 border-t border-[#D9A21B]/45 pt-6 sm:grid-cols-2">
+              <div className="mt-8 grid grid-cols-1 gap-4 border-t border-[#E5B63A]/45 pt-6 sm:grid-cols-2">
                 <button
                   type="button"
                   onClick={() => selectStory(prevStory.contentId)}
-                  className="flex items-center gap-3 border border-[#D9A21B]/55 bg-[#EBCB8B]/30 p-4 text-left transition-colors hover:border-[#8E1B1B] cursor-pointer"
+                  className="flex items-center gap-3 border border-[#E5B63A]/55 bg-[#F2D98A]/30 p-4 text-left transition-colors hover:border-[#0F6B73] cursor-pointer"
                 >
-                  <ArrowLeft className="h-5 w-5 shrink-0 text-[#8E1B1B]" />
+                  <ArrowLeft className="h-5 w-5 shrink-0 text-[#0F6B73]" />
                   <div>
-                    <span className="block text-[10px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <span className="block text-[10px] font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'முந்தைய கதை' : 'Previous Chapter'}
                     </span>
-                    <span className="mt-0.5 block font-serif-display text-sm font-semibold text-[#382820]">
+                    <span className="mt-0.5 block font-serif-display text-sm font-semibold text-[#062C30]">
                       {t(prevStory.title)}
                     </span>
                   </div>
@@ -381,17 +381,17 @@ export default function Stories() {
                 <button
                   type="button"
                   onClick={() => selectStory(nextStory.contentId)}
-                  className="flex items-center justify-end gap-3 border border-[#D9A21B]/55 bg-[#EBCB8B]/30 p-4 text-right transition-colors hover:border-[#8E1B1B] cursor-pointer"
+                  className="flex items-center justify-end gap-3 border border-[#E5B63A]/55 bg-[#F2D98A]/30 p-4 text-right transition-colors hover:border-[#0F6B73] cursor-pointer"
                 >
                   <div>
-                    <span className="block text-[10px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <span className="block text-[10px] font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'அடுத்த கதை' : 'Next Chapter'}
                     </span>
-                    <span className="mt-0.5 block font-serif-display text-sm font-semibold text-[#382820]">
+                    <span className="mt-0.5 block font-serif-display text-sm font-semibold text-[#062C30]">
                       {t(nextStory.title)}
                     </span>
                   </div>
-                  <ArrowRight className="h-5 w-5 shrink-0 text-[#8E1B1B]" />
+                  <ArrowRight className="h-5 w-5 shrink-0 text-[#0F6B73]" />
                 </button>
               </div>
             </div>
@@ -399,8 +399,8 @@ export default function Stories() {
 
           {relatedStories.length > 0 && (
             <div className="mt-14">
-              <div className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#FBF3DF] drop-shadow-xs">
-                <Sparkles className="h-4 w-4 text-[#EBCB8B]" />
+              <div className="mb-5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#F8F3E4] drop-shadow-xs">
+                <Sparkles className="h-4 w-4 text-[#F2D98A]" />
                 <span>
                   {lang === 'ta' ? 'தொடர்புடைய கதைகள்' : 'Related Stories'}
                 </span>
@@ -413,7 +413,7 @@ export default function Stories() {
                       key={rel.contentId}
                       type="button"
                       onClick={() => selectStory(rel.contentId)}
-                      className="group relative flex min-h-[200px] flex-col justify-end overflow-hidden border border-[#D9A21B]/70 p-5 text-left shadow-lg cursor-pointer"
+                      className="group relative flex min-h-[200px] flex-col justify-end overflow-hidden border border-[#E5B63A]/70 p-5 text-left shadow-lg cursor-pointer"
                     >
                       <img
                         src={rImg.src}
@@ -421,12 +421,12 @@ export default function Stories() {
                         className="absolute inset-0 h-full w-full object-cover brightness-105 transition-transform duration-500 group-hover:scale-105"
                         loading="lazy"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/82 via-[#382820]/25 to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/82 via-[#062C30]/25 to-transparent" />
                       <div className="relative z-10">
-                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#EBCB8B]">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#F2D98A]">
                           {t(rel.classificationLabel)}
                         </span>
-                        <h4 className="mt-1.5 font-serif-display text-xl font-semibold text-[#FBF3DF]">
+                        <h4 className="mt-1.5 font-serif-display text-xl font-semibold text-[#F8F3E4]">
                           {t(rel.title)}
                         </h4>
                       </div>

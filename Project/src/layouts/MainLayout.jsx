@@ -1,4 +1,4 @@
-import { Suspense, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
@@ -17,26 +17,47 @@ export default function MainLayout() {
     isOpen: false,
     sourceIds: [],
     contextTitle: '',
+    host: null,
   });
 
+  // "View sources" opens the information right BELOW the button that was clicked.
   const openSources = (sourceIds = [], contextTitle = '') => {
-    setSourceModal({
-      isOpen: true,
-      sourceIds,
-      contextTitle,
-    });
+    let host = null;
+    try {
+      document.querySelectorAll('.inline-sources-host').forEach((n) => n.remove());
+      const ev = window.event;
+      const target =
+        ev && ev.target instanceof Element ? ev.target : document.activeElement;
+      const btn = target && target.closest ? target.closest('button, a') : null;
+      const anchor = btn && btn.parentElement;
+      if (anchor && anchor.closest('main')) {
+        host = document.createElement('div');
+        host.className = 'inline-sources-host';
+        host.style.cssText = 'flex-basis:100%;width:100%';
+        anchor.insertAdjacentElement('afterend', host);
+      }
+    } catch (err) {
+      host = null;
+    }
+    setSourceModal({ isOpen: true, sourceIds, contextTitle, host });
   };
 
   const closeSources = () => {
-    setSourceModal((prev) => ({ ...prev, isOpen: false }));
+    document.querySelectorAll('.inline-sources-host').forEach((n) => n.remove());
+    setSourceModal((prev) => ({ ...prev, isOpen: false, host: null }));
   };
+
+  // close the sources panel when you go to another page
+  useEffect(() => {
+    closeSources();
+  }, [location.pathname]);
 
   const pageVideo = PAGE_VIDEOS[location.pathname];
 
   return (
     <div
-      className={`flex min-h-screen flex-col text-[#51473D] ${
-        pageVideo ? '' : 'bg-[#FBF3DF]'
+      className={`flex min-h-screen flex-col text-[#2F5256] ${
+        pageVideo ? '' : 'bg-[#F8F3E4]'
       }`}
     >
       {pageVideo && (
@@ -53,7 +74,7 @@ export default function MainLayout() {
       )}
       <a
         href="#main-content"
-        className="sr-only fixed left-4 top-4 z-[70] border border-[#D9A21B] bg-[#FBF3DF] px-4 py-2 text-sm font-semibold text-[#382820] focus:not-sr-only"
+        className="sr-only fixed left-4 top-4 z-[70] border border-[#E5B63A] bg-[#F8F3E4] px-4 py-2 text-sm font-semibold text-[#062C30] focus:not-sr-only"
       >
         {lang === 'ta' ? 'உள்ளடக்கத்திற்குச் செல்க' : 'Skip to content'}
       </a>
@@ -65,7 +86,7 @@ export default function MainLayout() {
           fallback={
             <div
               role="status"
-              className="flex min-h-[50vh] items-center justify-center bg-[#FBF3DF] px-4 text-center text-base text-[#382820]"
+              className="flex min-h-[50vh] items-center justify-center bg-[#F8F3E4] px-4 text-center text-base text-[#062C30]"
             >
               {lang === 'ta' ? 'பக்கம் ஏற்றப்படுகிறது…' : 'Loading this section…'}
             </div>
@@ -82,15 +103,16 @@ export default function MainLayout() {
         </Suspense>
       </main>
 
-      <Footer />
-      <ScrollToTop />
-
       <SourceDrawerModal
         isOpen={sourceModal.isOpen}
         onClose={closeSources}
         sourceIds={sourceModal.sourceIds}
         contextTitle={sourceModal.contextTitle}
+        host={sourceModal.host}
       />
+
+      <Footer />
+      <ScrollToTop />
     </div>
   );
 }

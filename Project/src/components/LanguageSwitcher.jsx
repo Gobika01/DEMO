@@ -8,15 +8,15 @@ export default function LanguageSwitcher({ compact = false, dark = false }) {
     <div
       className={`inline-flex items-center border p-0.5 transition-colors ${
         dark
-          ? 'border-[#D9A21B]/60 bg-[#30241D]/80 text-[#FBF3DF]'
-          : 'border-[#E2BE73] bg-[#FFFDF7] text-[#30241D]'
+          ? 'border-[#E5B63A]/60 bg-[#04282B]/80 text-[#F8F3E4]'
+          : 'border-[#E9C766] bg-[#FFFDF7] text-[#04282B]'
       }`}
       role="group"
       aria-label={lang === 'ta' ? 'மொழி மாற்றி' : 'Language switcher'}
     >
       {!compact && (
         <Globe
-          className="mx-1.5 h-3.5 w-3.5 text-[#8A5A00]"
+          className="mx-1.5 h-3.5 w-3.5 text-[#8A6A10]"
           aria-hidden="true"
         />
       )}
@@ -25,10 +25,10 @@ export default function LanguageSwitcher({ compact = false, dark = false }) {
         onClick={() => setLang('en')}
         className={`px-2.5 py-1 text-[11px] font-semibold tracking-wider transition-colors cursor-pointer ${
           lang === 'en'
-            ? 'bg-[#8E1B1B] text-[#FFFDF7]'
+            ? 'bg-[#0F6B73] text-[#FFFDF7]'
             : dark
             ? 'text-[#E9DDC8]/85 hover:text-[#FFFDF7]'
-            : 'text-[#51473D] hover:text-[#8E1B1B]'
+            : 'text-[#2F5256] hover:text-[#0F6B73]'
         }`}
         aria-pressed={lang === 'en'}
       >
@@ -39,10 +39,10 @@ export default function LanguageSwitcher({ compact = false, dark = false }) {
         onClick={() => setLang('ta')}
         className={`px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
           lang === 'ta'
-            ? 'bg-[#8E1B1B] text-[#FFFDF7]'
+            ? 'bg-[#0F6B73] text-[#FFFDF7]'
             : dark
             ? 'text-[#E9DDC8]/85 hover:text-[#FFFDF7]'
-            : 'text-[#51473D] hover:text-[#8E1B1B]'
+            : 'text-[#2F5256] hover:text-[#0F6B73]'
         }`}
         aria-pressed={lang === 'ta'}
       >

@@ -82,7 +82,7 @@ export default function Sources() {
   const modalBgImg = getImage('archivalLibrary');
 
   return (
-    <div className="text-[#382820]">
+    <div className="text-[#062C30]">
       {/* STYLE A: Archival Library Hero */}
       <Hero
         eyebrow={
@@ -99,29 +99,29 @@ export default function Sources() {
       {/* STYLE C: Search, 9 Categories, Spotlight & Ledger over Visible Manuscript Texture */}
       <section
         id="archival-catalog"
-        className="relative overflow-hidden border-t border-[#D9A21B]/50 py-16 sm:py-20"
+        className="relative overflow-hidden border-t border-[#E5B63A]/50 py-16 sm:py-20"
       >
-        <div className="absolute inset-0 bg-[#382820]/30" />
+        <div className="absolute inset-0 bg-[#062C30]/30" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Translucent Warm Search & 9-Category Filter Panel */}
-          <div className="border border-[#D9A21B]/70 bg-[#FBF3DF]/88 p-6 shadow-xl backdrop-blur-md">
+          <div className="border border-[#E5B63A]/70 bg-[#F8F3E4]/88 p-6 shadow-xl backdrop-blur-md">
             <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:items-center">
               <div className="relative md:col-span-8">
-                <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#8E1B1B]" />
+                <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#0F6B73]" />
                 <input
                   type="search"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder={t(sourcesData.pageMeta.searchPlaceholder)}
                   aria-label={t(sourcesData.pageMeta.searchPlaceholder)}
-                  className="w-full border border-[#D9A21B]/60 bg-[#FBF3DF]/95 py-3 pr-4 pl-10 text-sm text-[#382820] placeholder:text-[#382820]/60 focus:border-[#8E1B1B]"
+                  className="w-full border border-[#E5B63A]/60 bg-[#F8F3E4]/95 py-3 pr-4 pl-10 text-sm text-[#062C30] placeholder:text-[#062C30]/60 focus:border-[#0F6B73]"
                 />
               </div>
 
               <div className="flex items-center justify-between gap-3 md:col-span-4 md:justify-end">
-                <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#382820]">
-                  <Filter className="h-3.5 w-3.5 text-[#8E1B1B]" />
+                <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#062C30]">
+                  <Filter className="h-3.5 w-3.5 text-[#0F6B73]" />
                   {lang === 'ta'
                     ? `${filteredSources.length} / ${sourcesData.sources.length} பதிவுகள்`
                     : `${filteredSources.length} of ${sourcesData.sources.length} records`}
@@ -133,7 +133,7 @@ export default function Sources() {
                       setQuery('');
                       setSelectedCategory('all');
                     }}
-                    className="border border-[#8E1B1B] bg-[#EBCB8B]/45 px-3 py-1.5 text-xs font-semibold text-[#8E1B1B] hover:bg-[#8E1B1B] hover:text-[#FBF3DF] cursor-pointer"
+                    className="border border-[#0F6B73] bg-[#F2D98A]/45 px-3 py-1.5 text-xs font-semibold text-[#0F6B73] hover:bg-[#0F6B73] hover:text-[#F8F3E4] cursor-pointer"
                   >
                     {lang === 'ta' ? 'மீட்டமை' : 'Reset'}
                   </button>
@@ -142,14 +142,14 @@ export default function Sources() {
             </div>
 
             {/* 9 Categories */}
-            <div className="mt-5 flex flex-wrap gap-2 border-t border-[#D9A21B]/40 pt-4">
+            <div className="mt-5 flex flex-wrap gap-2 border-t border-[#E5B63A]/40 pt-4">
               <button
                 type="button"
                 onClick={() => setSelectedCategory('all')}
                 className={`border px-3 py-1.5 text-xs font-semibold tracking-wider transition-colors cursor-pointer ${
                   selectedCategory === 'all'
-                    ? 'border-[#D9A21B] bg-[#8E1B1B] text-[#FBF3DF]'
-                    : 'border-[#D9A21B]/50 bg-[#EBCB8B]/35 text-[#382820] hover:border-[#8E1B1B]'
+                    ? 'border-[#E5B63A] bg-[#0F6B73] text-[#F8F3E4]'
+                    : 'border-[#E5B63A]/50 bg-[#F2D98A]/35 text-[#062C30] hover:border-[#0F6B73]'
                 }`}
               >
                 {t(sourcesData.pageMeta.allCategories)}
@@ -164,8 +164,8 @@ export default function Sources() {
                     onClick={() => setSelectedCategory(cat.id)}
                     className={`border px-3 py-1.5 text-xs font-semibold tracking-wider transition-colors cursor-pointer ${
                       active
-                        ? 'border-[#D9A21B] bg-[#8E1B1B] text-[#FBF3DF]'
-                        : 'border-[#D9A21B]/50 bg-[#EBCB8B]/35 text-[#382820] hover:border-[#8E1B1B]'
+                        ? 'border-[#E5B63A] bg-[#0F6B73] text-[#F8F3E4]'
+                        : 'border-[#E5B63A]/50 bg-[#F2D98A]/35 text-[#062C30] hover:border-[#0F6B73]'
                     }`}
                   >
                     {t(cat.label)}
@@ -181,24 +181,24 @@ export default function Sources() {
               {featuredSource && (
                 <article
                   id={featuredSource.sourceId}
-                  className={`grid grid-cols-1 border border-[#D9A21B]/75 bg-[#FBF3DF]/88 shadow-xl backdrop-blur-md lg:grid-cols-12 ${
+                  className={`grid grid-cols-1 border border-[#E5B63A]/75 bg-[#F8F3E4]/88 shadow-xl backdrop-blur-md lg:grid-cols-12 ${
                     highlightedId === featuredSource.sourceId
-                      ? 'ring-2 ring-[#D9A21B]'
+                      ? 'ring-2 ring-[#E5B63A]'
                       : ''
                   }`}
                 >
-                  <div className="flex flex-col justify-between border-b border-[#D9A21B]/45 bg-[#EBCB8B]/45 p-6 sm:p-8 lg:col-span-5 lg:border-r lg:border-b-0">
+                  <div className="flex flex-col justify-between border-b border-[#E5B63A]/45 bg-[#F2D98A]/45 p-6 sm:p-8 lg:col-span-5 lg:border-r lg:border-b-0">
                     <div>
-                      <span className="inline-block border border-[#D9A21B] bg-[#8E1B1B] px-3 py-1 font-mono text-xs font-bold tracking-widest text-[#FBF3DF]">
+                      <span className="inline-block border border-[#E5B63A] bg-[#0F6B73] px-3 py-1 font-mono text-xs font-bold tracking-widest text-[#F8F3E4]">
                         {featuredSource.sourceId}
                       </span>
                       <div className="mt-3">
                         <DemoBadge variant="source" />
                       </div>
-                      <h2 className="mt-4 font-serif-display text-2xl font-bold text-[#382820]">
+                      <h2 className="mt-4 font-serif-display text-2xl font-bold text-[#062C30]">
                         {t(featuredSource.title)}
                       </h2>
-                      <p className="mt-3 text-sm leading-relaxed text-[#382820]/90">
+                      <p className="mt-3 text-sm leading-relaxed text-[#062C30]/90">
                         {t(featuredSource.summary)}
                       </p>
                     </div>
@@ -206,9 +206,9 @@ export default function Sources() {
                       <button
                         type="button"
                         onClick={() => setInspectedSource(featuredSource)}
-                        className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                        className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                       >
-                        <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                        <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                         <span>
                           {lang === 'ta'
                             ? 'ஆவண முன்னோட்டத்தைக் காண்க'
@@ -219,61 +219,61 @@ export default function Sources() {
                   </div>
 
                   <div className="p-6 sm:p-8 lg:col-span-7">
-                    <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8E1B1B]">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#0F6B73]">
                       {lang === 'ta'
                         ? 'நூலியல் விவரங்கள்'
                         : 'Archival Bibliographic Metadata'}
                     </p>
                     <dl className="mt-5 grid grid-cols-1 gap-5 text-sm sm:grid-cols-2">
                       <div>
-                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#0F6B73]">
                           {lang === 'ta' ? 'ஆசிரியர்' : 'Author'}
                         </dt>
-                        <dd className="mt-1 text-[#382820]">
+                        <dd className="mt-1 text-[#062C30]">
                           {t(featuredSource.author)}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#0F6B73]">
                           {lang === 'ta' ? 'வெளியீட்டு ஆண்டு' : 'Year'}
                         </dt>
-                        <dd className="mt-1 text-[#382820]">
+                        <dd className="mt-1 text-[#062C30]">
                           {t(featuredSource.year)}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#0F6B73]">
                           {lang === 'ta'
                             ? 'வெளியீடு / இதழ்'
                             : 'Publisher / Journal'}
                         </dt>
-                        <dd className="mt-1 text-[#382820]">
+                        <dd className="mt-1 text-[#062C30]">
                           {t(featuredSource.publisher)}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#0F6B73]">
                           {lang === 'ta' ? 'பக்கக் குறிப்பு' : 'Page References'}
                         </dt>
-                        <dd className="mt-1 text-[#382820]">
+                        <dd className="mt-1 text-[#062C30]">
                           {t(featuredSource.pageReferences)}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#0F6B73]">
                           {lang === 'ta' ? 'மொழி' : 'Language'}
                         </dt>
-                        <dd className="mt-1 text-[#382820]">
+                        <dd className="mt-1 text-[#062C30]">
                           {t(featuredSource.language)}
                         </dd>
                       </div>
                       <div>
-                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                        <dt className="text-[11px] font-bold uppercase tracking-wider text-[#0F6B73]">
                           {lang === 'ta'
                             ? 'தொடர்புடைய பொருள்'
                             : 'Related Topic'}
                         </dt>
-                        <dd className="mt-1 text-[#382820]">
+                        <dd className="mt-1 text-[#062C30]">
                           {t(featuredSource.relatedTopic)}
                         </dd>
                       </div>
@@ -284,7 +284,7 @@ export default function Sources() {
 
               {/* Translucent Archival Ledger Rows */}
               {ledgerSources.length > 0 && (
-                <div className="divide-y divide-[#D9A21B]/45 border border-[#D9A21B]/70 bg-[#FBF3DF]/86 shadow-xl backdrop-blur-md">
+                <div className="divide-y divide-[#E5B63A]/45 border border-[#E5B63A]/70 bg-[#F8F3E4]/86 shadow-xl backdrop-blur-md">
                   {ledgerSources.map((src) => {
                     const catObj = sourcesData.categories.find(
                       (c) => c.id === src.categoryId
@@ -297,29 +297,29 @@ export default function Sources() {
                         key={src.sourceId}
                         id={src.sourceId}
                         className={`p-5 sm:p-6 transition-colors ${
-                          isHighlighted ? 'bg-[#EBCB8B]/60' : ''
+                          isHighlighted ? 'bg-[#F2D98A]/60' : ''
                         }`}
                       >
                         <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
                           <div className="space-y-2 lg:max-w-3xl">
                             <div className="flex flex-wrap items-center gap-2.5">
-                              <span className="inline-flex items-center gap-1.5 border border-[#D9A21B] bg-[#8E1B1B] px-2.5 py-0.5 font-mono text-xs font-bold text-[#FBF3DF]">
-                                <FileText className="h-3 w-3 text-[#EBCB8B]" />
+                              <span className="inline-flex items-center gap-1.5 border border-[#E5B63A] bg-[#0F6B73] px-2.5 py-0.5 font-mono text-xs font-bold text-[#F8F3E4]">
+                                <FileText className="h-3 w-3 text-[#F2D98A]" />
                                 {src.sourceId}
                               </span>
                               {catObj && (
-                                <span className="border border-[#D9A21B]/50 bg-[#EBCB8B]/40 px-2.5 py-0.5 text-[11px] font-medium text-[#8E1B1B]">
+                                <span className="border border-[#E5B63A]/50 bg-[#F2D98A]/40 px-2.5 py-0.5 text-[11px] font-medium text-[#0F6B73]">
                                   {t(catObj.label)}
                                 </span>
                               )}
                               <DemoBadge variant="source" />
                             </div>
 
-                            <h3 className="font-serif-display text-xl font-semibold text-[#382820]">
+                            <h3 className="font-serif-display text-xl font-semibold text-[#062C30]">
                               {t(src.title)}
                             </h3>
 
-                            <p className="text-xs text-[#382820]/80">
+                            <p className="text-xs text-[#062C30]/80">
                               {t(src.author)} • {t(src.year)} • {t(src.publisher)}{' '}
                               • {t(src.pageReferences)}
                             </p>
@@ -329,7 +329,7 @@ export default function Sources() {
                             <button
                               type="button"
                               onClick={() => toggleRow(src.sourceId)}
-                              className="inline-flex items-center gap-1.5 border border-[#D9A21B]/60 bg-[#EBCB8B]/35 px-3.5 py-2 text-xs font-semibold text-[#8E1B1B] hover:border-[#8E1B1B] cursor-pointer"
+                              className="inline-flex items-center gap-1.5 border border-[#E5B63A]/60 bg-[#F2D98A]/35 px-3.5 py-2 text-xs font-semibold text-[#0F6B73] hover:border-[#0F6B73] cursor-pointer"
                             >
                               <span>
                                 {isExpanded
@@ -346,9 +346,9 @@ export default function Sources() {
                             <button
                               type="button"
                               onClick={() => setInspectedSource(src)}
-                              className="inline-flex items-center gap-1.5 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                              className="inline-flex items-center gap-1.5 border border-[#E5B63A] bg-[#0F6B73] px-4 py-2 text-xs font-semibold text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                             >
-                              <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                              <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                               <span>
                                 {lang === 'ta'
                                   ? 'ஆவண விவரம்'
@@ -359,9 +359,9 @@ export default function Sources() {
                         </div>
 
                         {isExpanded && (
-                          <div className="mt-4 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/35 p-4 text-sm leading-relaxed text-[#382820]">
+                          <div className="mt-4 border-l-2 border-[#E5B63A] bg-[#F2D98A]/35 p-4 text-sm leading-relaxed text-[#062C30]">
                             <p>{t(src.summary)}</p>
-                            <p className="mt-2 text-xs font-semibold text-[#8E1B1B]">
+                            <p className="mt-2 text-xs font-semibold text-[#0F6B73]">
                               {lang === 'ta'
                                 ? `தொடர்புடைய பொருள்: ${t(src.relatedTopic)} • மொழி: ${t(src.language)}`
                                 : `Topic: ${t(src.relatedTopic)} • Language: ${t(src.language)}`}
@@ -375,8 +375,8 @@ export default function Sources() {
               )}
             </div>
           ) : (
-            <div className="mt-10 border border-[#D9A21B]/60 bg-[#FBF3DF]/88 p-10 text-center backdrop-blur-md">
-              <p className="text-base font-medium text-[#382820]">
+            <div className="mt-10 border border-[#E5B63A]/60 bg-[#F8F3E4]/88 p-10 text-center backdrop-blur-md">
+              <p className="text-base font-medium text-[#062C30]">
                 {lang === 'ta'
                   ? 'உங்கள் தேடலுக்குப் பொருந்தும் ஆதாரங்கள் எதுவும் கிடைக்கவில்லை.'
                   : 'No sample source records match your current search or category filter.'}
@@ -400,14 +400,14 @@ export default function Sources() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={handleCloseModal}
-              className="fixed inset-0 bg-[#382820]/75 backdrop-blur-sm"
+              className="fixed inset-0 bg-[#062C30]/75 backdrop-blur-sm"
             />
 
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 12 }}
-              className="relative z-10 max-h-[90vh] w-full max-w-2xl overflow-y-auto border border-[#D9A21B] bg-[#382820] text-[#382820] shadow-2xl"
+              className="relative z-10 max-h-[90vh] w-full max-w-2xl overflow-y-auto border border-[#E5B63A] bg-[#062C30] text-[#062C30] shadow-2xl"
             >
               {/* Subtle archival texture behind translucent modal body */}
               <div className="pointer-events-none absolute inset-0">
@@ -416,16 +416,16 @@ export default function Sources() {
                   alt={t(modalBgImg.alt)}
                   className="h-full w-full object-cover opacity-35"
                 />
-                <div className="absolute inset-0 bg-[#FBF3DF]/80" />
+                <div className="absolute inset-0 bg-[#F8F3E4]/80" />
               </div>
 
-              <div className="relative z-10 flex items-start justify-between gap-4 border-b border-[#D9A21B]/60 bg-[#8E1B1B]/95 px-6 py-5 text-[#FBF3DF] backdrop-blur-sm">
+              <div className="relative z-10 flex items-start justify-between gap-4 border-b border-[#E5B63A]/60 bg-[#0F6B73]/95 px-6 py-5 text-[#F8F3E4] backdrop-blur-sm">
                 <div>
-                  <span className="inline-flex items-center gap-1.5 border border-[#EBCB8B]/50 bg-[#382820]/45 px-2.5 py-0.5 font-mono text-xs font-bold text-[#FBF3DF]">
-                    <FileText className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                  <span className="inline-flex items-center gap-1.5 border border-[#F2D98A]/50 bg-[#062C30]/45 px-2.5 py-0.5 font-mono text-xs font-bold text-[#F8F3E4]">
+                    <FileText className="h-3.5 w-3.5 text-[#F2D98A]" />
                     {inspectedSource.sourceId}
                   </span>
-                  <h3 className="mt-2 font-serif-display text-xl font-semibold text-[#FBF3DF]">
+                  <h3 className="mt-2 font-serif-display text-xl font-semibold text-[#F8F3E4]">
                     {t(inspectedSource.title)}
                   </h3>
                 </div>
@@ -433,7 +433,7 @@ export default function Sources() {
                   type="button"
                   onClick={handleCloseModal}
                   aria-label={t(navData.ui.close)}
-                  className="border border-[#EBCB8B]/60 p-1.5 text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                  className="border border-[#F2D98A]/60 p-1.5 text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                 >
                   <X className="h-5 w-5" />
                 </button>
@@ -442,82 +442,82 @@ export default function Sources() {
               <div className="relative z-10 space-y-5 p-6">
                 <DemoBadge variant="source" />
 
-                <p className="text-sm leading-relaxed text-[#382820]">
+                <p className="text-sm leading-relaxed text-[#062C30]">
                   {t(inspectedSource.summary)}
                 </p>
 
-                <dl className="grid grid-cols-1 gap-3 border border-[#D9A21B]/55 bg-[#FBF3DF]/85 p-4 text-xs backdrop-blur-xs sm:grid-cols-2">
+                <dl className="grid grid-cols-1 gap-3 border border-[#E5B63A]/55 bg-[#F8F3E4]/85 p-4 text-xs backdrop-blur-xs sm:grid-cols-2">
                   <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'ஆசிரியர்' : 'Author'}
                     </dt>
-                    <dd className="mt-1 text-[#382820]">
+                    <dd className="mt-1 text-[#062C30]">
                       {t(inspectedSource.author)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'வெளியீட்டு ஆண்டு' : 'Publication Year'}
                     </dt>
-                    <dd className="mt-1 text-[#382820]">
+                    <dd className="mt-1 text-[#062C30]">
                       {t(inspectedSource.year)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'வெளியீட்டாளர் / இதழ்' : 'Publisher / Journal'}
                     </dt>
-                    <dd className="mt-1 text-[#382820]">
+                    <dd className="mt-1 text-[#062C30]">
                       {t(inspectedSource.publisher)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'பக்கக் குறிப்பு' : 'Page References'}
                     </dt>
-                    <dd className="mt-1 text-[#382820]">
+                    <dd className="mt-1 text-[#062C30]">
                       {t(inspectedSource.pageReferences)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'மொழி' : 'Language'}
                     </dt>
-                    <dd className="mt-1 text-[#382820]">
+                    <dd className="mt-1 text-[#062C30]">
                       {t(inspectedSource.language)}
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-bold uppercase tracking-wider text-[#8E1B1B]">
+                    <dt className="font-bold uppercase tracking-wider text-[#0F6B73]">
                       {lang === 'ta' ? 'தொடர்புடைய தலைப்பு' : 'Related Topic'}
                     </dt>
-                    <dd className="mt-1 text-[#382820]">
+                    <dd className="mt-1 text-[#062C30]">
                       {t(inspectedSource.relatedTopic)}
                     </dd>
                   </div>
                 </dl>
 
                 {/* Document Preview Placeholder */}
-                <div className="border-2 border-dashed border-[#D9A21B] bg-[#EBCB8B]/45 p-6 text-center backdrop-blur-xs">
-                  <BookOpen className="mx-auto h-8 w-8 text-[#8E1B1B]" />
-                  <h4 className="mt-3 font-serif-display text-base font-semibold text-[#382820]">
+                <div className="border-2 border-dashed border-[#E5B63A] bg-[#F2D98A]/45 p-6 text-center backdrop-blur-xs">
+                  <BookOpen className="mx-auto h-8 w-8 text-[#0F6B73]" />
+                  <h4 className="mt-3 font-serif-display text-base font-semibold text-[#062C30]">
                     {t(sourcesData.pageMeta.previewTitle)}
                   </h4>
-                  <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-[#382820]/85">
+                  <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-[#062C30]/85">
                     {t(sourcesData.pageMeta.previewNotice)}
                   </p>
-                  <p className="mt-3 inline-flex items-center gap-1.5 border border-[#D9A21B]/60 bg-[#FBF3DF]/90 px-3 py-1.5 font-mono text-[11px] text-[#8E1B1B]">
+                  <p className="mt-3 inline-flex items-center gap-1.5 border border-[#E5B63A]/60 bg-[#F8F3E4]/90 px-3 py-1.5 font-mono text-[11px] text-[#0F6B73]">
                     <ExternalLink className="h-3 w-3" />
                     <span>{inspectedSource.documentUrl}</span>
                   </p>
                 </div>
               </div>
 
-              <div className="relative z-10 flex justify-end border-t border-[#D9A21B]/55 bg-[#EBCB8B]/75 px-6 py-4 backdrop-blur-sm">
+              <div className="relative z-10 flex justify-end border-t border-[#E5B63A]/55 bg-[#F2D98A]/75 px-6 py-4 backdrop-blur-sm">
                 <button
                   type="button"
                   onClick={handleCloseModal}
-                  className="border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                  className="border border-[#E5B63A] bg-[#0F6B73] px-5 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                 >
                   {t(navData.ui.close)}
                 </button>

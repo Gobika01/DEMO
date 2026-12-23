@@ -50,7 +50,7 @@ export default function Architecture() {
   };
 
   return (
-    <div className="text-[#382820]">
+    <div className="text-[#062C30]">
       {/* STYLE A: Architecture Hero */}
       <Hero
         eyebrow={t(architectureData.pageMeta.eyebrow)}
@@ -60,7 +60,7 @@ export default function Architecture() {
         scrollTargetId="hotspot-explorer"
       />
 
-      <section className="border-b border-[#D9A21B]/50 bg-[#382820]/35 py-16 sm:py-20">
+      <section className="border-b border-[#E5B63A]/50 py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
             light
@@ -73,7 +73,7 @@ export default function Architecture() {
           />
           <Suspense
             fallback={
-              <div className="flex min-h-[340px] items-center justify-center border border-[#D9A21B]/60 bg-[#EBCB8B]/30 text-sm text-[#382820]">
+              <div className="flex min-h-[340px] items-center justify-center border border-[#E5B63A]/60 bg-[#F2D98A]/30 text-sm text-[#062C30]">
                 {lang === 'ta' ? '3D காட்சி ஏற்றப்படுகிறது…' : 'Loading the 3D study…'}
               </div>
             }
@@ -86,9 +86,9 @@ export default function Architecture() {
       {/* STYLE C: Interactive Architectural Hotspot Explorer over Pillar Craft Backdrop */}
       <section
         id="hotspot-explorer"
-        className="relative overflow-hidden border-b border-[#D9A21B]/50 py-20"
+        className="relative overflow-hidden border-b border-[#E5B63A]/50 py-20"
       >
-        <div className="absolute inset-0 bg-[#382820]/34" />
+        <div className="absolute inset-0 bg-[#062C30]/34" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
@@ -112,14 +112,14 @@ export default function Architecture() {
           />
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="relative overflow-hidden border border-[#D9A21B]/70 bg-[#382820] shadow-xl lg:col-span-7">
+            <div className="relative overflow-hidden border border-[#E5B63A]/70 bg-[#062C30] shadow-xl lg:col-span-7">
               <div className="relative aspect-[4/3] sm:aspect-[16/11]">
                 <img
                   src={hotspotPlateImg.src}
                   alt={t(hotspotPlateImg.alt)}
                   className="h-full w-full object-cover brightness-105"
                 />
-                <div className="absolute inset-0 bg-[#382820]/15" />
+                <div className="absolute inset-0 bg-[#062C30]/15" />
 
                 {HOTSPOT_POSITIONS.map((spot, idx) => {
                   const item = architectureData.items.find(
@@ -136,13 +136,13 @@ export default function Architecture() {
                       aria-label={t(item.title)}
                       className={`group absolute -translate-x-1/2 -translate-y-1/2 flex items-center gap-2 border px-2.5 py-1.5 text-xs font-bold transition-all cursor-pointer shadow-lg ${
                         isActive
-                          ? 'z-20 border-[#FBF3DF] bg-[#8E1B1B] text-[#FBF3DF] scale-110'
-                          : 'z-10 border-[#D9A21B] bg-[#FBF3DF]/92 text-[#382820] hover:bg-[#8E1B1B] hover:text-[#FBF3DF]'
+                          ? 'z-20 border-[#F8F3E4] bg-[#0F6B73] text-[#F8F3E4] scale-110'
+                          : 'z-10 border-[#E5B63A] bg-[#F8F3E4]/92 text-[#062C30] hover:bg-[#0F6B73] hover:text-[#F8F3E4]'
                       }`}
                     >
                       <span className="relative flex h-2.5 w-2.5">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#D9A21B] opacity-75" />
-                        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#D9A21B]" />
+                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#E5B63A] opacity-75" />
+                        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#E5B63A]" />
                       </span>
                       <span className="font-mono">0{idx + 1}</span>
                     </button>
@@ -150,9 +150,9 @@ export default function Architecture() {
                 })}
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#D9A21B]/50 bg-[#FBF3DF]/90 px-4 py-3 text-[11px] text-[#382820] backdrop-blur-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#E5B63A]/50 bg-[#F8F3E4]/90 px-4 py-3 text-[11px] text-[#062C30] backdrop-blur-sm">
                 <span className="inline-flex items-center gap-1.5 font-semibold">
-                  <Crosshair className="h-3.5 w-3.5 text-[#8E1B1B]" />
+                  <Crosshair className="h-3.5 w-3.5 text-[#0F6B73]" />
                   {lang === 'ta'
                     ? 'மாதிரி கட்டிடக்கலை வரைபடம் — எண்களைச் சொடுக்கவும்'
                     : 'Click numbered pins to inspect architectural elements'}
@@ -169,7 +169,7 @@ export default function Architecture() {
                   animate={{ opacity: 1, x: 0 }}
                   exit={{ opacity: 0, x: -8 }}
                   transition={{ duration: 0.25 }}
-                  className="flex h-full flex-col justify-between border border-[#D9A21B]/70 bg-[#FBF3DF]/88 shadow-xl backdrop-blur-md"
+                  className="flex h-full flex-col justify-between border border-[#E5B63A]/70 bg-[#F8F3E4]/88 shadow-xl backdrop-blur-md"
                 >
                   <div>
                     <div className="relative aspect-[16/10] overflow-hidden">
@@ -178,28 +178,28 @@ export default function Architecture() {
                         alt={t(activeFeatureImg.alt)}
                         className="h-full w-full object-cover brightness-105"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/55 via-transparent to-transparent" />
-                      <span className="absolute bottom-2.5 left-3 text-[10px] uppercase tracking-wider text-[#FBF3DF]">
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/55 via-transparent to-transparent" />
+                      <span className="absolute bottom-2.5 left-3 text-[10px] uppercase tracking-wider text-[#F8F3E4]">
                         {t(navData.ui.prototypeImageNote)}
                       </span>
                     </div>
 
                     <div className="p-6">
                       <DemoBadge />
-                      <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[#382820]">
+                      <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[#062C30]">
                         {t(activeHotspotItem.title)}
                       </h3>
-                      <p className="mt-3 text-sm leading-relaxed text-[#382820]/90">
+                      <p className="mt-3 text-sm leading-relaxed text-[#062C30]/90">
                         {t(activeHotspotItem.description)}
                       </p>
-                      <div className="mt-4 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/40 p-3.5 text-xs leading-relaxed text-[#382820]">
+                      <div className="mt-4 border-l-2 border-[#E5B63A] bg-[#F2D98A]/40 p-3.5 text-xs leading-relaxed text-[#062C30]">
                         {t(activeHotspotItem.historicalInfo)}
                       </div>
                     </div>
                   </div>
 
-                  <div className="flex items-center justify-between border-t border-[#D9A21B]/40 px-6 py-4">
-                    <span className="font-mono text-xs text-[#382820]/75">
+                  <div className="flex items-center justify-between border-t border-[#E5B63A]/40 px-6 py-4">
+                    <span className="font-mono text-xs text-[#062C30]/75">
                       {activeHotspotItem.contentId}
                     </span>
                     <button
@@ -210,9 +210,9 @@ export default function Architecture() {
                           t(activeHotspotItem.title)
                         )
                       }
-                      className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                      className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                     >
-                      <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                      <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                       <span>{t(navData.ui.viewSources)}</span>
                     </button>
                   </div>
@@ -224,8 +224,8 @@ export default function Architecture() {
       </section>
 
       {/* STYLE B: Photo-Text Monograph over Mandapam Stone Backdrop */}
-      <section className="relative overflow-hidden border-b border-[#D9A21B]/50 py-20">
-        <div className="absolute inset-0 bg-[#382820]/32" />
+      <section className="relative overflow-hidden border-b border-[#E5B63A]/50 py-20">
+        <div className="absolute inset-0 bg-[#062C30]/32" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
@@ -255,8 +255,8 @@ export default function Architecture() {
                   onClick={() => setSelectedCat(cat.id)}
                   className={`border px-3.5 py-2 text-xs font-semibold tracking-wider transition-colors cursor-pointer backdrop-blur-md ${
                     active
-                      ? 'border-[#D9A21B] bg-[#8E1B1B] text-[#FBF3DF]'
-                      : 'border-[#D9A21B]/55 bg-[#FBF3DF]/85 text-[#382820] hover:bg-[#FBF3DF]'
+                      ? 'border-[#E5B63A] bg-[#0F6B73] text-[#F8F3E4]'
+                      : 'border-[#E5B63A]/55 bg-[#F8F3E4]/85 text-[#062C30] hover:bg-[#F8F3E4]'
                   }`}
                 >
                   {t(cat.label)}
@@ -278,7 +278,7 @@ export default function Architecture() {
                 return (
                   <article
                     key={item.contentId}
-                    className="grid grid-cols-1 overflow-hidden border border-[#D9A21B]/65 bg-[#FBF3DF]/86 shadow-xl backdrop-blur-md lg:grid-cols-12"
+                    className="grid grid-cols-1 overflow-hidden border border-[#E5B63A]/65 bg-[#F8F3E4]/86 shadow-xl backdrop-blur-md lg:grid-cols-12"
                   >
                     <div
                       className={`relative min-h-[300px] overflow-hidden lg:col-span-6 ${
@@ -291,7 +291,7 @@ export default function Architecture() {
                         className="h-full w-full object-cover brightness-105 transition-transform duration-700 hover:scale-105"
                         loading="lazy"
                       />
-                      <span className="absolute bottom-3 left-3 border border-[#EBCB8B]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] text-[#FBF3DF] backdrop-blur-xs">
+                      <span className="absolute bottom-3 left-3 border border-[#F2D98A]/60 bg-[#062C30]/65 px-2.5 py-1 text-[10px] text-[#F8F3E4] backdrop-blur-xs">
                         {t(navData.ui.prototypeImageNote)}
                       </span>
                     </div>
@@ -300,34 +300,34 @@ export default function Architecture() {
                       <div className="flex flex-wrap items-center gap-2.5">
                         <DemoBadge />
                         {catObj && (
-                          <span className="border border-[#D9A21B]/50 bg-[#EBCB8B]/45 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#8E1B1B]">
+                          <span className="border border-[#E5B63A]/50 bg-[#F2D98A]/45 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#0F6B73]">
                             {t(catObj.label)}
                           </span>
                         )}
                       </div>
 
-                      <h3 className="mt-4 font-serif-display text-2xl font-bold text-[#382820] sm:text-3xl">
+                      <h3 className="mt-4 font-serif-display text-2xl font-bold text-[#062C30] sm:text-3xl">
                         {t(item.title)}
                       </h3>
 
-                      <p className="mt-3 text-base leading-relaxed text-[#382820]/90">
+                      <p className="mt-3 text-base leading-relaxed text-[#062C30]/90">
                         {t(item.shortDescription)}
                       </p>
 
                       {isExpanded && (
-                        <div className="mt-4 space-y-3 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/35 p-4 text-sm leading-relaxed text-[#382820]">
+                        <div className="mt-4 space-y-3 border-l-2 border-[#E5B63A] bg-[#F2D98A]/35 p-4 text-sm leading-relaxed text-[#062C30]">
                           <p>{t(item.description)}</p>
-                          <p className="text-xs font-semibold text-[#8E1B1B]">
+                          <p className="text-xs font-semibold text-[#0F6B73]">
                             {t(item.historicalInfo)}
                           </p>
                         </div>
                       )}
 
-                      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#D9A21B]/40 pt-4">
+                      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5B63A]/40 pt-4">
                         <button
                           type="button"
                           onClick={() => toggleExpand(item.contentId)}
-                          className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#8E1B1B] hover:text-[#382820] cursor-pointer"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0F6B73] hover:text-[#062C30] cursor-pointer"
                         >
                           <span>
                             {isExpanded
@@ -346,9 +346,9 @@ export default function Architecture() {
                           onClick={() =>
                             openSources(item.sourceIds || [], t(item.title))
                           }
-                          className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                          className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                         >
-                          <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                          <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                           <span>{t(navData.ui.viewSources)}</span>
                         </button>
                       </div>
@@ -358,7 +358,7 @@ export default function Architecture() {
               })}
             </div>
           ) : (
-            <div className="border border-[#D9A21B]/60 bg-[#FBF3DF]/90 p-10 text-center text-sm text-[#382820] backdrop-blur-md">
+            <div className="border border-[#E5B63A]/60 bg-[#F8F3E4]/90 p-10 text-center text-sm text-[#062C30] backdrop-blur-md">
               {lang === 'ta'
                 ? 'இந்தப் பிரிவிற்குத் தற்போது மாதிரிப் பதிவுகள் இல்லை; அனைத்தையும் காண "அனைத்தும்" என்பதைத் தேர்ந்தெடுக்கவும்.'
                 : 'No sample items currently assigned to this category filter. Select "All Elements" to inspect all architectural records.'}
@@ -369,7 +369,7 @@ export default function Architecture() {
 
       {/* STYLE A: Full-Width Lightbox Gallery over Sculpture Heritage Backdrop */}
       <section className="relative overflow-hidden py-20">
-        <div className="absolute inset-0 bg-[#382820]/35" />
+        <div className="absolute inset-0 bg-[#062C30]/35" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mb-10">
           <SectionTitle

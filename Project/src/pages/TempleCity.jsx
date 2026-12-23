@@ -27,7 +27,7 @@ export default function TempleCity() {
   const splitBgImg = getImage('hillSteps');
 
   return (
-    <div className="text-[#382820]">
+    <div className="text-[#062C30]">
       {/* STYLE A: Panoramic City Hero */}
       <Hero
         eyebrow={t(templeCityData.pageMeta.eyebrow)}
@@ -38,7 +38,7 @@ export default function TempleCity() {
       />
 
       {/* Alternating STYLE A (Panoramic Landscape) & STYLE B (Editorial Photo Split over Hill Steps) */}
-      <section id="city-chapters" className="divide-y divide-[#D9A21B]/50">
+      <section id="city-chapters" className="divide-y divide-[#E5B63A]/50">
         {templeCityData.sections.map((sec, idx) => {
           const img = getImage(sec.imageKey);
           const isPanoramic = idx % 2 === 0;
@@ -55,14 +55,14 @@ export default function TempleCity() {
                   className="absolute inset-0 h-full w-full object-cover brightness-105"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-[#382820]/72 via-[#382820]/30 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#062C30]/72 via-[#062C30]/30 to-transparent" />
                 <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-                  <div className="max-w-2xl border-l-2 border-[#D9A21B] pl-6 sm:pl-8">
+                  <div className="max-w-2xl border-l-2 border-[#E5B63A] pl-6 sm:pl-8">
                     <DemoBadge className="mb-4" />
-                    <h2 className="font-serif-display text-3xl font-bold text-[#FBF3DF] drop-shadow-sm sm:text-4xl">
+                    <h2 className="font-serif-display text-3xl font-bold text-[#F8F3E4] drop-shadow-sm sm:text-4xl">
                       {t(sec.heading)}
                     </h2>
-                    <p className="mt-4 text-base leading-relaxed text-[#FBF3DF]/95 drop-shadow-xs sm:text-lg">
+                    <p className="mt-4 text-base leading-relaxed text-[#F8F3E4]/95 drop-shadow-xs sm:text-lg">
                       {t(sec.body)}
                     </p>
                     <div className="mt-7 flex flex-wrap items-center gap-4">
@@ -71,12 +71,12 @@ export default function TempleCity() {
                         onClick={() =>
                           openSources(sec.sourceIds || [], t(sec.heading))
                         }
-                        className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                        className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                       >
-                        <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                        <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                         <span>{t(navData.ui.viewSources)}</span>
                       </button>
-                      <span className="font-mono text-xs text-[#EBCB8B]">
+                      <span className="font-mono text-xs text-[#F2D98A]">
                         {sec.contentId}
                       </span>
                     </div>
@@ -91,9 +91,9 @@ export default function TempleCity() {
               key={sec.contentId}
               className="relative overflow-hidden py-14 sm:py-16"
             >
-              <div className="absolute inset-0 bg-[#382820]/30" />
+              <div className="absolute inset-0 bg-[#062C30]/30" />
 
-              <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 overflow-hidden border border-[#D9A21B]/70 bg-[#FBF3DF]/86 shadow-xl backdrop-blur-md lg:grid-cols-12">
+              <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 overflow-hidden border border-[#E5B63A]/70 bg-[#F8F3E4]/86 shadow-xl backdrop-blur-md lg:grid-cols-12">
                 <div className="relative min-h-[340px] overflow-hidden lg:order-2 lg:col-span-6">
                   <img
                     src={img.src}
@@ -101,22 +101,22 @@ export default function TempleCity() {
                     className="h-full w-full object-cover brightness-105 transition-transform duration-700 hover:scale-105"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/50 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-4 border border-[#EBCB8B]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] text-[#FBF3DF]">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/50 via-transparent to-transparent" />
+                  <span className="absolute bottom-3 left-4 border border-[#F2D98A]/60 bg-[#062C30]/65 px-2.5 py-1 text-[10px] text-[#F8F3E4]">
                     {t(navData.ui.prototypeImageNote)}
                   </span>
                 </div>
 
                 <div className="flex flex-col justify-center p-6 sm:p-12 lg:col-span-6">
                   <DemoBadge className="mb-4 w-fit" />
-                  <h2 className="font-serif-display text-3xl font-bold text-[#382820] sm:text-4xl">
+                  <h2 className="font-serif-display text-3xl font-bold text-[#062C30] sm:text-4xl">
                     {t(sec.heading)}
                   </h2>
-                  <p className="mt-4 text-base leading-relaxed text-[#382820]/90 sm:text-lg">
+                  <p className="mt-4 text-base leading-relaxed text-[#062C30]/90 sm:text-lg">
                     {t(sec.body)}
                   </p>
-                  <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#D9A21B]/40 pt-5">
-                    <span className="font-mono text-xs text-[#382820]/75">
+                  <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5B63A]/40 pt-5">
+                    <span className="font-mono text-xs text-[#062C30]/75">
                       {sec.contentId}
                     </span>
                     <button
@@ -124,9 +124,9 @@ export default function TempleCity() {
                       onClick={() =>
                         openSources(sec.sourceIds || [], t(sec.heading))
                       }
-                      className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                      className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                     >
-                      <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                      <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                       <span>{t(navData.ui.viewSources)}</span>
                     </button>
                   </div>
@@ -138,8 +138,8 @@ export default function TempleCity() {
       </section>
 
       {/* STYLE C: Interactive Geographical Exploration over Visible Temple Tank Landscape */}
-      <section className="relative overflow-hidden border-t border-[#D9A21B]/50 py-24">
-        <div className="absolute inset-0 bg-[#382820]/30" />
+      <section className="relative overflow-hidden border-t border-[#E5B63A]/50 py-24">
+        <div className="absolute inset-0 bg-[#062C30]/30" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
@@ -156,17 +156,17 @@ export default function TempleCity() {
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="space-y-4 lg:col-span-5">
-              <div className="border border-[#D9A21B]/70 bg-[#FBF3DF]/88 p-5 shadow-lg backdrop-blur-md">
+              <div className="border border-[#E5B63A]/70 bg-[#F8F3E4]/88 p-5 shadow-lg backdrop-blur-md">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#8E1B1B]">
-                    <Compass className="h-4 w-4 text-[#8A5A00]" />
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#0F6B73]">
+                    <Compass className="h-4 w-4 text-[#8A6A10]" />
                     <span>
                       {lang === 'ta'
                         ? 'மலை–நகர நில அமைப்பு (மாதிரி)'
                         : 'Elevation Profile (Demo)'}
                     </span>
                   </div>
-                  <Mountain className="h-5 w-5 text-[#8E1B1B]" />
+                  <Mountain className="h-5 w-5 text-[#0F6B73]" />
                 </div>
 
                 <svg
@@ -181,7 +181,7 @@ export default function TempleCity() {
                   <path
                     d="M 10 95 Q 85 95 130 45 Q 165 12 200 45 Q 250 95 350 95"
                     fill="none"
-                    stroke="#8E1B1B"
+                    stroke="#0F6B73"
                     strokeWidth="2.2"
                   />
                   <line
@@ -189,7 +189,7 @@ export default function TempleCity() {
                     y1="95"
                     x2="350"
                     y2="95"
-                    stroke="#D9A21B"
+                    stroke="#E5B63A"
                     strokeOpacity="0.65"
                     strokeDasharray="4 4"
                   />
@@ -210,14 +210,14 @@ export default function TempleCity() {
                           cx={node.cx}
                           cy={node.cy}
                           r={active ? 7 : 5}
-                          fill={active ? '#8E1B1B' : '#D9A21B'}
-                          stroke="#FBF3DF"
+                          fill={active ? '#0F6B73' : '#E5B63A'}
+                          stroke="#F8F3E4"
                           strokeWidth="2"
                         />
                         <text
                           x={node.lx}
                           y={node.ly}
-                          fill={active ? '#8E1B1B' : '#382820'}
+                          fill={active ? '#0F6B73' : '#062C30'}
                           fontSize="10"
                           fontWeight="bold"
                         >
@@ -239,15 +239,15 @@ export default function TempleCity() {
                       onClick={() => setSelectedZoneId(zone.contentId)}
                       className={`flex w-full items-start gap-4 border p-4 text-left transition-all cursor-pointer backdrop-blur-md ${
                         isActive
-                          ? 'border-[#D9A21B] bg-[#8E1B1B]/95 text-[#FBF3DF] shadow-lg'
-                          : 'border-[#D9A21B]/60 bg-[#FBF3DF]/85 text-[#382820] hover:bg-[#FBF3DF]'
+                          ? 'border-[#E5B63A] bg-[#0F6B73]/95 text-[#F8F3E4] shadow-lg'
+                          : 'border-[#E5B63A]/60 bg-[#F8F3E4]/85 text-[#062C30] hover:bg-[#F8F3E4]'
                       }`}
                     >
                       <span
                         className={`flex h-9 w-9 shrink-0 items-center justify-center font-serif-display text-sm font-bold ${
                           isActive
-                            ? 'bg-[#EBCB8B] text-[#8E1B1B]'
-                            : 'border border-[#D9A21B]/55 bg-[#EBCB8B]/40 text-[#8E1B1B]'
+                            ? 'bg-[#F2D98A] text-[#0F6B73]'
+                            : 'border border-[#E5B63A]/55 bg-[#F2D98A]/40 text-[#0F6B73]'
                         }`}
                       >
                         {zone.code}
@@ -255,14 +255,14 @@ export default function TempleCity() {
                       <div>
                         <p
                           className={`text-[10px] font-bold uppercase tracking-wider ${
-                            isActive ? 'text-[#EBCB8B]' : 'text-[#8E1B1B]'
+                            isActive ? 'text-[#F2D98A]' : 'text-[#0F6B73]'
                           }`}
                         >
                           {t(zone.zoneType)}
                         </p>
                         <h3
                           className={`mt-0.5 font-serif-display text-base font-semibold ${
-                            isActive ? 'text-[#FBF3DF]' : 'text-[#382820]'
+                            isActive ? 'text-[#F8F3E4]' : 'text-[#062C30]'
                           }`}
                         >
                           {t(zone.title)}
@@ -282,7 +282,7 @@ export default function TempleCity() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.25 }}
-                  className="overflow-hidden border border-[#D9A21B]/70 bg-[#FBF3DF]/88 shadow-xl backdrop-blur-md"
+                  className="overflow-hidden border border-[#E5B63A]/70 bg-[#F8F3E4]/88 shadow-xl backdrop-blur-md"
                 >
                   <div className="relative aspect-[16/9] overflow-hidden">
                     <img
@@ -290,8 +290,8 @@ export default function TempleCity() {
                       alt={t(activeZoneImg.alt)}
                       className="h-full w-full object-cover brightness-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/55 via-transparent to-transparent" />
-                    <span className="absolute bottom-3 left-4 border border-[#EBCB8B]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] text-[#FBF3DF]">
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/55 via-transparent to-transparent" />
+                    <span className="absolute bottom-3 left-4 border border-[#F2D98A]/60 bg-[#062C30]/65 px-2.5 py-1 text-[10px] text-[#F8F3E4]">
                       {t(navData.ui.prototypeImageNote)}
                     </span>
                   </div>
@@ -299,29 +299,29 @@ export default function TempleCity() {
                   <div className="p-6 sm:p-8">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <DemoBadge />
-                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#382820]/80">
-                        <MapPin className="h-3.5 w-3.5 text-[#8E1B1B]" />
+                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#062C30]/80">
+                        <MapPin className="h-3.5 w-3.5 text-[#0F6B73]" />
                         {t(activeZone.distanceNote)}
                       </span>
                     </div>
 
-                    <p className="mt-4 text-xs font-bold uppercase tracking-widest text-[#8E1B1B]">
+                    <p className="mt-4 text-xs font-bold uppercase tracking-widest text-[#0F6B73]">
                       {t(activeZone.zoneType)}
                     </p>
-                    <h3 className="mt-1 font-serif-display text-2xl font-bold text-[#382820] sm:text-3xl">
+                    <h3 className="mt-1 font-serif-display text-2xl font-bold text-[#062C30] sm:text-3xl">
                       {t(activeZone.title)}
                     </h3>
 
-                    <p className="mt-3 text-base leading-relaxed text-[#382820]/90">
+                    <p className="mt-3 text-base leading-relaxed text-[#062C30]/90">
                       {t(activeZone.description)}
                     </p>
 
-                    <div className="mt-5 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/35 p-4 text-sm leading-relaxed text-[#382820]">
+                    <div className="mt-5 border-l-2 border-[#E5B63A] bg-[#F2D98A]/35 p-4 text-sm leading-relaxed text-[#062C30]">
                       {t(activeZone.documentedConnection)}
                     </div>
 
-                    <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#D9A21B]/40 pt-4">
-                      <span className="font-mono text-xs text-[#382820]/75">
+                    <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5B63A]/40 pt-4">
+                      <span className="font-mono text-xs text-[#062C30]/75">
                         {lang === 'ta' ? 'பகுதி எண்:' : 'Zone ID:'}{' '}
                         {activeZone.contentId}
                       </span>
@@ -333,9 +333,9 @@ export default function TempleCity() {
                             t(activeZone.title)
                           )
                         }
-                        className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                        className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                       >
-                        <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                        <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                         <span>{t(navData.ui.viewSources)}</span>
                       </button>
                     </div>

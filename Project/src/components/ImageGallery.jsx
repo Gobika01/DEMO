@@ -46,7 +46,7 @@ export default function ImageGallery({ items = [], onViewSources }) {
               key={item.id || item.contentId || idx}
               type="button"
               onClick={() => setSelectedIndex(idx)}
-              className="group relative aspect-[4/3] overflow-hidden border border-[#D9A21B]/50 bg-[#382820] text-left focus:outline-none focus:ring-2 focus:ring-[#D9A21B] cursor-pointer"
+              className="group relative aspect-[4/3] overflow-hidden border border-[#E5B63A]/50 bg-[#062C30] text-left focus:outline-none focus:ring-2 focus:ring-[#E5B63A] cursor-pointer"
             >
               <img
                 src={img.src}
@@ -55,20 +55,20 @@ export default function ImageGallery({ items = [], onViewSources }) {
                 loading="lazy"
               />
               {/* 25-35% warm brown bottom scrim so 70% of image shines */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/75 via-[#382820]/15 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/75 via-[#062C30]/15 to-transparent" />
 
-              <div className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center border border-[#FBF3DF]/70 bg-[#382820]/55 text-[#FBF3DF] opacity-0 backdrop-blur-xs transition-opacity group-hover:opacity-100">
+              <div className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center border border-[#F8F3E4]/70 bg-[#062C30]/55 text-[#F8F3E4] opacity-0 backdrop-blur-xs transition-opacity group-hover:opacity-100">
                 <ZoomIn className="h-4 w-4" />
               </div>
 
               <div className="absolute right-0 bottom-0 left-0 p-5">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#EBCB8B]">
+                <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#F2D98A]">
                   {t(navData.ui.prototypeImageNote)}
                 </span>
-                <h3 className="mt-1.5 font-serif-display text-xl font-semibold text-[#FBF3DF] drop-shadow-xs">
+                <h3 className="mt-1.5 font-serif-display text-xl font-semibold text-[#F8F3E4] drop-shadow-xs">
                   {t(item.title)}
                 </h3>
-                <p className="mt-1 line-clamp-2 text-xs text-[#FBF3DF]/90">
+                <p className="mt-1 line-clamp-2 text-xs text-[#F8F3E4]/90">
                   {t(item.caption || item.shortDescription)}
                 </p>
               </div>
@@ -91,17 +91,17 @@ export default function ImageGallery({ items = [], onViewSources }) {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setSelectedIndex(null)}
-              className="fixed inset-0 bg-[#382820]/80 backdrop-blur-sm"
+              className="fixed inset-0 bg-[#062C30]/80 backdrop-blur-sm"
             />
 
             <motion.div
               initial={{ opacity: 0, scale: 0.97 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.97 }}
-              className="relative z-10 grid max-h-[90vh] w-full max-w-6xl grid-cols-1 overflow-hidden border border-[#D9A21B] bg-[#FBF3DF] text-[#382820] shadow-2xl lg:grid-cols-12"
+              className="relative z-10 grid max-h-[90vh] w-full max-w-6xl grid-cols-1 overflow-hidden border border-[#E5B63A] bg-[#F8F3E4] text-[#062C30] shadow-2xl lg:grid-cols-12"
             >
               {/* Image pane */}
-              <div className="relative flex items-center justify-center bg-[#382820] lg:col-span-8">
+              <div className="relative flex items-center justify-center bg-[#062C30] lg:col-span-8">
                 <img
                   src={getImage(selectedItem.imageKey).src}
                   alt={t(getImage(selectedItem.imageKey).alt)}
@@ -115,7 +115,7 @@ export default function ImageGallery({ items = [], onViewSources }) {
                       aria-label={
                         lang === 'ta' ? 'முந்தைய படம்' : 'Previous image'
                       }
-                      className="absolute left-3 top-1/2 -translate-y-1/2 border border-[#D9A21B] bg-[#FBF3DF]/90 p-2.5 text-[#382820] hover:bg-[#8E1B1B] hover:text-[#FBF3DF] cursor-pointer"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 border border-[#E5B63A] bg-[#F8F3E4]/90 p-2.5 text-[#062C30] hover:bg-[#0F6B73] hover:text-[#F8F3E4] cursor-pointer"
                     >
                       <ChevronLeft className="h-5 w-5" />
                     </button>
@@ -125,7 +125,7 @@ export default function ImageGallery({ items = [], onViewSources }) {
                       aria-label={
                         lang === 'ta' ? 'அடுத்த படம்' : 'Next image'
                       }
-                      className="absolute right-3 top-1/2 -translate-y-1/2 border border-[#D9A21B] bg-[#FBF3DF]/90 p-2.5 text-[#382820] hover:bg-[#8E1B1B] hover:text-[#FBF3DF] cursor-pointer"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 border border-[#E5B63A] bg-[#F8F3E4]/90 p-2.5 text-[#062C30] hover:bg-[#0F6B73] hover:text-[#F8F3E4] cursor-pointer"
                     >
                       <ChevronRight className="h-5 w-5" />
                     </button>
@@ -134,7 +134,7 @@ export default function ImageGallery({ items = [], onViewSources }) {
               </div>
 
               {/* Detail pane */}
-              <div className="flex flex-col justify-between overflow-y-auto border-t border-[#D9A21B]/50 bg-[#FBF3DF] p-6 lg:col-span-4 lg:border-t-0 lg:border-l">
+              <div className="flex flex-col justify-between overflow-y-auto border-t border-[#E5B63A]/50 bg-[#F8F3E4] p-6 lg:col-span-4 lg:border-t-0 lg:border-l">
                 <div>
                   <div className="flex items-start justify-between gap-2">
                     <DemoBadge />
@@ -142,21 +142,21 @@ export default function ImageGallery({ items = [], onViewSources }) {
                       type="button"
                       onClick={() => setSelectedIndex(null)}
                       aria-label={t(navData.ui.close)}
-                      className="border border-[#D9A21B]/60 p-1.5 text-[#382820] hover:bg-[#8E1B1B] hover:text-[#FBF3DF] cursor-pointer"
+                      className="border border-[#E5B63A]/60 p-1.5 text-[#062C30] hover:bg-[#0F6B73] hover:text-[#F8F3E4] cursor-pointer"
                     >
                       <X className="h-4 w-4" />
                     </button>
                   </div>
 
-                  <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8E1B1B]">
+                  <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#0F6B73]">
                     {t(navData.ui.prototypeImageNote)}
                   </p>
 
-                  <h3 className="mt-2 font-serif-display text-2xl font-semibold text-[#382820]">
+                  <h3 className="mt-2 font-serif-display text-2xl font-semibold text-[#062C30]">
                     {t(selectedItem.title)}
                   </h3>
 
-                  <p className="mt-4 text-sm leading-relaxed text-[#382820]/90">
+                  <p className="mt-4 text-sm leading-relaxed text-[#062C30]/90">
                     {t(
                       selectedItem.description ||
                         selectedItem.caption ||
@@ -165,14 +165,14 @@ export default function ImageGallery({ items = [], onViewSources }) {
                   </p>
 
                   {selectedItem.historicalInfo && (
-                    <div className="mt-5 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/40 p-3.5 text-xs leading-relaxed text-[#382820]">
+                    <div className="mt-5 border-l-2 border-[#E5B63A] bg-[#F2D98A]/40 p-3.5 text-xs leading-relaxed text-[#062C30]">
                       {t(selectedItem.historicalInfo)}
                     </div>
                   )}
                 </div>
 
-                <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#D9A21B]/40 pt-4">
-                  <span className="font-mono text-xs text-[#382820]/75">
+                <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5B63A]/40 pt-4">
+                  <span className="font-mono text-xs text-[#062C30]/75">
                     {selectedIndex + 1} / {items.length}
                   </span>
                   {onViewSources &&
@@ -187,9 +187,9 @@ export default function ImageGallery({ items = [], onViewSources }) {
                           setSelectedIndex(null);
                           onViewSources(ids, t(selectedItem.title));
                         }}
-                        className="inline-flex items-center gap-1.5 border border-[#D9A21B] bg-[#8E1B1B] px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+                        className="inline-flex items-center gap-1.5 border border-[#E5B63A] bg-[#0F6B73] px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
                       >
-                        <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+                        <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
                         <span>{t(navData.ui.viewSources)}</span>
                       </button>
                     )}

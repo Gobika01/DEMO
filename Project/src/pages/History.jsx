@@ -41,13 +41,13 @@ function EditorialChapter({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.5 }}
-      className="relative overflow-hidden border-y border-[#D9A21B]/50 py-14 sm:py-20"
+      className="relative overflow-hidden border-y border-[#E5B63A]/50 py-14 sm:py-20"
     >
       {/* Full-width subtle background photograph */}
-      <div className="absolute inset-0 bg-[#382820]/28" />
+      <div className="absolute inset-0 bg-[#062C30]/28" />
 
       {/* Style B Split Composition over Backdrop */}
-      <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 overflow-hidden border border-[#D9A21B]/65 bg-[#FBF3DF]/86 shadow-xl backdrop-blur-md lg:grid-cols-12">
+      <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 overflow-hidden border border-[#E5B63A]/65 bg-[#F8F3E4]/86 shadow-xl backdrop-blur-md lg:grid-cols-12">
         <div
           className={`relative min-h-[340px] lg:min-h-[460px] overflow-hidden lg:col-span-6 ${
             reverse ? 'lg:order-2' : ''
@@ -59,8 +59,8 @@ function EditorialChapter({
             className="h-full w-full object-cover brightness-105 transition-transform duration-700 hover:scale-105"
             loading="lazy"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/50 via-transparent to-transparent" />
-          <span className="absolute bottom-4 left-4 border border-[#EBCB8B]/60 bg-[#382820]/65 px-2.5 py-1 text-[10px] tracking-wider uppercase text-[#FBF3DF] backdrop-blur-xs">
+          <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/50 via-transparent to-transparent" />
+          <span className="absolute bottom-4 left-4 border border-[#F2D98A]/60 bg-[#062C30]/65 px-2.5 py-1 text-[10px] tracking-wider uppercase text-[#F8F3E4] backdrop-blur-xs">
             {t(navData.ui.prototypeImageNote)}
           </span>
         </div>
@@ -69,29 +69,29 @@ function EditorialChapter({
           <div className="flex flex-wrap items-center gap-2.5">
             <DemoBadge />
             {block.historicalPeriod && (
-              <span className="border border-[#D9A21B]/60 bg-[#EBCB8B]/45 px-2.5 py-1 text-[10px] font-semibold tracking-wider uppercase text-[#8E1B1B]">
+              <span className="border border-[#E5B63A]/60 bg-[#F2D98A]/45 px-2.5 py-1 text-[10px] font-semibold tracking-wider uppercase text-[#0F6B73]">
                 {t(block.historicalPeriod)}
               </span>
             )}
           </div>
 
-          <h3 className="mt-5 font-serif-display text-2xl font-bold text-[#382820] sm:text-4xl">
+          <h3 className="mt-5 font-serif-display text-2xl font-bold text-[#062C30] sm:text-4xl">
             {t(block.heading)}
           </h3>
 
-          <p className="mt-4 text-base leading-relaxed text-[#382820]/90">
+          <p className="mt-4 text-base leading-relaxed text-[#062C30]/90">
             {t(block.content)}
           </p>
 
           {block.expandedContent && expanded && (
-            <div className="mt-4 border-l-2 border-[#D9A21B] bg-[#EBCB8B]/35 p-4 text-sm leading-relaxed text-[#382820]">
+            <div className="mt-4 border-l-2 border-[#E5B63A] bg-[#F2D98A]/35 p-4 text-sm leading-relaxed text-[#062C30]">
               {t(block.expandedContent)}
             </div>
           )}
 
           {linkedSources.length > 0 && (
-            <div className="mt-6 border-t border-[#D9A21B]/40 pt-4">
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#8E1B1B]">
+            <div className="mt-6 border-t border-[#E5B63A]/40 pt-4">
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#0F6B73]">
                 {lang === 'ta'
                   ? 'இணைக்கப்பட்ட ஆதார விவரங்கள் (மாதிரி):'
                   : 'Supporting Documentary Records (Sample):'}
@@ -100,23 +100,23 @@ function EditorialChapter({
                 {linkedSources.map((src) => (
                   <div
                     key={src.sourceId}
-                    className="flex flex-wrap items-center justify-between gap-2 border border-[#D9A21B]/40 bg-[#EBCB8B]/30 px-3 py-2 text-xs"
+                    className="flex flex-wrap items-center justify-between gap-2 border border-[#E5B63A]/40 bg-[#F2D98A]/30 px-3 py-2 text-xs"
                   >
                     <div>
-                      <span className="font-mono font-bold text-[#8E1B1B] mr-2">
+                      <span className="font-mono font-bold text-[#0F6B73] mr-2">
                         {src.sourceId}
                       </span>
-                      <span className="font-medium text-[#382820]">
+                      <span className="font-medium text-[#062C30]">
                         {t(src.title)}
                       </span>
-                      <span className="block text-[11px] text-[#382820]/80">
+                      <span className="block text-[11px] text-[#062C30]/80">
                         {t(src.author)} • {t(src.publisher)} •{' '}
                         {t(src.pageReferences)}
                       </span>
                     </div>
                     <Link
                       to={`/sources?id=${src.sourceId}`}
-                      className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#8E1B1B] hover:underline"
+                      className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#0F6B73] hover:underline"
                     >
                       <span>{lang === 'ta' ? 'ஆவணம்' : 'Record'}</span>
                       <ExternalLink className="h-3 w-3" />
@@ -132,7 +132,7 @@ function EditorialChapter({
               <button
                 type="button"
                 onClick={() => setExpanded((v) => !v)}
-                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#8E1B1B] hover:text-[#382820] cursor-pointer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0F6B73] hover:text-[#062C30] cursor-pointer"
               >
                 <span>
                   {expanded ? t(navData.ui.readLess) : t(navData.ui.readMore)}
@@ -150,9 +150,9 @@ function EditorialChapter({
               onClick={() =>
                 onViewSources(block.sourceIds || [], t(block.heading))
               }
-              className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+              className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
             >
-              <BookOpen className="h-3.5 w-3.5 text-[#EBCB8B]" />
+              <BookOpen className="h-3.5 w-3.5 text-[#F2D98A]" />
               <span>{t(navData.ui.viewSources)}</span>
             </button>
           </div>
@@ -189,7 +189,7 @@ export default function History() {
   const chapterBackdrops = ['mandapamPillars', 'templeTank', 'pillarDetail'];
 
   return (
-    <div className="text-[#382820]">
+    <div className="text-[#062C30]">
       {/* STYLE A: Full-Width Historical Hero */}
       <Hero
         eyebrow={t(historyData.hero.eyebrow)}
@@ -209,8 +209,8 @@ export default function History() {
       </section>
 
       {/* STYLE C: Chronological Timeline over Visible Stone Inscriptions */}
-      <section className="relative overflow-hidden border-b border-[#D9A21B]/50 py-24">
-        <div className="absolute inset-0 bg-[#382820]/32" />
+      <section className="relative overflow-hidden border-b border-[#E5B63A]/50 py-24">
+        <div className="absolute inset-0 bg-[#062C30]/32" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
@@ -240,21 +240,21 @@ export default function History() {
       </section>
 
       {/* STYLE A: Full-Width Panoramic Gopuram Interlude */}
-      <section className="relative flex min-h-[50vh] items-center justify-center overflow-hidden border-b border-[#D9A21B]/50">
+      <section className="relative flex min-h-[50vh] items-center justify-center overflow-hidden border-b border-[#E5B63A]/50">
         <img
           src={interludeImg.src}
           alt={t(interludeImg.alt)}
           className="absolute inset-0 h-full w-full object-cover brightness-105"
           loading="lazy"
         />
-        <div className="absolute inset-0 bg-[#382820]/28" />
+        <div className="absolute inset-0 bg-[#062C30]/28" />
         <div className="relative z-10 mx-auto max-w-3xl px-4 text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#EBCB8B] drop-shadow-xs">
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#F2D98A] drop-shadow-xs">
             {lang === 'ta'
               ? 'ஆவணப் பார்வை • மாதிரிப் பகுதி'
               : 'Documentary Interlude • Prototype'}
           </p>
-          <h2 className="mt-3 font-serif-display text-3xl italic font-semibold text-[#FBF3DF] drop-shadow-md sm:text-4xl">
+          <h2 className="mt-3 font-serif-display text-3xl italic font-semibold text-[#F8F3E4] drop-shadow-md sm:text-4xl">
             {lang === 'ta'
               ? '“கல்வெட்டுகளும் கட்டிடக் கற்களும் பேசும் திருக்கோயில் வரலாறு”'
               : '“Where chiseled stone and living memory converge in documented inquiry.”'}
@@ -276,7 +276,7 @@ export default function History() {
       </section>
 
       {/* STYLE A: Full-Width Inscription Photography Banner */}
-      <section className="relative overflow-hidden border-b border-[#D9A21B]/50 py-24">
+      <section className="relative overflow-hidden border-b border-[#E5B63A]/50 py-24">
         <div className="absolute inset-0">
           <img
             src={inscriptionBgImg.src}
@@ -284,11 +284,11 @@ export default function History() {
             className="h-full w-full object-cover brightness-105"
             loading="lazy"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#382820]/75 via-[#382820]/35 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#062C30]/75 via-[#062C30]/35 to-transparent" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl border-l-2 border-[#D9A21B] pl-6 sm:pl-8">
+          <div className="max-w-2xl border-l-2 border-[#E5B63A] pl-6 sm:pl-8">
             <DemoBadge className="mb-4" />
             <SectionTitle
               light
@@ -318,9 +318,9 @@ export default function History() {
                     : 'Epigraphic Archive'
                 )
               }
-              className="mt-7 inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820] cursor-pointer"
+              className="mt-7 inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30] cursor-pointer"
             >
-              <BookOpen className="h-4 w-4 text-[#EBCB8B]" />
+              <BookOpen className="h-4 w-4 text-[#F2D98A]" />
               <span>{t(navData.ui.viewSources)}</span>
             </button>
           </div>
@@ -328,8 +328,8 @@ export default function History() {
       </section>
 
       {/* STYLE C: Related Chapters over Manuscript Backdrop */}
-      <section className="relative overflow-hidden border-b border-[#D9A21B]/50 py-20">
-        <div className="absolute inset-0 bg-[#382820]/35" />
+      <section className="relative overflow-hidden border-b border-[#E5B63A]/50 py-20">
+        <div className="absolute inset-0 bg-[#062C30]/35" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
@@ -349,7 +349,7 @@ export default function History() {
                 <Link
                   key={story.contentId}
                   to={`/stories?story=${story.contentId}`}
-                  className="group relative flex min-h-[280px] flex-col justify-end overflow-hidden border border-[#D9A21B]/65 p-7 shadow-lg"
+                  className="group relative flex min-h-[280px] flex-col justify-end overflow-hidden border border-[#E5B63A]/65 p-7 shadow-lg"
                 >
                   <img
                     src={sImg.src}
@@ -357,18 +357,18 @@ export default function History() {
                     className="absolute inset-0 h-full w-full object-cover brightness-105 transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/82 via-[#382820]/25 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/82 via-[#062C30]/25 to-transparent" />
                   <div className="relative z-10">
-                    <span className="inline-block border border-[#EBCB8B] bg-[#8E1B1B] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#FBF3DF]">
+                    <span className="inline-block border border-[#F2D98A] bg-[#0F6B73] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#F8F3E4]">
                       {t(story.classificationLabel)}
                     </span>
-                    <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[#FBF3DF]">
+                    <h3 className="mt-3 font-serif-display text-2xl font-semibold text-[#F8F3E4]">
                       {t(story.title)}
                     </h3>
-                    <p className="mt-2 text-sm text-[#FBF3DF]/95">
+                    <p className="mt-2 text-sm text-[#F8F3E4]/95">
                       {t(story.excerpt)}
                     </p>
-                    <span className="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#EBCB8B]">
+                    <span className="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F2D98A]">
                       <span>{t(navData.ui.readMore)}</span>
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </span>
@@ -382,7 +382,7 @@ export default function History() {
 
       {/* STYLE C: Source Reference Ledger over Archival Library Desk */}
       <section className="relative overflow-hidden py-20">
-        <div className="absolute inset-0 bg-[#382820]/32" />
+        <div className="absolute inset-0 bg-[#062C30]/32" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
@@ -397,14 +397,14 @@ export default function History() {
             />
             <Link
               to="/sources"
-              className="inline-flex items-center gap-2 border border-[#D9A21B] bg-[#8E1B1B] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#FBF3DF] hover:bg-[#382820]"
+              className="inline-flex items-center gap-2 border border-[#E5B63A] bg-[#0F6B73] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#F8F3E4] hover:bg-[#062C30]"
             >
               <span>{t(navData.ui.openFullSources)}</span>
-              <ArrowRight className="h-3.5 w-3.5 text-[#EBCB8B]" />
+              <ArrowRight className="h-3.5 w-3.5 text-[#F2D98A]" />
             </Link>
           </div>
 
-          <div className="divide-y divide-[#D9A21B]/40 border border-[#D9A21B]/65 bg-[#FBF3DF]/86 shadow-xl backdrop-blur-md">
+          <div className="divide-y divide-[#E5B63A]/40 border border-[#E5B63A]/65 bg-[#F8F3E4]/86 shadow-xl backdrop-blur-md">
             {referencedSources.map((src) => (
               <div
                 key={src.sourceId}
@@ -412,21 +412,21 @@ export default function History() {
               >
                 <div className="space-y-1">
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="inline-flex items-center gap-1.5 bg-[#8E1B1B] px-2.5 py-0.5 font-mono text-xs font-bold text-[#FBF3DF]">
-                      <FileText className="h-3 w-3 text-[#EBCB8B]" />
+                    <span className="inline-flex items-center gap-1.5 bg-[#0F6B73] px-2.5 py-0.5 font-mono text-xs font-bold text-[#F8F3E4]">
+                      <FileText className="h-3 w-3 text-[#F2D98A]" />
                       {src.sourceId}
                     </span>
-                    <span className="text-sm font-semibold text-[#382820]">
+                    <span className="text-sm font-semibold text-[#062C30]">
                       {t(src.title)}
                     </span>
                   </div>
-                  <p className="text-xs text-[#382820]/80">
+                  <p className="text-xs text-[#062C30]/80">
                     {t(src.author)} • {t(src.publisher)} • {t(src.pageReferences)}
                   </p>
                 </div>
                 <Link
                   to={`/sources?id=${src.sourceId}`}
-                  className="inline-flex shrink-0 items-center gap-1.5 border border-[#8E1B1B]/50 bg-[#EBCB8B]/40 px-3.5 py-1.5 text-xs font-semibold text-[#8E1B1B] hover:bg-[#8E1B1B] hover:text-[#FBF3DF]"
+                  className="inline-flex shrink-0 items-center gap-1.5 border border-[#0F6B73]/50 bg-[#F2D98A]/40 px-3.5 py-1.5 text-xs font-semibold text-[#0F6B73] hover:bg-[#0F6B73] hover:text-[#F8F3E4]"
                 >
                   <span>
                     {lang === 'ta' ? 'ஆவணத்தைப் பார்' : 'Inspect Source'}

@@ -31,13 +31,13 @@ export default function Hero({
   return (
     <section
       ref={heroRef}
-      className={`relative flex min-h-[72svh] items-end overflow-hidden border-b border-[#D9A21B]/60 pt-24 sm:min-h-[78svh] ${
-        videoBg ? '' : 'bg-[#382820]'
+      className={`relative flex min-h-[72svh] items-end overflow-hidden border-b border-[#E5B63A]/60 pt-24 sm:min-h-[78svh] ${
+        videoBg ? '' : 'bg-[#062C30]'
       }`}
     >
       {videoBg ? (
         /* This page has a background video: only a soft shade, no photo */
-        <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/75 via-[#382820]/40 to-[#382820]/25" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent" />
       ) : (
         <motion.div style={{ y }} className="absolute inset-0">
           <img
@@ -45,8 +45,8 @@ export default function Hero({
             alt={t(img.alt)}
             className="h-full w-full object-cover scale-105 brightness-105"
           />
-          <div className="absolute inset-0 bg-[#382820]/22" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#382820]/70 via-[#382820]/20 to-transparent" />
+          <div className="absolute inset-0 bg-[#062C30]/22" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#062C30]/70 via-[#062C30]/20 to-transparent" />
         </motion.div>
       )}
 
@@ -55,23 +55,23 @@ export default function Hero({
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="max-w-3xl border-l-2 border-[#D9A21B] pl-6 sm:pl-8"
+          className="max-w-3xl border-l-2 border-[#E5B63A] pl-6 sm:pl-8"
         >
           {eyebrow && (
             <div className="mb-3 flex items-center gap-3">
-              <span className="h-[1px] w-8 bg-[#D9A21B]" />
-              <p className="text-xs font-semibold tracking-[0.22em] uppercase text-[#EBCB8B] drop-shadow-sm">
+              <span className="h-[1px] w-8 bg-[#E5B63A]" />
+              <p className="text-xs font-semibold tracking-[0.22em] uppercase text-[#F2D98A] drop-shadow-sm">
                 {eyebrow}
               </p>
             </div>
           )}
 
-          <h1 className="max-w-[18ch] font-serif-display text-4xl font-bold leading-tight tracking-tight text-[#FBF3DF] drop-shadow-md sm:text-5xl lg:text-6xl">
+          <h1 className="max-w-[18ch] font-serif-display text-4xl font-bold leading-tight tracking-tight text-[#F8F3E4] drop-shadow-md sm:text-5xl lg:text-6xl">
             {title}
           </h1>
 
           {subtitle && (
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#FBF3DF]/95 drop-shadow-sm sm:text-lg">
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#F8F3E4]/95 drop-shadow-sm sm:text-lg">
               {subtitle}
             </p>
           )}
@@ -80,7 +80,7 @@ export default function Hero({
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
             {showDemoBadge && <DemoBadge />}
-            <span className="border border-[#EBCB8B]/50 bg-[#382820]/50 px-2.5 py-1 text-[10px] tracking-wider uppercase text-[#FBF3DF] backdrop-blur-xs">
+            <span className="border border-[#F2D98A]/50 bg-[#062C30]/50 px-2.5 py-1 text-[10px] tracking-wider uppercase text-[#F8F3E4] backdrop-blur-xs">
               {t(navData.ui.prototypeImageNote)}
             </span>
           </div>
@@ -92,7 +92,7 @@ export default function Hero({
             aria-label={
               lang === 'ta' ? 'உள்ளடக்கத்திற்குச் செல்க' : 'Scroll to content'
             }
-            className="mt-8 inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-[#FBF3DF] drop-shadow hover:text-[#EBCB8B]"
+            className="mt-8 inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-[#F8F3E4] drop-shadow hover:text-[#F2D98A]"
           >
             <ChevronDown className="h-5 w-5 animate-bounce" />
           </a>
